@@ -2,6 +2,7 @@ import type React from "react";
 import { ShowcaseCompositions } from "./projects/showcase";
 import { NarrationDemoCompositions } from "./projects/narration-demo";
 import { CrossDomainLimitsCompositions } from "./projects/cross-domain-limits";
+import { RPythonCompositions } from "./projects/r-python";
 
 /**
  * Registers every video project in the workspace.
@@ -17,6 +18,7 @@ export const RemotionRoot: React.FC = () => {
       <ShowcaseCompositions />
       <NarrationDemoCompositions />
       <CrossDomainLimitsCompositions />
+      <RPythonCompositions />
       {/* projects:end */}
     </>
   );

@@ -6,12 +6,16 @@ export {
   useNarrationMs,
   useScene,
 } from "./hooks";
-export { narrationMetadata } from "./metadata";
+export { narrationMetadata, narrationSeriesMetadata } from "./metadata";
+export { NarrationPart } from "./NarrationPart";
+export { OnCue, useCueStagger } from "./OnCue";
 export { NarratedVideo } from "./NarratedVideo";
 export { NarrationScene } from "./NarrationScene";
 export type {
   NarrationData,
+  NarrationPartData,
   NarrationProps,
+  NarrationSeriesProps,
   Storyboard,
   StoryboardCue,
   StoryboardScene,

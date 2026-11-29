@@ -1,0 +1,1311 @@
+{
+  "version": 1,
+  "source": {
+    "audio": "r-python-2.wav",
+    "sha256": "cf0f565a2ddd9c57d925d199b281618a181421877adc97490b5c464d5b84bb2d",
+    "durationMs": 568764
+  },
+  "language": "he",
+  "direction": "rtl",
+  "title": "מהחומרה ועד הקוד הראשון",
+  "audience": "Psychology students and researchers at the start of a course on R and Python, with no programming background.",
+  "goal": "After the lesson the viewer understands the chain from hardware to running code: storage, memory and processor; files, bytes and encodings; the terminal, Bash and PATH; the file system and the working directory; interpreters; and how R and Python are installed and started from Git Bash.",
+  "tone": "Patient, concrete and friendly: a first lesson that builds every concept on an everyday picture and on something the viewer does with their own hands.",
+  "visualLanguage": {
+    "concept": "A bright workbench. Flat paper-coloured canvas, ink-dark type, and simplified windows (terminal, Notepad, Explorer, installer) drawn as diagrams, never as screenshots. The kitchen picture of the first minutes gives three signature colours that stay with their component for the whole lesson.",
+    "palette": {
+      "canvas": "#F5F0E6",
+      "surface": "#FFFFFF",
+      "ink": "#1C2333",
+      "muted": "#6A7286",
+      "line": "#D8D0C0",
+      "storage": "#E48A1F",
+      "ram": "#149C82",
+      "cpu": "#E2504A",
+      "os": "#5757D1",
+      "terminal": "#151B28",
+      "terminalText": "#E7EDF7",
+      "prompt": "#7FE3A4",
+      "error": "#FF8077"
+    },
+    "typography": "Rubik for headings and key terms, Heebo for body text and captions, JetBrains Mono for everything typed into a terminal or an editor. Code and paths are always left-to-right.",
+    "motifs": [
+      "Storage, memory and processor as pantry, worktop and cook, each in its own colour",
+      "A dark terminal window in which commands are typed on the word that names them",
+      "Small file and folder icons with their extension on a badge",
+      "Callouts that explain one part of a line of text",
+      "A chapter strip that shows where the lesson stands"
+    ],
+    "motion": "Every element arrives on the word that names it. Commands are typed, results appear after Enter. Entrances are short rises and scale-ins; nothing loops or moves for decoration."
+  },
+  "scenes": [
+    {
+      "id": "p2-calc",
+      "startMs": 0,
+      "endMs": 19290,
+      "title": "מפעילים תוכנה מהטרמינל",
+      "summary": "Typing calc and pressing Enter opens the Windows calculator. It appears in the process list of the Task Manager; closing it ends the process and frees its memory.",
+      "narration": "עכשיו נעשה משהו קצת יותר מעניין. נקליד בטרמינל את המילה calc ונלחץ Enter. המחשבון של Windows נפתח. אם נסתכל במנהל המשימות, נוכל לראות שהמחשבון מופיע ברשימת התהליכים. ברגע שנסגור אותו, התהליך שלו יסתיים והזיכרון שהוקצה לו ישוחרר.",
+      "visual": {
+        "type": "terminal",
+        "concept": "A terminal on one side, a simplified Task Manager on the other. The command is typed, a calculator window appears, a new row enters the process list, and when the calculator closes the row leaves and the memory meter drops."
+      },
+      "cues": [
+        {
+          "id": "type",
+          "atMs": 4220,
+          "word": "calc"
+        },
+        {
+          "id": "enter",
+          "atMs": 5620,
+          "word": "Enter."
+        },
+        {
+          "id": "open",
+          "atMs": 8280,
+          "word": "נפתח."
+        },
+        {
+          "id": "tm",
+          "atMs": 10500,
+          "word": "המשימות,"
+        },
+        {
+          "id": "row",
+          "atMs": 13400,
+          "word": "התהליכים."
+        },
+        {
+          "id": "close",
+          "atMs": 14840,
+          "word": "שנסגור"
+        },
+        {
+          "id": "end",
+          "atMs": 16460,
+          "word": "יסתיים"
+        },
+        {
+          "id": "free",
+          "atMs": 18400,
+          "word": "ישוחרר."
+        }
+      ]
+    },
+    {
+      "id": "p2-path-question",
+      "startMs": 19290,
+      "endMs": 48575,
+      "title": "PATH: ספר הכתובות",
+      "summary": "Bash found the calculator from its name alone thanks to PATH: an environment variable holding a list of folders. Bash searches them in order, and asks the operating system to run what it finds.",
+      "narration": "אבל רגע, איך Bash ידעה איפה נמצא המחשבון? לא נתנו לה את הכתובת של הקובץ, בסך הכל כתבנו את השם שלו. התשובה היא path. Path הוא משתנה סביבה שמכיל רשימה של תיקיות במחשב. אפשר לחשוב עליו בתור ספר כתובות של תוכנות. כשאנחנו מקלידים שם של פקודה ש-Bash לא מכירה בעצמה, היא מחפשת תוכנה מתאימה בתיקיות שמופיעות ברשימה הזאת לפי הסדר. כשהיא מוצאת אותה, היא מבקשת ממערכת ההפעלה להריץ אותה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A question hangs over the short command. The answer arrives as an address book: a list of folders. A marker walks down the list in order, stops at the folder that holds the program, and hands it to the operating system."
+      },
+      "cues": [
+        {
+          "id": "how",
+          "atMs": 20520,
+          "word": "איך"
+        },
+        {
+          "id": "name",
+          "atMs": 26580,
+          "word": "השם"
+        },
+        {
+          "id": "path",
+          "atMs": 28380,
+          "word": "path."
+        },
+        {
+          "id": "env",
+          "atMs": 30740,
+          "word": "סביבה"
+        },
+        {
+          "id": "list",
+          "atMs": 31700,
+          "word": "רשימה"
+        },
+        {
+          "id": "book",
+          "atMs": 35360,
+          "word": "כתובות"
+        },
+        {
+          "id": "search",
+          "atMs": 40480,
+          "word": "מחפשת"
+        },
+        {
+          "id": "order",
+          "atMs": 44080,
+          "word": "הסדר."
+        },
+        {
+          "id": "found",
+          "atMs": 45140,
+          "word": "מוצאת"
+        },
+        {
+          "id": "run",
+          "atMs": 47640,
+          "word": "להריץ"
+        }
+      ]
+    },
+    {
+      "id": "p2-which",
+      "startMs": 48575,
+      "endMs": 82640,
+      "title": "which ו-echo $PATH",
+      "summary": "which calc shows where Bash found the program, probably in the Windows System32 folder. echo $PATH prints the list of folders, separated by colons; the dollar sign asks for the value stored in the variable.",
+      "narration": "בואו נקליד which, רווח, calc. הפקודה which מאפשרת לנו לראות איפה Bash מצאה את התוכנה. במקרה הזה, סביר שנראה נתיב שמוביל לתיקיית System 32 של Windows. עכשיו נקליד echo, רווח, סימן דולר, ואז PATH באותיות גדולות. קיבלנו רשימה ארוכה של תיקיות שמופרדות זו מזו באמצעות נקודותיים. זו רשימת התיקיות שבהן Bash מחפשת תוכנות. סימן הדולר לפני המילה Path אומר ל-Bash שאנחנו רוצים לקבל את הערך שנשמר במשתנה הזה.",
+      "visual": {
+        "type": "terminal",
+        "concept": "Two commands in a terminal. The answer to the first is one path; the answer to the second is a long list whose separating colons light up. A callout explains the dollar sign in front of the variable name."
+      },
+      "cues": [
+        {
+          "id": "which",
+          "atMs": 49670,
+          "word": "which,"
+        },
+        {
+          "id": "calc",
+          "atMs": 51650,
+          "word": "calc."
+        },
+        {
+          "id": "shows",
+          "atMs": 54630,
+          "word": "איפה"
+        },
+        {
+          "id": "sys",
+          "atMs": 59790,
+          "word": "System"
+        },
+        {
+          "id": "echo",
+          "atMs": 63090,
+          "word": "echo,"
+        },
+        {
+          "id": "dollar",
+          "atMs": 65310,
+          "word": "דולר,"
+        },
+        {
+          "id": "pathw",
+          "atMs": 66530,
+          "word": "PATH"
+        },
+        {
+          "id": "list",
+          "atMs": 69050,
+          "word": "רשימה"
+        },
+        {
+          "id": "colons",
+          "atMs": 72270,
+          "word": "נקודותיים."
+        },
+        {
+          "id": "val",
+          "atMs": 80750,
+          "word": "הערך"
+        }
+      ]
+    },
+    {
+      "id": "p2-not-found",
+      "startMs": 82640,
+      "endMs": 125250,
+      "title": "Command not found",
+      "summary": "A typo (calcc) gives command not found. The message has three common causes: a typing error, a program that is not installed, or a program whose folder is not on PATH. PATH lets us start programs by name.",
+      "narration": "עכשיו ננסה משהו אחר. נקליד את המילה calc, אבל הפעם נוסיף עוד אות, C, בסוף. קיבלנו הודעת שגיאה Command Not Found. ההודעה הזאת לא בהכרח אומרת שהתוכנה לא קיימת במחשב. יש שלוש סיבות נפוצות לכך שהיא מופיעה. הראשונה היא שגיאת הקלדה בשם התוכנה. השנייה היא שהתוכנה לא מותקנת במחשב. והשלישית היא שהתוכנה דווקא מותקנת, אבל התיקייה שבה היא נמצאת לא מופיעה ברשימת ה-Path. במקרה השלישי, ניתקל בעצמנו בהמשך השיעור כשנתקין את R. בינתיים, הדבר החשוב לזכור הוא ש-Path מאפשר לנו להפעיל תוכנות באמצעות השם שלהן בלי שנצטרך לכתוב בכל פעם את הכתובת המלאה שלהן.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The mistyped command and its error in a terminal, then three numbered cause cards. The third is singled out as the one we will meet when installing R. A closing line states what PATH gives us."
+      },
+      "cues": [
+        {
+          "id": "type",
+          "atMs": 85930,
+          "word": "calc,"
+        },
+        {
+          "id": "extra",
+          "atMs": 88710,
+          "word": "C,"
+        },
+        {
+          "id": "err",
+          "atMs": 91410,
+          "word": "Command"
+        },
+        {
+          "id": "three",
+          "atMs": 97410,
+          "word": "שלוש"
+        },
+        {
+          "id": "r1",
+          "atMs": 99670,
+          "word": "הראשונה"
+        },
+        {
+          "id": "r2",
+          "atMs": 102790,
+          "word": "השנייה"
+        },
+        {
+          "id": "r3",
+          "atMs": 105650,
+          "word": "והשלישית"
+        },
+        {
+          "id": "notin",
+          "atMs": 109950,
+          "word": "מופיעה"
+        },
+        {
+          "id": "later",
+          "atMs": 115250,
+          "word": "R."
+        },
+        {
+          "id": "takeaway",
+          "atMs": 118210,
+          "word": "ש-Path"
+        },
+        {
+          "id": "name",
+          "atMs": 120770,
+          "word": "השם"
+        }
+      ]
+    },
+    {
+      "id": "p2-file-tree",
+      "startMs": 125250,
+      "endMs": 154640,
+      "title": "מערכת הקבצים",
+      "summary": "The file system is an upside-down tree. The root, usually drive C on Windows, is at the top; folders hold more folders; files are at the ends. Every file has an address, its path.",
+      "narration": "עד עכשיו למדנו איך המחשב מוצא תוכנות. עכשיו נלמד איך הוא מוצא קבצים. מערכת הקבצים במחשב מסודרת בצורה שמזכירה עץ הפוך. בחלק העליון נמצא השורש. ב-Windows בדרך כלל מדובר בכונן C. מתחתיו נמצאות תיקיות, בתוך התיקיות יש תיקיות נוספות, ובקצוות נמצאים הקבצים עצמם. לכל קובץ יש כתובת, שנקראת path או נתיב. הנתיב מתאר את המיקום של הקובץ בתוך העץ הזה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A tree that grows downward from drive C: folders, sub-folders, and files at the tips. One route from the root to a file is traced and written out as a path."
+      },
+      "cues": [
+        {
+          "id": "files",
+          "atMs": 129970,
+          "word": "קבצים."
+        },
+        {
+          "id": "tree",
+          "atMs": 134180,
+          "word": "עץ"
+        },
+        {
+          "id": "root",
+          "atMs": 136740,
+          "word": "השורש."
+        },
+        {
+          "id": "c",
+          "atMs": 139920,
+          "word": "C."
+        },
+        {
+          "id": "folders",
+          "atMs": 141760,
+          "word": "תיקיות,"
+        },
+        {
+          "id": "sub",
+          "atMs": 144080,
+          "word": "נוספות,"
+        },
+        {
+          "id": "leaves",
+          "atMs": 144640,
+          "word": "ובקצוות"
+        },
+        {
+          "id": "addr",
+          "atMs": 148320,
+          "word": "כתובת,"
+        },
+        {
+          "id": "path",
+          "atMs": 150440,
+          "word": "נתיב."
+        },
+        {
+          "id": "loc",
+          "atMs": 152480,
+          "word": "המיקום"
+        }
+      ]
+    },
+    {
+      "id": "p2-slashes-home",
+      "startMs": 154640,
+      "endMs": 174615,
+      "title": "לוכסנים ותיקיית הבית",
+      "summary": "Windows separates folders with a backslash. Git Bash uses a forward slash and writes drive C as /c. Each user has a home directory, written in Bash as a tilde.",
+      "narration": "ב-Windows נהוג להפריד בין תיקיות באמצעות לוכסן הפוך. ב-Git Bash משתמשים בלוחסן רגיל, וכונן C מיוצג באמצעות לוכסן והאות C. לכל משתמש במחשב יש גם תיקייה אישית, שנקראת Home Directory, תיקיית הבית. ב-Bash אפשר לייצג את תיקיית הבית באמצעות סימן הטילדה.",
+      "visual": {
+        "type": "annotated-text",
+        "concept": "The same location written twice, one line above the other: the Windows form with its backslashes marked, the Git Bash form with forward slashes and /c. A house icon then ties the tilde to the home folder."
+      },
+      "cues": [
+        {
+          "id": "win",
+          "atMs": 154860,
+          "word": "ב-Windows"
+        },
+        {
+          "id": "back",
+          "atMs": 157980,
+          "word": "הפוך."
+        },
+        {
+          "id": "bash",
+          "atMs": 158640,
+          "word": "ב-Git Bash"
+        },
+        {
+          "id": "fwd",
+          "atMs": 160580,
+          "word": "רגיל,"
+        },
+        {
+          "id": "c",
+          "atMs": 163560,
+          "word": "והאות"
+        },
+        {
+          "id": "home",
+          "atMs": 168320,
+          "word": "Home"
+        },
+        {
+          "id": "heb",
+          "atMs": 170020,
+          "word": "הבית."
+        },
+        {
+          "id": "tilde",
+          "atMs": 173920,
+          "word": "הטילדה."
+        }
+      ]
+    },
+    {
+      "id": "p2-working-dir",
+      "startMs": 174615,
+      "endMs": 191590,
+      "title": "תיקיית העבודה",
+      "summary": "The working directory is the folder we are standing in. A file requested without a full address is looked for relative to it.",
+      "narration": "עכשיו נכיר מושג חשוב במיוחד, Working Directory – תיקיית העבודה. דמיינו שאתם עומדים בתוך אחת התיקיות במחשב. אם תבקשו לפתוח קובץ בלי לציין את הכתובת המלאה שלו, הקובץ יחופש ביחס לתיקייה שבה אתם עומדים. זאת תיקיית העבודה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The tree again, now with a marker standing inside one folder. A request for a file by name alone searches only from where the marker stands."
+      },
+      "cues": [
+        {
+          "id": "wd",
+          "atMs": 177590,
+          "word": "Working"
+        },
+        {
+          "id": "heb",
+          "atMs": 179470,
+          "word": "העבודה."
+        },
+        {
+          "id": "stand",
+          "atMs": 181210,
+          "word": "עומדים"
+        },
+        {
+          "id": "open",
+          "atMs": 184090,
+          "word": "לפתוח"
+        },
+        {
+          "id": "rel",
+          "atMs": 188050,
+          "word": "ביחס"
+        },
+        {
+          "id": "this",
+          "atMs": 190010,
+          "word": "זאת"
+        }
+      ]
+    },
+    {
+      "id": "p2-pwd-ls",
+      "startMs": 191590,
+      "endMs": 209090,
+      "title": "pwd ו-ls",
+      "summary": "pwd (print working directory) shows the path of the current working directory. ls lists the files and folders in it.",
+      "narration": "בואו נקליד בטרמינל את הפקודה pwd. אלה ראשי תיבות של Print Working Directory. הפקודה מציגה את הנתיב של תיקיית העבודה הנוכחית שלנו. עכשיו נקליד ls. הפקודה הזאת מציגה את הקבצים והתיקיות שנמצאים בתיקייה הנוכחית.",
+      "visual": {
+        "type": "terminal",
+        "concept": "Two commands typed and answered in a terminal, each with a callout: the three words behind pwd, and what the list of ls contains."
+      },
+      "cues": [
+        {
+          "id": "pwd",
+          "atMs": 193730,
+          "word": "pwd."
+        },
+        {
+          "id": "p",
+          "atMs": 196930,
+          "word": "Print"
+        },
+        {
+          "id": "shows",
+          "atMs": 199730,
+          "word": "הנתיב"
+        },
+        {
+          "id": "ls",
+          "atMs": 203490,
+          "word": "ls."
+        },
+        {
+          "id": "list",
+          "atMs": 206190,
+          "word": "הקבצים"
+        }
+      ]
+    },
+    {
+      "id": "p2-mkdir",
+      "startMs": 209090,
+      "endMs": 234860,
+      "title": "יוצרים תיקייה: mkdir",
+      "summary": "mkdir my_science_project creates a new folder. mkdir is short for make directory. English names with underscores avoid confusion, because a space separates the parts of a command. ls now shows the new folder.",
+      "narration": "ניצור תיקייה חדשה באמצעות הפקודה mkdir, רווח, ואז my_science project, עם קווים תחתונים בין המילים. mkdir היא קיצור של Make Directory. אנחנו משתמשים בשמות באנגלית ובקווים תחתונים במקום רווחים כדי להימנע מבלבול. ב-Bash, רווח משמש בדרך כלל להפרדה בין חלקים שונים של פקודה. אם נריץ שוב ls, נראה שהתיקייה החדשה מופיעה ברשימה.",
+      "visual": {
+        "type": "terminal",
+        "concept": "The command is typed and split into its two parts. The underscores in the name are marked, and a second ls shows the new folder in the list."
+      },
+      "cues": [
+        {
+          "id": "mkdir",
+          "atMs": 211630,
+          "word": "mkdir,"
+        },
+        {
+          "id": "name",
+          "atMs": 214110,
+          "word": "my_science"
+        },
+        {
+          "id": "under",
+          "atMs": 216210,
+          "word": "תחתונים"
+        },
+        {
+          "id": "make",
+          "atMs": 219290,
+          "word": "Make Directory."
+        },
+        {
+          "id": "english",
+          "atMs": 221870,
+          "word": "באנגלית"
+        },
+        {
+          "id": "space",
+          "atMs": 226830,
+          "word": "רווח"
+        },
+        {
+          "id": "ls",
+          "atMs": 231710,
+          "word": "ls,"
+        },
+        {
+          "id": "appears",
+          "atMs": 233910,
+          "word": "מופיעה"
+        }
+      ]
+    },
+    {
+      "id": "p2-cd",
+      "startMs": 234860,
+      "endMs": 249570,
+      "title": "נכנסים לתיקייה: cd",
+      "summary": "cd (change directory) followed by the folder name moves into it. pwd confirms that the path has changed: we now stand in the research folder.",
+      "narration": "כדי להיכנס אליה, נשתמש בפקודה cd, שהיא קיצור של Change Directory, ונכתוב אחריה את שם התיקייה. נריץ שוב pwd. שימו לב שהנתיב השתנה. עכשיו אנחנו עומדים בתוך תיקיית המחקר שלנו.",
+      "visual": {
+        "type": "terminal",
+        "concept": "A terminal beside a small tree. The command is typed, the marker in the tree steps into the new folder, and pwd prints the longer path."
+      },
+      "cues": [
+        {
+          "id": "cd",
+          "atMs": 237350,
+          "word": "cd,"
+        },
+        {
+          "id": "change",
+          "atMs": 239290,
+          "word": "Change"
+        },
+        {
+          "id": "name",
+          "atMs": 241570,
+          "word": "שם"
+        },
+        {
+          "id": "pwd",
+          "atMs": 243290,
+          "word": "pwd."
+        },
+        {
+          "id": "changed",
+          "atMs": 245950,
+          "word": "השתנה."
+        },
+        {
+          "id": "inside",
+          "atMs": 247490,
+          "word": "עומדים"
+        }
+      ]
+    },
+    {
+      "id": "p2-explorer",
+      "startMs": 249570,
+      "endMs": 267320,
+      "title": "אותה תיקייה, שני ממשקים",
+      "summary": "explorer followed by a dot opens the same folder in the Windows graphical interface. The dot stands for the current working directory.",
+      "narration": "אפשר אפילו לפתוח את אותה תיקייה בממשק הגרפי של Windows. נכתוב explorer, רווח ונקודה. הנקודה מייצגת את תיקיית העבודה הנוכחית. סייר הקבצים נפתח בדיוק באותה תיקייה. זו אותה תיקייה באותו מחשב שאנחנו רואים באמצעות שני ממשקים שונים.",
+      "visual": {
+        "type": "comparison",
+        "concept": "The command is typed with its dot marked. An Explorer window opens beside the terminal at the same folder, and a bracket joins the two views as one place."
+      },
+      "cues": [
+        {
+          "id": "gui",
+          "atMs": 252110,
+          "word": "הגרפי"
+        },
+        {
+          "id": "cmd",
+          "atMs": 254130,
+          "word": "explorer,"
+        },
+        {
+          "id": "dot",
+          "atMs": 255710,
+          "word": "ונקודה."
+        },
+        {
+          "id": "means",
+          "atMs": 257250,
+          "word": "מייצגת"
+        },
+        {
+          "id": "opens",
+          "atMs": 260610,
+          "word": "נפתח"
+        },
+        {
+          "id": "same",
+          "atMs": 262870,
+          "word": "אותה"
+        },
+        {
+          "id": "two",
+          "atMs": 266110,
+          "word": "שני"
+        }
+      ]
+    },
+    {
+      "id": "p2-cd-up",
+      "startMs": 267320,
+      "endMs": 298540,
+      "title": "חוזרים למעלה: cd ..",
+      "summary": "cd with two dots goes up to the parent folder; cd with the folder name returns. A new Git Bash starts in the home folder. R and Python also have a working directory, the first thing to check when a file is not found.",
+      "narration": "כדי לחזור לתיקייה שמעלינו נקליד cd, רווח ושתי נקודות. נבדוק שוב באמצעות pwd ונראה שחזרנו לתיקיית האב. עכשיו נחזור לתיקיית המחקר באמצעות cd ושם התיקייה. חשוב לזכור שבפתיחה רגילה של Git Bash אנחנו בדרך כלל מתחילים שוב בתיקיית הבית. גם כשנעבוד בהמשך עם R ו-Python תהיה לנו תיקיית עבודה. אם נקבל הודעת שגיאה שהקובץ לא נמצא, אחד הדברים הראשונים שנרצה לבדוק הוא האם אנחנו נמצאים בתיקייה הנכונה.",
+      "visual": {
+        "type": "terminal",
+        "concept": "Three short commands move the marker up and back down. Two reminders follow: where a new terminal starts, and the first check when a file is not found."
+      },
+      "cues": [
+        {
+          "id": "up",
+          "atMs": 268690,
+          "word": "שמעלינו"
+        },
+        {
+          "id": "dots",
+          "atMs": 271870,
+          "word": "נקודות."
+        },
+        {
+          "id": "pwd",
+          "atMs": 273970,
+          "word": "pwd"
+        },
+        {
+          "id": "parent",
+          "atMs": 276630,
+          "word": "האב."
+        },
+        {
+          "id": "back",
+          "atMs": 277810,
+          "word": "נחזור"
+        },
+        {
+          "id": "start",
+          "atMs": 285270,
+          "word": "מתחילים"
+        },
+        {
+          "id": "rpy",
+          "atMs": 288790,
+          "word": "R"
+        },
+        {
+          "id": "err",
+          "atMs": 292450,
+          "word": "שגיאה"
+        },
+        {
+          "id": "check",
+          "atMs": 297910,
+          "word": "הנכונה."
+        }
+      ]
+    },
+    {
+      "id": "p2-machine-code",
+      "startMs": 298540,
+      "endMs": 317510,
+      "title": "למה צריך שפות תכנות",
+      "summary": "The processor understands machine code of zeros and ones. Writing instructions in it directly would be complicated, slow and error-prone, which is why programming languages exist.",
+      "narration": "זוכרים את המעבד שלנו מתחילת השיעור? אמרנו שהוא מבין הוראות בשפת מכונה שמיוצגת באמצעות אפסים ואחדים. תאורטית, היינו יכולים לכתוב את כל ההוראות שלנו ישירות בשפת מכונה, אבל זה היה מסובך מאוד, איטי מאוד וקל מאוד לטעות. בדיוק בשביל זה קיימות שפות תכנות.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The cook returns with a sheet of zeros and ones. Three drawbacks of writing it by hand stamp onto the sheet, and the heading programming languages replaces it."
+      },
+      "cues": [
+        {
+          "id": "cpu",
+          "atMs": 299410,
+          "word": "המעבד"
+        },
+        {
+          "id": "mc",
+          "atMs": 303090,
+          "word": "מכונה"
+        },
+        {
+          "id": "write",
+          "atMs": 307610,
+          "word": "לכתוב"
+        },
+        {
+          "id": "hard",
+          "atMs": 311510,
+          "word": "מסובך"
+        },
+        {
+          "id": "slow",
+          "atMs": 312630,
+          "word": "איטי"
+        },
+        {
+          "id": "err",
+          "atMs": 314230,
+          "word": "לטעות."
+        },
+        {
+          "id": "langs",
+          "atMs": 316590,
+          "word": "שפות"
+        }
+      ]
+    },
+    {
+      "id": "p2-language",
+      "startMs": 317510,
+      "endMs": 345970,
+      "title": "שפה, תחביר וקוד",
+      "summary": "A programming language is an agreed system of words, symbols and syntax rules that people can read. What we write in it is code, which is still only text: the processor cannot read Python or R, so a program must translate.",
+      "narration": "שפת תכנות היא מערכת מוסכמת של מילים, סימנים וחוקי תחביר שנועדה לאפשר לנו לכתוב הוראות בצורה שבני אדם יכולים להבין. חוקי התחביר האלה נקראים syntax. הטקסט שאנחנו כותבים בשפת תכנות נקרא קוד. אבל הקוד עצמו הוא עדיין רק טקסט. המעבד לא יודע לקרוא ישירות Python או R. אנחנו צריכים תוכנה שתתרגם את ההוראות שלנו לפעולות שהמחשב מסוגל לבצע. יש שתי דרכים מרכזיות לעשות זאת.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Three ingredients assemble into a line of code. The line is shown to the processor, which cannot read it, and a translator block is placed between them."
+      },
+      "cues": [
+        {
+          "id": "words",
+          "atMs": 319930,
+          "word": "מילים,"
+        },
+        {
+          "id": "signs",
+          "atMs": 320390,
+          "word": "סימנים"
+        },
+        {
+          "id": "rules",
+          "atMs": 321050,
+          "word": "וחוקי"
+        },
+        {
+          "id": "human",
+          "atMs": 324890,
+          "word": "אדם"
+        },
+        {
+          "id": "syntax",
+          "atMs": 328050,
+          "word": "syntax."
+        },
+        {
+          "id": "code",
+          "atMs": 331710,
+          "word": "קוד."
+        },
+        {
+          "id": "text",
+          "atMs": 334510,
+          "word": "טקסט."
+        },
+        {
+          "id": "cpu",
+          "atMs": 335110,
+          "word": "המעבד"
+        },
+        {
+          "id": "trans",
+          "atMs": 339650,
+          "word": "שתתרגם"
+        },
+        {
+          "id": "two",
+          "atMs": 344070,
+          "word": "שתי"
+        }
+      ]
+    },
+    {
+      "id": "p2-compiler",
+      "startMs": 345970,
+      "endMs": 374620,
+      "title": "הידור · Compilation",
+      "summary": "A compiler translates the source code ahead of time, for example into a machine-code program file, like a book translator. The result can be used without translating again, but a change to the source needs recompiling.",
+      "narration": "הראשונה נקראת Compilation, הידור. תוכנה שנקראת Compiler או מהדר מתרגמת את קוד המקור מראש, למשל לקובץ תוכנה בשפת מכונה. אפשר לחשוב עליה בתור מתרגם ספרים. הוא מקבל ספר בשפה אחת ומייצר ספר חדש בשפה אחרת. לאחר שהתרגום מסתיים אפשר להשתמש בתוצר בלי לתרגם מחדש את כל הספר בכל פעם. אבל אם נשנה את קוד המקור נצטרך לבצע הידור מחדש של החלקים הרלוונטיים.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "Source file, compiler, program file in a row. Beneath them the same shape as two books with a translator between. A loop arrow from an edited source back through the compiler shows recompilation."
+      },
+      "cues": [
+        {
+          "id": "comp",
+          "atMs": 347350,
+          "word": "Compilation,"
+        },
+        {
+          "id": "compiler",
+          "atMs": 350230,
+          "word": "Compiler"
+        },
+        {
+          "id": "ahead",
+          "atMs": 353430,
+          "word": "מראש,"
+        },
+        {
+          "id": "out",
+          "atMs": 355830,
+          "word": "מכונה."
+        },
+        {
+          "id": "book",
+          "atMs": 358410,
+          "word": "ספרים."
+        },
+        {
+          "id": "in",
+          "atMs": 359730,
+          "word": "ספר"
+        },
+        {
+          "id": "newbook",
+          "atMs": 361970,
+          "word": "חדש"
+        },
+        {
+          "id": "reuse",
+          "atMs": 365550,
+          "word": "להשתמש"
+        },
+        {
+          "id": "change",
+          "atMs": 370170,
+          "word": "נשנה"
+        },
+        {
+          "id": "again",
+          "atMs": 372750,
+          "word": "מחדש"
+        }
+      ]
+    },
+    {
+      "id": "p2-interpreter",
+      "startMs": 374620,
+      "endMs": 405010,
+      "title": "מפרש · Interpreter",
+      "summary": "An interpreter works like a simultaneous interpreter: it takes instructions while we work and gives results immediately. We write one action, see the result and decide on the next. R and Python let us work this way.",
+      "narration": "הדרך השנייה היא באמצעות Interpreter או מפרש. אפשר לחשוב עליו בתור מתורגמן סימולטני. הוא מקבל הוראות בזמן העבודה ומאפשר לנו לבצע אותן ולקבל תוצאות באופן מיידי. זה שימושי מאוד במחקר, משום שאנחנו יכולים לכתוב פעולה אחת, לראות את התוצאה ולהחליט מה תהיה הפעולה הבאה שלנו. צורת העבודה הזאת נקראת עבודה אינטראקטיבית. שתי שפות התכנות שנלמד בקורס, R ו-Python, מאפשרות לנו לעבוד בצורה הזאת באמצעות מפרשים.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "Instructions go in one at a time and each result comes straight back, three times, as a loop of write, see, decide. The term interactive work is set, and R and Python take their place beside the interpreter."
+      },
+      "cues": [
+        {
+          "id": "interp",
+          "atMs": 376610,
+          "word": "Interpreter"
+        },
+        {
+          "id": "sim",
+          "atMs": 380750,
+          "word": "סימולטני."
+        },
+        {
+          "id": "recv",
+          "atMs": 381870,
+          "word": "מקבל"
+        },
+        {
+          "id": "now",
+          "atMs": 386630,
+          "word": "מיידי."
+        },
+        {
+          "id": "one",
+          "atMs": 390670,
+          "word": "אחת,"
+        },
+        {
+          "id": "see",
+          "atMs": 391270,
+          "word": "לראות"
+        },
+        {
+          "id": "decide",
+          "atMs": 392370,
+          "word": "ולהחליט"
+        },
+        {
+          "id": "inter",
+          "atMs": 397170,
+          "word": "אינטראקטיבית."
+        },
+        {
+          "id": "r",
+          "atMs": 400610,
+          "word": "R"
+        },
+        {
+          "id": "py",
+          "atMs": 400890,
+          "word": "ו-Python,"
+        }
+      ]
+    },
+    {
+      "id": "p2-details",
+      "startMs": 405010,
+      "endMs": 424240,
+      "title": "ובפועל",
+      "summary": "In practice the mechanisms are more complex: Python also uses an internal compilation step. The common Python interpreter is itself a program written mainly in C and compiled.",
+      "narration": "בפועל, מנגנוני ההרצה שלהם מורכבים יותר, ופייתון למשל משתמשת גם בשלב פנימי של הידור. אבל מבחינת צורת העבודה שלנו, אנחנו יכולים לתת לה הוראות ולקבל תוצאות מיד. פרט מעניין הוא שהמפרש הנפוץ של פייתון הוא בעצמו תוכנה שנכתבה בעיקר בשפת C ועברה הידור.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The simple picture gains one inner step for Python. A fact card then turns the tables: the interpreter itself went through a compiler."
+      },
+      "cues": [
+        {
+          "id": "complex",
+          "atMs": 407350,
+          "word": "מורכבים"
+        },
+        {
+          "id": "step",
+          "atMs": 411250,
+          "word": "הידור."
+        },
+        {
+          "id": "us",
+          "atMs": 414970,
+          "word": "הוראות"
+        },
+        {
+          "id": "fact",
+          "atMs": 417550,
+          "word": "מעניין"
+        },
+        {
+          "id": "c",
+          "atMs": 422590,
+          "word": "C"
+        },
+        {
+          "id": "compiled",
+          "atMs": 423570,
+          "word": "הידור."
+        }
+      ]
+    },
+    {
+      "id": "p2-bash-is-language",
+      "startMs": 424240,
+      "endMs": 454370,
+      "title": "כבר כתבנו קוד",
+      "summary": "Bash is itself a programming language and its program is a kind of interpreter: echo, cd and pwd were instructions in Bash. Every language has its own rules. Next we install the two interpreters of the course.",
+      "narration": "ויש עוד משהו שאולי יפתיע אתכם. למעשה, כבר כתבנו קוד. Bash היא בעצמה שפת תכנות, והתוכנה שמפרשת את הפקודות שלה היא סוג של מפרש. כל הפקודות שכתבנו עד עכשיו, כמו echo, cd ו-pwd, היו הוראות בשפת Bash. לכל שפת תכנות יש חוקים משלה. הוראה שתקינה בשפה אחת לא בהכרח תהיה תקינה בשפה אחרת. עכשיו נתקין את שני המפרשים שישמשו אותנו בהמשך הקורס, ונראה בדיוק איך זה עובד.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The commands of the lesson so far light up in a terminal and are stamped as code. Bash is labelled language and interpreter, and two empty seats are drawn for the interpreters to be installed."
+      },
+      "cues": [
+        {
+          "id": "surprise",
+          "atMs": 426090,
+          "word": "יפתיע"
+        },
+        {
+          "id": "wrote",
+          "atMs": 428090,
+          "word": "כתבנו"
+        },
+        {
+          "id": "lang",
+          "atMs": 430490,
+          "word": "שפת"
+        },
+        {
+          "id": "interp",
+          "atMs": 434270,
+          "word": "מפרש. כל"
+        },
+        {
+          "id": "echo",
+          "atMs": 437530,
+          "word": "echo,"
+        },
+        {
+          "id": "cd",
+          "atMs": 438110,
+          "word": "cd"
+        },
+        {
+          "id": "pwd",
+          "atMs": 438530,
+          "word": "ו-pwd,"
+        },
+        {
+          "id": "rules",
+          "atMs": 443370,
+          "word": "חוקים"
+        },
+        {
+          "id": "valid",
+          "atMs": 444870,
+          "word": "שתקינה"
+        },
+        {
+          "id": "install",
+          "atMs": 449210,
+          "word": "נתקין"
+        }
+      ]
+    },
+    {
+      "id": "p2-r-install",
+      "startMs": 454370,
+      "endMs": 487140,
+      "title": "מתקינים את R",
+      "summary": "R is a language for data, statistics and scientific research; installing R installs the program that reads and runs R code. From CRAN we choose Download R for Windows, then base, and install with the defaults. Then we reopen Git Bash and type R.",
+      "narration": "R היא שפת תכנות שמשמשת בעיקר לעבודה עם נתונים, סטטיסטיקה ומחקר מדעי. כשאנחנו מתקינים את R, אנחנו למעשה מתקינים את התוכנה שיודעת לקרוא ולהריץ קוד בשפה הזאת. ניכנס לאתר CRAN, המאגר הרשמי של R. נבחר Download R for Windows ואז base. נוריד את קובץ ההתקנה, ונבצע את ההתקנה באמצעות הגדרות ברירת המחדל. בסיום ההתקנה, נסגור את Git Bash ונפתח אותו מחדש. נקליד את האות R באנגלית, באות גדולה, ונלחץ Enter.",
+      "visual": {
+        "type": "walkthrough",
+        "concept": "The letter R with its three fields of use. The installation route follows as chips from the CRAN archive, and at the end a fresh terminal receives the single letter R."
+      },
+      "cues": [
+        {
+          "id": "r",
+          "atMs": 454730,
+          "word": "R"
+        },
+        {
+          "id": "data",
+          "atMs": 457590,
+          "word": "נתונים,"
+        },
+        {
+          "id": "stats",
+          "atMs": 458250,
+          "word": "סטטיסטיקה"
+        },
+        {
+          "id": "sci",
+          "atMs": 459670,
+          "word": "מדעי."
+        },
+        {
+          "id": "interp",
+          "atMs": 463310,
+          "word": "התוכנה"
+        },
+        {
+          "id": "cran",
+          "atMs": 467650,
+          "word": "CRAN,"
+        },
+        {
+          "id": "dl",
+          "atMs": 470690,
+          "word": "Download"
+        },
+        {
+          "id": "base",
+          "atMs": 473030,
+          "word": "base."
+        },
+        {
+          "id": "defaults",
+          "atMs": 477670,
+          "word": "ברירת"
+        },
+        {
+          "id": "reopen",
+          "atMs": 481990,
+          "word": "מחדש."
+        },
+        {
+          "id": "type",
+          "atMs": 483550,
+          "word": "האות"
+        },
+        {
+          "id": "enter",
+          "atMs": 486330,
+          "word": "Enter."
+        }
+      ]
+    },
+    {
+      "id": "p2-r-not-found",
+      "startMs": 487140,
+      "endMs": 506360,
+      "title": "R הותקנה, ובכל זאת",
+      "summary": "Typing R probably gives command not found although R was just installed: the installer usually does not add its folder to PATH, so Bash does not know where to find it. We fix this ourselves.",
+      "narration": "סביר מאוד שנקבל הודעת שגיאה Command Not Found, אבל הרי הרגע התקנו את R, אז מה קרה? זוכרים את רשימת ה-Path? תוכנת ההתקנה של R בדרך כלל לא מוסיפה את תיקיית ההתקנה שלה לרשימה הזאת. לכן, Bash לא יודעת איפה למצוא אותה. אנחנו נפתור את הבעיה בעצמנו.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The error in the terminal beside the address book of PATH. The book is searched from top to bottom and has no entry for R; an empty line waits at its end."
+      },
+      "cues": [
+        {
+          "id": "err",
+          "atMs": 489690,
+          "word": "Command"
+        },
+        {
+          "id": "but",
+          "atMs": 492250,
+          "word": "הרגע"
+        },
+        {
+          "id": "path",
+          "atMs": 495970,
+          "word": "ה-Path?"
+        },
+        {
+          "id": "installer",
+          "atMs": 499150,
+          "word": "מוסיפה"
+        },
+        {
+          "id": "bash",
+          "atMs": 503090,
+          "word": "יודעת"
+        },
+        {
+          "id": "fix",
+          "atMs": 504930,
+          "word": "נפתור"
+        }
+      ]
+    },
+    {
+      "id": "p2-r-folder",
+      "startMs": 506360,
+      "endMs": 531150,
+      "title": "מוצאים את התיקייה של R",
+      "summary": "In File Explorer: drive C, Program Files, R (or the user's local AppData under Programs if installed without administrator rights), the folder with the version number, then bin. We copy the full path from the address bar.",
+      "narration": "נפתח את סייר הקבצים וניכנס לכונן C לתיקיית Program Files ואז לתיקיית R. אם ההתקנה בוצעה ללא הרשאות מנהל, ייתכן שנמצא את R בתיקיית App Data המקומית של המשתמש שלנו, תחת Programs. בתוך תיקיית R נמצאת תיקייה עם מספר הגרסה שהתקנו. ניכנס אליה, ואז לתיקייה שנקראת bin. נעתיק את הנתיב המלא שמופיע בשורת הכתובת.",
+      "visual": {
+        "type": "walkthrough",
+        "concept": "An Explorer address bar grows one folder at a time until it ends in bin. A side note gives the alternative location, and the finished address is marked and copied."
+      },
+      "cues": [
+        {
+          "id": "explorer",
+          "atMs": 507150,
+          "word": "סייר"
+        },
+        {
+          "id": "c",
+          "atMs": 509210,
+          "word": "C"
+        },
+        {
+          "id": "pf",
+          "atMs": 510410,
+          "word": "Program"
+        },
+        {
+          "id": "r",
+          "atMs": 512610,
+          "word": "R."
+        },
+        {
+          "id": "alt",
+          "atMs": 514610,
+          "word": "הרשאות"
+        },
+        {
+          "id": "appdata",
+          "atMs": 517430,
+          "word": "App"
+        },
+        {
+          "id": "ver",
+          "atMs": 523730,
+          "word": "הגרסה"
+        },
+        {
+          "id": "bin",
+          "atMs": 527590,
+          "word": "bin."
+        },
+        {
+          "id": "copy",
+          "atMs": 528370,
+          "word": "נעתיק"
+        }
+      ]
+    },
+    {
+      "id": "p2-env-vars",
+      "startMs": 531150,
+      "endMs": 568764,
+      "title": "מוסיפים את R ל-PATH",
+      "summary": "From the Start menu we open Edit environment variables for your account. Under User variables we select Path, press Edit, then New, paste the copied path and confirm with OK. We have added an address to Bash's address book; Git Bash must be reopened for it to take effect.",
+      "narration": "עכשיו נפתח את תפריט ההתחלה של Windows ונחפש environment variables. נבחר באפשרות Edit Environment variables for your account. משתני סביבה הם הגדרות שתוכנות מקבלות כשהן מתחילות לפעול. בחלק העליון של החלון, תחת user variables, נמצא משתנה שנקרא path. נבחר אותו, נלחץ Edit ואז New. נדביק את הנתיב שהעתקנו ונלחץ OK בכל החלונות. מה עשינו עכשיו? הוספנו כתובת חדשה לספר הכתובות של Bash. כדי שהשינוי ייכנס לתוקף בטרמינל, נסגור את Git Bash ונפתח אותו מחדש. הסיבה לכך היא שהתהליך",
+      "visual": {
+        "type": "walkthrough",
+        "concept": "A simplified settings dialog. The Path row is selected, a new empty line opens in its list and the copied address drops into it. The address book from before gains the same line, and the terminal is closed and reopened."
+      },
+      "cues": [
+        {
+          "id": "start",
+          "atMs": 532730,
+          "word": "ההתחלה"
+        },
+        {
+          "id": "search",
+          "atMs": 534550,
+          "word": "environment"
+        },
+        {
+          "id": "edit",
+          "atMs": 537390,
+          "word": "Edit"
+        },
+        {
+          "id": "def",
+          "atMs": 541350,
+          "word": "הגדרות"
+        },
+        {
+          "id": "user",
+          "atMs": 546170,
+          "word": "user"
+        },
+        {
+          "id": "path",
+          "atMs": 548790,
+          "word": "path."
+        },
+        {
+          "id": "sel",
+          "atMs": 549530,
+          "word": "נבחר"
+        },
+        {
+          "id": "ed",
+          "atMs": 551270,
+          "word": "Edit"
+        },
+        {
+          "id": "new",
+          "atMs": 552410,
+          "word": "New."
+        },
+        {
+          "id": "paste",
+          "atMs": 553290,
+          "word": "נדביק"
+        },
+        {
+          "id": "ok",
+          "atMs": 555590,
+          "word": "OK"
+        },
+        {
+          "id": "what",
+          "atMs": 557550,
+          "word": "עשינו"
+        },
+        {
+          "id": "book",
+          "atMs": 560510,
+          "word": "הכתובות"
+        },
+        {
+          "id": "reopen",
+          "atMs": 564250,
+          "word": "נסגור"
+        }
+      ]
+    }
+  ]
+}

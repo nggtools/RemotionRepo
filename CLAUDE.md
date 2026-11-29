@@ -195,16 +195,29 @@ Speech recognition makes mistakes, including confident ones. In testing, two wor
 - Every scene has `id`, `title`, `summary`, `narration`, `visual.type` and `visual.concept`; the storyboard has `audience`, `goal`, `tone` and a `visualLanguage`.
 - Every storyboard scene is used exactly once as `<NarrationScene id>` in the project, and the code uses no other scene.
 
-To retime a scene or cue, edit `storyboard.json`; the code follows. Types: `src/lib/narration/types.ts`. References: `src/projects/narration-demo/` (short) and `src/projects/cross-domain-limits/` (a 7.5-minute lecture in 18 scenes, with a project-local kit of graphic parts in `kit.tsx`).
+To retime a scene or cue, edit `storyboard.json`; the code follows. Types: `src/lib/narration/types.ts`. References: `src/projects/narration-demo/` (short), `src/projects/cross-domain-limits/` (a 7.5-minute lecture in 18 scenes, with a project-local kit of graphic parts in `kit.tsx`) and `src/projects/r-python/` (a 25-minute lesson on three recordings, 59 scenes, with a kit of windows, terminals and diagrams in `kit/`).
+
+### One video from several recordings
+
+When the owner uploads several recordings for one video, keep them as separate files in the project's `narration/` folder. Do not join them into one file.
+
+- Each recording has its own transcript, corrections and `storyboard.json`. Scene ids must be unique across the project; prefix them by recording (`p1-...`, `p2-...`).
+- In `narration.ts`, list the files in playing order and use `narrationSeriesMetadata({ project, files })` as `calculateMetadata`. The composition receives `parts`; the video is as long as all recordings together, with a short pause between them (`gapSeconds`).
+- In the main component, wrap the scenes and captions of each recording in `<NarrationPart part={parts[n]}>`. Inside it, scenes, captions and cue hooks work on that recording's own timeline.
+- `npm run storyboard -- --project <id> --find "<words>" --narration <name>` and `--init --narration <name>` address one recording.
+- When a recording breaks off in the middle of a sentence, do not edit the file. Give `{ file, playUntilMs }` in `files`, with a time inside the pause after the last complete sentence: playback stops there and later captions are dropped. The storyboard still covers the whole file. Tell the owner where and why playback stops.
 
 ### Building blocks
 
 | Need | Use |
 | --- | --- |
 | Root of a narrated video (plays the recording) | `<NarratedVideo narration={narration}>` |
+| One recording of a video built on several recordings | `<NarrationPart part={parts[n]}>` |
 | A scene timed by the storyboard, cross-faded with its neighbours | `<NarrationScene id="...">` |
 | Frame of a cue, for a component's `delay` | `useCueFrame("cue-id")` |
 | Eased 0-to-1 progress starting on a cue | `useCueProgress("cue-id", { seconds, ease })` |
+| An element that appears on a cue (and may leave on a later one) | `<OnCue cue="id" until="id" from="up">` |
+| A group that follows one cue, item after item | `const stagger = useCueStagger()`, then `stagger("id", index)` |
 | All cues of a scene through one hook, for scenes with many cues | `const cues = useCues()`, then `cues.at("id")`, `cues.frame("id")`, `cues.passed("id")` |
 | Position in the narration, in ms | `useNarrationMs()` |
 | Scene timing and progress | `useScene()` |
@@ -297,7 +310,8 @@ src/
     motion/                <GradientBackground> <InfoCard> <LowerThird> <OrbitRings> <ProgressBar>
     transitions/           fade/slide/wipe/flip/clockWipe, zoomFade, easedTiming
     media/                 createProjectAssets, <MusicBed> <Narration> <VideoClip> <KenBurns>
-    narration/             <NarratedVideo> <NarrationScene>, cue hooks, narrationMetadata
+    narration/             <NarratedVideo> <NarrationPart> <NarrationScene> <OnCue>, cue hooks,
+                           narrationMetadata, narrationSeriesMetadata
     captions/              <AnimatedCaptions> <KineticWords>, caption paging
     visuals/               <Icon> <BarChart> <RingStat> <StepFlow>
     hebrewFonts.ts         loadHebrewFont: Heebo, Rubik, Assistant, Frank Ruhl Libre

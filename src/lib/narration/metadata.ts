@@ -2,7 +2,13 @@ import type { Caption } from "@remotion/captions";
 import { ALL_FORMATS, Input, UrlSource } from "mediabunny";
 import { type CalculateMetadataFunction, staticFile } from "remotion";
 import { DEFAULT_FPS } from "../formats";
-import type { NarrationProps, Storyboard } from "./types";
+import type {
+  NarrationData,
+  NarrationPartData,
+  NarrationProps,
+  NarrationSeriesProps,
+  Storyboard,
+} from "./types";
 
 const loadJson = async <T>(
   url: string,
@@ -54,6 +60,38 @@ const placeholderStoryboard = (
   ],
 });
 
+/** Measures one recording and loads the files written next to it. */
+const loadNarrationData = async (
+  project: string,
+  file: string,
+  abortSignal: AbortSignal,
+): Promise<NarrationData> => {
+  const folder = `projects/${project}/narration`;
+  const stem = file.replace(/\.[^.]+$/, "");
+  const audioSrc = staticFile(`${folder}/${file}`);
+
+  const [durationInSeconds, captions, storyboard] = await Promise.all([
+    measureAudio(audioSrc),
+    loadJson<Caption[]>(
+      staticFile(`${folder}/${stem}/captions.json`),
+      abortSignal,
+    ),
+    loadJson<Storyboard>(
+      staticFile(`${folder}/${stem}/storyboard.json`),
+      abortSignal,
+    ),
+  ]);
+
+  return {
+    audioSrc,
+    durationInSeconds,
+    captions: captions ?? [],
+    storyboard:
+      storyboard ??
+      placeholderStoryboard(Math.round(durationInSeconds * 1000), file),
+  };
+};
+
 type NarrationMetadataOptions = {
   /** Project folder name, as in public/projects/<project>/. */
   readonly project: string;
@@ -87,36 +125,87 @@ export const narrationMetadata =
     tailSeconds = 0.6,
   }: NarrationMetadataOptions): CalculateMetadataFunction<Props> =>
   async ({ props, abortSignal }) => {
-    const folder = `projects/${project}/narration`;
-    const stem = file.replace(/\.[^.]+$/, "");
-    const audioSrc = staticFile(`${folder}/${file}`);
-
-    const [durationInSeconds, captions, storyboard] = await Promise.all([
-      measureAudio(audioSrc),
-      loadJson<Caption[]>(
-        staticFile(`${folder}/${stem}/captions.json`),
-        abortSignal,
-      ),
-      loadJson<Storyboard>(
-        staticFile(`${folder}/${stem}/storyboard.json`),
-        abortSignal,
-      ),
-    ]);
-
-    const durationMs = Math.round(durationInSeconds * 1000);
+    const narration = await loadNarrationData(project, file, abortSignal);
     return {
       fps: DEFAULT_FPS,
       durationInFrames: Math.ceil(
-        (durationInSeconds + tailSeconds) * DEFAULT_FPS,
+        (narration.durationInSeconds + tailSeconds) * DEFAULT_FPS,
       ),
-      props: {
-        ...props,
-        narration: {
-          audioSrc,
-          durationInSeconds,
-          captions: captions ?? [],
-          storyboard: storyboard ?? placeholderStoryboard(durationMs, file),
-        },
-      },
+      props: { ...props, narration },
+    };
+  };
+
+type NarrationSeriesMetadataOptions = {
+  /** Project folder name, as in public/projects/<project>/. */
+  readonly project: string;
+  /**
+   * The recordings, in playing order, inside the project's narration/
+   * folder. Give `playUntilMs` to stop a recording before its end.
+   */
+  readonly files: readonly (
+    | string
+    | { readonly file: string; readonly playUntilMs?: number }
+  )[];
+  /** Pause after each recording, before the next one starts. */
+  readonly gapSeconds?: number;
+  /** Time kept after the last word of the last recording. */
+  readonly tailSeconds?: number;
+};
+
+/**
+ * `calculateMetadata` for a video built on several recordings played one
+ * after another. Every recording keeps its own transcript and storyboard;
+ * the video is as long as all of them together. Place each recording with
+ * `<NarrationPart part={parts[n]}>`.
+ */
+export const narrationSeriesMetadata =
+  <Props extends NarrationSeriesProps>({
+    project,
+    files,
+    gapSeconds = 0.8,
+    tailSeconds = 0.6,
+  }: NarrationSeriesMetadataOptions): CalculateMetadataFunction<Props> =>
+  async ({ props, abortSignal }) => {
+    const loaded = await Promise.all(
+      files.map(async (entry) => {
+        const { file, playUntilMs } =
+          typeof entry === "string"
+            ? { file: entry, playUntilMs: undefined }
+            : entry;
+        const narration = await loadNarrationData(project, file, abortSignal);
+        if (
+          playUntilMs === undefined ||
+          playUntilMs >= narration.durationInSeconds * 1000
+        ) {
+          return narration;
+        }
+
+        return {
+          ...narration,
+          playUntilMs,
+          captions: narration.captions.filter(
+            (caption) => caption.startMs < playUntilMs,
+          ),
+        };
+      }),
+    );
+
+    let fromFrame = 0;
+    const parts: NarrationPartData[] = loaded.map((narration, index) => {
+      const pause = index === loaded.length - 1 ? tailSeconds : gapSeconds;
+      const playedSeconds =
+        narration.playUntilMs === undefined
+          ? narration.durationInSeconds
+          : narration.playUntilMs / 1000;
+      const durationInFrames = Math.ceil((playedSeconds + pause) * DEFAULT_FPS);
+      const part = { ...narration, fromFrame, durationInFrames };
+      fromFrame += durationInFrames;
+      return part;
+    });
+
+    return {
+      fps: DEFAULT_FPS,
+      durationInFrames: Math.max(1, fromFrame),
+      props: { ...props, parts },
     };
   };

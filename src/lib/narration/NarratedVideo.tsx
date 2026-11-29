@@ -1,6 +1,7 @@
 import { Audio } from "@remotion/media";
 import type React from "react";
-import { NarrationContext } from "./context";
+import { Sequence, useVideoConfig } from "remotion";
+import { msToFrame, NarrationContext } from "./context";
 import type { NarrationData } from "./types";
 
 type NarratedVideoProps = {
@@ -20,14 +21,29 @@ export const NarratedVideo: React.FC<NarratedVideoProps> = ({
   volume = 1,
   children,
 }) => {
+  const { fps } = useVideoConfig();
   if (!narration) {
     return null;
   }
 
+  const audio = (
+    <Audio name="Narration" src={narration.audioSrc} volume={volume} />
+  );
+
   return (
     <NarrationContext.Provider value={narration}>
       {children}
-      <Audio name="Narration" src={narration.audioSrc} volume={volume} />
+      {narration.playUntilMs === undefined ? (
+        audio
+      ) : (
+        <Sequence
+          name="Narration (stops early)"
+          layout="none"
+          durationInFrames={Math.max(1, msToFrame(narration.playUntilMs, fps))}
+        >
+          {audio}
+        </Sequence>
+      )}
     </NarrationContext.Provider>
   );
 };

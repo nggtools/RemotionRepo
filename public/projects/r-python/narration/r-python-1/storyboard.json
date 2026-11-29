@@ -1,0 +1,1547 @@
+{
+  "version": 1,
+  "source": {
+    "audio": "r-python-1.wav",
+    "sha256": "c20f44b49d4a48517f4d09b6417da742ec617cb879d41661df742356d4f79d96",
+    "durationMs": 667559
+  },
+  "language": "he",
+  "direction": "rtl",
+  "title": "מהחומרה ועד הקוד הראשון",
+  "audience": "Psychology students and researchers at the start of a course on R and Python, with no programming background.",
+  "goal": "After the lesson the viewer understands the chain from hardware to running code: storage, memory and processor; files, bytes and encodings; the terminal, Bash and PATH; the file system and the working directory; interpreters; and how R and Python are installed and started from Git Bash.",
+  "tone": "Patient, concrete and friendly: a first lesson that builds every concept on an everyday picture and on something the viewer does with their own hands.",
+  "visualLanguage": {
+    "concept": "A bright workbench. Flat paper-coloured canvas, ink-dark type, and simplified windows (terminal, Notepad, Explorer, installer) drawn as diagrams, never as screenshots. The kitchen picture of the first minutes gives three signature colours that stay with their component for the whole lesson.",
+    "palette": {
+      "canvas": "#F5F0E6",
+      "surface": "#FFFFFF",
+      "ink": "#1C2333",
+      "muted": "#6A7286",
+      "line": "#D8D0C0",
+      "storage": "#E48A1F",
+      "ram": "#149C82",
+      "cpu": "#E2504A",
+      "os": "#5757D1",
+      "terminal": "#151B28",
+      "terminalText": "#E7EDF7",
+      "prompt": "#7FE3A4",
+      "error": "#FF8077"
+    },
+    "typography": "Rubik for headings and key terms, Heebo for body text and captions, JetBrains Mono for everything typed into a terminal or an editor. Code and paths are always left-to-right.",
+    "motifs": [
+      "Storage, memory and processor as pantry, worktop and cook, each in its own colour",
+      "A dark terminal window in which commands are typed on the word that names them",
+      "Small file and folder icons with their extension on a badge",
+      "Callouts that explain one part of a line of text",
+      "A chapter strip that shows where the lesson stands"
+    ],
+    "motion": "Every element arrives on the word that names it. Commands are typed, results appear after Enter. Entrances are short rises and scale-ins; nothing loops or moves for decoration."
+  },
+  "scenes": [
+    {
+      "id": "p1-intro",
+      "startMs": 0,
+      "endMs": 23290,
+      "title": "מהחומרה ועד הקוד הראשון",
+      "summary": "Every click or keystroke starts a chain of actions we never see. The lesson follows that chain from the hardware to the first code we run. No prior knowledge is needed.",
+      "narration": "כשאנחנו פותחים תוכנה במחשב, לוחצים על קובץ או אפילו מקלידים משהו במקלדת, אנחנו מפעילים שרשרת שלמה של פעולות, שרובן מתרחשות בלי שאנחנו בכלל מודעים אליהן. בשיעור הזה ננסה להבין את השרשרת הזאת. נתחיל מהחומרה של המחשב ונגיע עד לרגע שבו נכתוב ונריץ את הקוד הראשון שלנו. ולא, לא צריך שום ידע מוקדם בתכנות.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Three everyday actions (open a program, click a file, press a key) feed a chain of five linked stations that draws across the frame: hardware, operating system, files, terminal, code. The first and last stations light up as they are named."
+      },
+      "cues": [
+        {
+          "id": "open",
+          "atMs": 400,
+          "word": "פותחים"
+        },
+        {
+          "id": "file",
+          "atMs": 2500,
+          "word": "קובץ"
+        },
+        {
+          "id": "type",
+          "atMs": 3700,
+          "word": "מקלידים"
+        },
+        {
+          "id": "chain",
+          "atMs": 6240,
+          "word": "שרשרת"
+        },
+        {
+          "id": "lesson",
+          "atMs": 11320,
+          "word": "בשיעור"
+        },
+        {
+          "id": "hardware",
+          "atMs": 14800,
+          "word": "מהחומרה"
+        },
+        {
+          "id": "code",
+          "atMs": 19020,
+          "word": "הקוד"
+        },
+        {
+          "id": "noprior",
+          "atMs": 21960,
+          "word": "ידע"
+        }
+      ]
+    },
+    {
+      "id": "p1-kitchen",
+      "startMs": 23290,
+      "endMs": 37320,
+      "title": "נתחיל במטבח",
+      "summary": "A kitchen with a pantry, a worktop and a cook stands for the three main hardware components.",
+      "narration": "בואו נתחיל דווקא במטבח. דמיינו מטבח שיש בו שלושה דברים מרכזיים מחסן מצרכים, משטח עבודה וטבח. שלושת הדברים האלה מייצגים את שלושת רכיבי החומרה המרכזיים במחשב.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "Three flat illustrations arrive one by one: pantry shelves, a worktop, a cook. Under each, the hardware component it stands for appears in the colour it keeps for the rest of the lesson."
+      },
+      "cues": [
+        {
+          "id": "kitchen",
+          "atMs": 25040,
+          "word": "במטבח."
+        },
+        {
+          "id": "pantry",
+          "atMs": 29330,
+          "word": "מחסן"
+        },
+        {
+          "id": "worktop",
+          "atMs": 30510,
+          "word": "משטח"
+        },
+        {
+          "id": "cook",
+          "atMs": 31450,
+          "word": "וטבח."
+        },
+        {
+          "id": "hardware",
+          "atMs": 35130,
+          "word": "רכיבי"
+        }
+      ]
+    },
+    {
+      "id": "p1-storage",
+      "startMs": 37320,
+      "endMs": 61070,
+      "title": "אחסון · Storage",
+      "summary": "Storage (SSD or hard disk) holds files, photos, programs and data. It is large and keeps its content when the computer is off.",
+      "narration": "הראשון הוא האחסון, או באנגלית, storage. זה יכול להיות כונן SSD או דיסק קשיח. כאן נמצאים הקבצים שלנו, התמונות, התוכנות וכל הנתונים שאנחנו שומרים במחשב. האחסון הוא המחסן של המטבח. הוא גדול יחסית, בדרך כלל מאות גיגאבייטים או אפילו כמה טראבייטים, והמידע שנמצא בו נשמר גם כשהמחשב כבוי.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "The pantry grows large on one side. Boxes labelled files, photos, programs and data land on its shelves. Capacity and the power-off property appear as two facts beside it."
+      },
+      "cues": [
+        {
+          "id": "storage",
+          "atMs": 40290,
+          "word": "storage."
+        },
+        {
+          "id": "ssd",
+          "atMs": 42410,
+          "word": "SSD"
+        },
+        {
+          "id": "disk",
+          "atMs": 43330,
+          "word": "דיסק"
+        },
+        {
+          "id": "files",
+          "atMs": 45330,
+          "word": "הקבצים"
+        },
+        {
+          "id": "photos",
+          "atMs": 46430,
+          "word": "התמונות,"
+        },
+        {
+          "id": "apps",
+          "atMs": 47250,
+          "word": "התוכנות"
+        },
+        {
+          "id": "data",
+          "atMs": 48470,
+          "word": "הנתונים"
+        },
+        {
+          "id": "pantry",
+          "atMs": 51470,
+          "word": "המחסן"
+        },
+        {
+          "id": "size",
+          "atMs": 54830,
+          "word": "מאות"
+        },
+        {
+          "id": "tb",
+          "atMs": 56790,
+          "word": "טראבייטים,"
+        },
+        {
+          "id": "off",
+          "atMs": 59170,
+          "word": "נשמר"
+        }
+      ]
+    },
+    {
+      "id": "p1-ram",
+      "startMs": 61070,
+      "endMs": 84870,
+      "title": "זיכרון העבודה · RAM",
+      "summary": "RAM is the worktop: smaller (8 to 32 GB), much faster to reach, and cleared when the computer is switched off.",
+      "narration": "הרכיב השני הוא זיכרון העבודה, שנקרא RAM. אם האחסון הוא המחסן, זיכרון העבודה הוא השיש שעליו הטבח עובד. הוא קטן יותר, בדרך כלל בין 8 ל-32 גיגאבייטים, אבל הגישה למידע שנמצא בו מהירה בהרבה. כשאנחנו מכבים את המחשב, המידע שנמצא בזיכרון העבודה נמחק, בדיוק כמו שמפנים את משטח העבודה בסוף יום.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "The worktop takes the stage with a few items on it. Two bars compare its size with the pantry, a speed mark shows fast access, and on shutdown the items are wiped off the surface."
+      },
+      "cues": [
+        {
+          "id": "ram",
+          "atMs": 64210,
+          "word": "RAM."
+        },
+        {
+          "id": "worktop",
+          "atMs": 67870,
+          "word": "השיש"
+        },
+        {
+          "id": "size",
+          "atMs": 71790,
+          "word": "8"
+        },
+        {
+          "id": "fast",
+          "atMs": 75950,
+          "word": "מהירה"
+        },
+        {
+          "id": "off",
+          "atMs": 77870,
+          "word": "מכבים"
+        },
+        {
+          "id": "erased",
+          "atMs": 80950,
+          "word": "נמחק,"
+        },
+        {
+          "id": "clear",
+          "atMs": 82550,
+          "word": "שמפנים"
+        }
+      ]
+    },
+    {
+      "id": "p1-cpu",
+      "startMs": 84870,
+      "endMs": 109800,
+      "title": "המעבד · CPU",
+      "summary": "The CPU is the cook. It performs very simple operations (add, compare, move) but billions of them per second, written in machine code of zeros and ones.",
+      "narration": "הרכיב השלישי הוא המעבד, או CPU. זה הטבח שלנו. המעבד יודע לבצע פעולות פשוטות מאוד, למשל לחבר שני מספרים, להשוות ביניהם או להעביר מידע ממקום אחד למקום אחר, אבל הוא מסוגל לבצע מיליארדי פעולות כאלה בשנייה. ההוראות שהמעבד מבין כתובות בשפת מכונה, Machine Code, ומיוצגות באמצעות אפסים ואחדים.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "The cook stands beside three small operation cards: add, compare, move. A counter states billions of operations per second, and a strip of zeros and ones runs beneath as machine code."
+      },
+      "cues": [
+        {
+          "id": "cpu",
+          "atMs": 87370,
+          "word": "CPU."
+        },
+        {
+          "id": "cook",
+          "atMs": 88850,
+          "word": "הטבח"
+        },
+        {
+          "id": "add",
+          "atMs": 93490,
+          "word": "לחבר"
+        },
+        {
+          "id": "compare",
+          "atMs": 95010,
+          "word": "להשוות"
+        },
+        {
+          "id": "move",
+          "atMs": 96470,
+          "word": "להעביר"
+        },
+        {
+          "id": "billions",
+          "atMs": 100330,
+          "word": "מיליארדי"
+        },
+        {
+          "id": "machine",
+          "atMs": 106130,
+          "word": "Machine"
+        },
+        {
+          "id": "bits",
+          "atMs": 108430,
+          "word": "אפסים"
+        }
+      ]
+    },
+    {
+      "id": "p1-os",
+      "startMs": 109800,
+      "endMs": 143235,
+      "title": "מערכת ההפעלה",
+      "summary": "The operating system (Windows, macOS, Linux) manages the kitchen. It mediates between programs and hardware: memory, processor time, files and input.",
+      "narration": "אז יש לנו מחסן, משטח עבודה וטבח. אבל מי מנהל את כל המטבח הזה? כאן נכנסת לתמונה מערכת ההפעלה, Operating System, או בקיצור, OS. במחשב שלנו, מערכת ההפעלה היא Windows. במחשבים אחרים, היא יכולה להיות Mac OS או Linux. מערכת ההפעלה מתווכת בין התוכנות לבין החומרה. היא מנהלת את זיכרון העבודה, מחלקת את זמן המעבד בין התוכנות השונות, קוראת וכותבת קבצים, ודואגת שהמידע שאנחנו מקלידים יגיע לתוכנה הנכונה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The three hardware tiles sit in a row. A wide band for the operating system slides in above them, programs sit above the band, and four duties of the system are listed as they are spoken."
+      },
+      "cues": [
+        {
+          "id": "trio",
+          "atMs": 110710,
+          "word": "מחסן,"
+        },
+        {
+          "id": "who",
+          "atMs": 114550,
+          "word": "מנהל"
+        },
+        {
+          "id": "os",
+          "atMs": 119010,
+          "word": "Operating"
+        },
+        {
+          "id": "short",
+          "atMs": 121290,
+          "word": "OS."
+        },
+        {
+          "id": "win",
+          "atMs": 124590,
+          "word": "Windows."
+        },
+        {
+          "id": "mac",
+          "atMs": 127270,
+          "word": "Mac"
+        },
+        {
+          "id": "linux",
+          "atMs": 128390,
+          "word": "Linux."
+        },
+        {
+          "id": "mediate",
+          "atMs": 130310,
+          "word": "מתווכת"
+        },
+        {
+          "id": "d1",
+          "atMs": 133150,
+          "word": "מנהלת"
+        },
+        {
+          "id": "d2",
+          "atMs": 134790,
+          "word": "מחלקת"
+        },
+        {
+          "id": "d3",
+          "atMs": 137830,
+          "word": "קוראת"
+        },
+        {
+          "id": "d4",
+          "atMs": 139410,
+          "word": "ודואגת"
+        }
+      ]
+    },
+    {
+      "id": "p1-process",
+      "startMs": 143235,
+      "endMs": 170130,
+      "title": "מתוכנה לתהליך",
+      "summary": "A program is a set of instructions stored in a file. When we click its icon the operating system loads it into RAM and the processor runs it. A running program is called a process.",
+      "narration": "ומה היא בעצם תוכנה? תוכנה היא אוסף של הוראות. במקרה של תוכנה כמו המחשבון של Windows, ההוראות האלה נמצאות בקובץ שנשמר באחסון. כל עוד התוכנה לא פועלת, הקובץ פשוט נמצא שם. כשאנחנו לוחצים על האייקון של המחשבון, מערכת ההפעלה טוענת את התוכנה לזיכרון העבודה, ומתחילה להריץ את ההוראות שלה באמצעות המעבד. תוכנה שנמצאת כרגע בהרצה נקראת תהליך, או process.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A program file rests in storage. A click sends a copy across to the worktop, the processor starts stepping through its instructions, and the running copy receives the label process."
+      },
+      "cues": [
+        {
+          "id": "what",
+          "atMs": 144500,
+          "word": "תוכנה?"
+        },
+        {
+          "id": "instr",
+          "atMs": 146820,
+          "word": "הוראות."
+        },
+        {
+          "id": "calc",
+          "atMs": 148860,
+          "word": "המחשבון"
+        },
+        {
+          "id": "stored",
+          "atMs": 152600,
+          "word": "באחסון."
+        },
+        {
+          "id": "idle",
+          "atMs": 154440,
+          "word": "פועלת,"
+        },
+        {
+          "id": "click",
+          "atMs": 157360,
+          "word": "לוחצים"
+        },
+        {
+          "id": "load",
+          "atMs": 160220,
+          "word": "טוענת"
+        },
+        {
+          "id": "run",
+          "atMs": 163180,
+          "word": "להריץ"
+        },
+        {
+          "id": "process",
+          "atMs": 169360,
+          "word": "process."
+        }
+      ]
+    },
+    {
+      "id": "p1-memory-vs-file",
+      "startMs": 170130,
+      "endMs": 189380,
+      "title": "בזיכרון או בקובץ?",
+      "summary": "Data loaded by code lives in RAM. Changing it there does not change the original file in storage until we write or save.",
+      "narration": "להבחנה הזאת יש משמעות חשובה מאוד גם במחקר. כשאנחנו טוענים קובץ נתונים באמצעות קוד, הנתונים נטענים לזיכרון העבודה. אם נשנה אותם בזיכרון, הקובץ המקורי שנמצא באחסון לא בהכרח ישתנה. כדי שהשינויים יישמרו בקובץ, נצטרך לבצע פעולת כתיבה או שמירה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A data file in storage and its copy in memory, side by side. The copy is edited and changes colour while the original stays as it was; a write arrow finally carries the change back."
+      },
+      "cues": [
+        {
+          "id": "research",
+          "atMs": 173100,
+          "word": "במחקר."
+        },
+        {
+          "id": "load",
+          "atMs": 174500,
+          "word": "טוענים"
+        },
+        {
+          "id": "change",
+          "atMs": 179500,
+          "word": "נשנה"
+        },
+        {
+          "id": "original",
+          "atMs": 181440,
+          "word": "המקורי"
+        },
+        {
+          "id": "save",
+          "atMs": 187920,
+          "word": "כתיבה"
+        }
+      ]
+    },
+    {
+      "id": "p1-task-manager",
+      "startMs": 189380,
+      "endMs": 232220,
+      "title": "מנהל המשימות",
+      "summary": "Ctrl+Shift+Esc opens the Windows Task Manager. Performance shows CPU, memory and disk; Processes shows the running programs and the memory each one uses.",
+      "narration": "בואו נראה את כל זה בפעולה. נלחץ במקלדת על control, shift ו-escape בו זמנית. נפתח בפנינו מנהל המשימות של Windows, ה-Task Manager. בלשונית Performance או ביצועים אפשר לראות את שלושת הרכיבים שעליהם דיברנו. CPU הוא המעבד, Memory הוא זיכרון העבודה ודיסק הוא האחסון. אפשר לראות כמה זיכרון יש במחשב, כמה ממנו נמצא בשימוש ועד כמה המעבד עסוק כרגע. נעבור ללשונית Processes ונראה את התוכנות שפועלות כרגע ואת כמות הזיכרון שכל אחת מהן צורכת. נשאיר את מנהל המשימות פתוח בצד. בהמשך נראה איך תוכנות שאנחנו מפעילים מופיעות בו ונעלמות ממנו.",
+      "visual": {
+        "type": "illustration",
+        "concept": "Three key caps are pressed together and a simplified Task Manager opens. Its Performance tab shows three meters in the component colours; then the Processes tab lists running programs with memory bars."
+      },
+      "cues": [
+        {
+          "id": "keys",
+          "atMs": 192860,
+          "word": "control,"
+        },
+        {
+          "id": "shift",
+          "atMs": 193640,
+          "word": "shift"
+        },
+        {
+          "id": "esc",
+          "atMs": 194000,
+          "word": "ו-escape"
+        },
+        {
+          "id": "tm",
+          "atMs": 198600,
+          "word": "ה-Task"
+        },
+        {
+          "id": "perf",
+          "atMs": 200320,
+          "word": "Performance"
+        },
+        {
+          "id": "cpu",
+          "atMs": 205460,
+          "word": "CPU"
+        },
+        {
+          "id": "mem",
+          "atMs": 207340,
+          "word": "Memory"
+        },
+        {
+          "id": "disk",
+          "atMs": 209480,
+          "word": "ודיסק"
+        },
+        {
+          "id": "usage",
+          "atMs": 215220,
+          "word": "בשימוש"
+        },
+        {
+          "id": "procs",
+          "atMs": 219280,
+          "word": "Processes"
+        },
+        {
+          "id": "memcol",
+          "atMs": 222900,
+          "word": "הזיכרון"
+        },
+        {
+          "id": "side",
+          "atMs": 226940,
+          "word": "בצד."
+        }
+      ]
+    },
+    {
+      "id": "p1-basis",
+      "startMs": 232220,
+      "endMs": 243020,
+      "title": "הבסיס לכל השיעור",
+      "summary": "The foundation: information is kept in storage, the operating system loads it into RAM, and the processor performs the operations.",
+      "narration": "וזה בעצם הבסיס לכל מה שנלמד היום. מידע נשמר באחסון, מערכת ההפעלה מנהלת את טעינתו לזיכרון העבודה, והמעבד מבצע את הפעולות.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The three tiles in one line, joined by two arrows that draw in order: storage, loading by the operating system into memory, execution by the processor."
+      },
+      "cues": [
+        {
+          "id": "store",
+          "atMs": 236500,
+          "word": "באחסון,"
+        },
+        {
+          "id": "os",
+          "atMs": 237920,
+          "word": "ההפעלה"
+        },
+        {
+          "id": "ram",
+          "atMs": 240120,
+          "word": "העבודה,"
+        },
+        {
+          "id": "cpu",
+          "atMs": 240680,
+          "word": "והמעבד"
+        }
+      ]
+    },
+    {
+      "id": "p1-bits",
+      "startMs": 243020,
+      "endMs": 279695,
+      "title": "ביטים ובייטים",
+      "summary": "Every file is made of zeros and ones. One such unit is a bit; eight bits make a byte, which can hold 256 values. A thousand bytes are about a kilobyte, a million a megabyte, a billion a gigabyte.",
+      "narration": "אנחנו רגילים לחשוב על קובץ בתור תמונה, מסמך, סרטון או טבלה, אבל מבחינת המחשב, כל הקבצים האלה מורכבים מאותו חומר גלם בדיוק, אפסים ואחדים. כל יחידת מידע שיכולה להיות 0 או 1 נקראת ביט. ביט. 8 ביטים ביחד יוצרים בייט אחד. בייט. באמצעות 8 ביטים אפשר לייצג 256 ערכים שונים. מ-0 ועד 255. אלף בייטים הם בערך קילו-בייט. מיליון בייטים הם מגאבייט. ומיליארד בייטים הם גיגאבייט.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Four file types dissolve into one stream of zeros and ones. A single cell becomes the bit, eight cells group into a byte and count from 0 to 255, and a ladder of three steps shows kilobyte, megabyte and gigabyte."
+      },
+      "cues": [
+        {
+          "id": "image",
+          "atMs": 245440,
+          "word": "תמונה,"
+        },
+        {
+          "id": "doc",
+          "atMs": 246200,
+          "word": "מסמך,"
+        },
+        {
+          "id": "video",
+          "atMs": 247020,
+          "word": "סרטון"
+        },
+        {
+          "id": "table",
+          "atMs": 247820,
+          "word": "טבלה,"
+        },
+        {
+          "id": "raw",
+          "atMs": 253760,
+          "word": "אפסים"
+        },
+        {
+          "id": "bit",
+          "atMs": 259050,
+          "word": "ביט."
+        },
+        {
+          "id": "eight",
+          "atMs": 260650,
+          "word": "8"
+        },
+        {
+          "id": "byte",
+          "atMs": 262550,
+          "word": "בייט"
+        },
+        {
+          "id": "values",
+          "atMs": 266910,
+          "word": "256"
+        },
+        {
+          "id": "range",
+          "atMs": 269150,
+          "word": "מ-0"
+        },
+        {
+          "id": "kb",
+          "atMs": 273790,
+          "word": "קילו-בייט."
+        },
+        {
+          "id": "mb",
+          "atMs": 276170,
+          "word": "מגאבייט."
+        },
+        {
+          "id": "gb",
+          "atMs": 278770,
+          "word": "גיגאבייט."
+        }
+      ]
+    },
+    {
+      "id": "p1-encoding",
+      "startMs": 279695,
+      "endMs": 305260,
+      "title": "קידוד · Encoding",
+      "summary": "An encoding is an agreed dictionary from byte sequences to characters. In ASCII the number 65 is the letter A, but ASCII was made for English and has no Hebrew.",
+      "narration": "אבל איך מספרים הופכים לאותיות? באמצעות משהו שנקרא encoding, או קידוד. קידוד הוא מעין מילון מוסכם, שמאפשר למחשב לדעת איזה רצף של בייטים מייצג איזה תו. למשל, בקידוד הוותיק ASCII, המספר 65 מייצג את האות האנגלית A. הבעיה היא שהקידוד הזה נועד בעיקר לאנגלית, ולא כלל אותיות בעברית או בשפות רבות אחרות.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A dictionary card with one entry that builds from left to right: a byte, the number 65, the letter A. A Hebrew letter then knocks on the same dictionary and finds no entry."
+      },
+      "cues": [
+        {
+          "id": "how",
+          "atMs": 280810,
+          "word": "מספרים"
+        },
+        {
+          "id": "enc",
+          "atMs": 284230,
+          "word": "encoding,"
+        },
+        {
+          "id": "dict",
+          "atMs": 287230,
+          "word": "מילון"
+        },
+        {
+          "id": "ascii",
+          "atMs": 294470,
+          "word": "ASCII,"
+        },
+        {
+          "id": "n65",
+          "atMs": 295830,
+          "word": "65"
+        },
+        {
+          "id": "a",
+          "atMs": 298130,
+          "word": "A."
+        },
+        {
+          "id": "problem",
+          "atMs": 299010,
+          "word": "הבעיה"
+        },
+        {
+          "id": "hebrew",
+          "atMs": 303050,
+          "word": "בעברית"
+        }
+      ]
+    },
+    {
+      "id": "p1-utf8",
+      "startMs": 305260,
+      "endMs": 331220,
+      "title": "UTF-8",
+      "summary": "UTF-8 covers almost every language and emoji. An English letter takes one byte, a Hebrew letter two. Reading a file with the wrong encoding produces gibberish instead of Hebrew.",
+      "narration": "היום, אחד הקידודים הנפוצים ביותר הוא UTF-8. הוא מאפשר לייצג אותיות כמעט מכל השפות בעולם, וגם אימוג'ים. אות אנגלית רגילה תופסת בו בייט אחד. אות עברית רגילה תופסת שני בייטים. אם תוכנה קוראת קובץ באמצעות קידוד שונה מזה שבו הקובץ נכתב, היא עלולה לפרש את הבייטים בצורה שגויה. וזו אחת הסיבות שבגללן אנחנו רואים לפעמים ג'יבריש במקום עברית.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Characters from several scripts gather around the name UTF-8. Two letters are weighed in bytes: one cell for A, two for a Hebrew letter. Then a Hebrew word is read with the wrong dictionary and turns into gibberish."
+      },
+      "cues": [
+        {
+          "id": "utf",
+          "atMs": 308270,
+          "word": "UTF-8."
+        },
+        {
+          "id": "langs",
+          "atMs": 312010,
+          "word": "השפות"
+        },
+        {
+          "id": "emoji",
+          "atMs": 313530,
+          "word": "אימוג'ים."
+        },
+        {
+          "id": "en",
+          "atMs": 314690,
+          "word": "אנגלית"
+        },
+        {
+          "id": "one",
+          "atMs": 316290,
+          "word": "בייט"
+        },
+        {
+          "id": "he",
+          "atMs": 317630,
+          "word": "עברית"
+        },
+        {
+          "id": "two",
+          "atMs": 319090,
+          "word": "שני"
+        },
+        {
+          "id": "wrong",
+          "atMs": 322390,
+          "word": "שונה"
+        },
+        {
+          "id": "gib",
+          "atMs": 329730,
+          "word": "ג'יבריש"
+        }
+      ]
+    },
+    {
+      "id": "p1-file-types",
+      "startMs": 331220,
+      "endMs": 368460,
+      "title": "שני סוגים של קבצים",
+      "summary": "Plain text files (TXT, CSV, code) contain only text. Complex formats such as Excel or Word also hold colours, fonts, formulas, sheets and settings; a modern Excel file is a compressed bundle of files.",
+      "narration": "עכשיו נכיר הבחנה חשובה בין שני סוגים של קבצים. הסוג הראשון הוא plain text או טקסט גולמי. אלה קבצים שמכילים טקסט ללא עיצוב מיוחד. למשל קובץ TXT, קובץ CSV, ובהמשך גם קובצי הקוד שנכתוב בפייתון וב-R. הסוג השני הוא קבצים בפורמט מורכב יותר, כמו קובצי אקסל או וורד. קובץ אקסל יכול להכיל לא רק את הנתונים עצמם, אלא גם צבעים, גופנים, נוסחאות, גיליונות והגדרות שונות. למעשה, קובץ אקסל מודרני הוא חבילה דחוסה של מספר קבצים. בואו נראה את ההבדל.",
+      "visual": {
+        "type": "comparison",
+        "concept": "Two columns. On one side plain-text files appear as simple pages. On the other an Excel file opens like a parcel and its layers come out one by one, before the parcel is strapped shut as a compressed bundle."
+      },
+      "cues": [
+        {
+          "id": "two",
+          "atMs": 333890,
+          "word": "סוגים"
+        },
+        {
+          "id": "plain",
+          "atMs": 336370,
+          "word": "plain"
+        },
+        {
+          "id": "txt",
+          "atMs": 342990,
+          "word": "TXT,"
+        },
+        {
+          "id": "csv",
+          "atMs": 344630,
+          "word": "CSV,"
+        },
+        {
+          "id": "code",
+          "atMs": 346990,
+          "word": "הקוד"
+        },
+        {
+          "id": "complex",
+          "atMs": 351350,
+          "word": "מורכב"
+        },
+        {
+          "id": "excel",
+          "atMs": 353150,
+          "word": "אקסל"
+        },
+        {
+          "id": "word",
+          "atMs": 353890,
+          "word": "וורד."
+        },
+        {
+          "id": "colors",
+          "atMs": 358210,
+          "word": "צבעים,"
+        },
+        {
+          "id": "fonts",
+          "atMs": 358990,
+          "word": "גופנים,"
+        },
+        {
+          "id": "formulas",
+          "atMs": 359830,
+          "word": "נוסחאות,"
+        },
+        {
+          "id": "sheets",
+          "atMs": 360630,
+          "word": "גיליונות"
+        },
+        {
+          "id": "settings",
+          "atMs": 361270,
+          "word": "והגדרות"
+        },
+        {
+          "id": "zip",
+          "atMs": 365410,
+          "word": "דחוסה"
+        }
+      ]
+    },
+    {
+      "id": "p1-extensions",
+      "startMs": 368460,
+      "endMs": 395560,
+      "title": "סיומות קבצים",
+      "summary": "In File Explorer, View, Show, File name extensions reveals each file's extension. It tells the system which program to open the file with; changing it does not change the content.",
+      "narration": "ראשית, נפתח את סייר הקבצים של Windows. בתפריט View נבחר Show ואז File Name Extensions. עכשיו נוכל לראות את הסיומת המלאה של כל קובץ. הסיומת היא החלק שמופיע בסוף שם הקובץ, למשל CSV או XLSX. היא עוזרת למערכת ההפעלה להבין באיזו תוכנה כדאי לפתוח את הקובץ. חשוב להבין ששינוי הסיומת לא משנה את תוכן הקובץ עצמו.",
+      "visual": {
+        "type": "illustration",
+        "concept": "A simplified Explorer window. The menu path is clicked through, and the two files in the list gain their endings, which are highlighted. Two short statements follow: what the extension is for, and what it does not change."
+      },
+      "cues": [
+        {
+          "id": "explorer",
+          "atMs": 369950,
+          "word": "סייר"
+        },
+        {
+          "id": "view",
+          "atMs": 372370,
+          "word": "View"
+        },
+        {
+          "id": "show",
+          "atMs": 373450,
+          "word": "Show"
+        },
+        {
+          "id": "ext",
+          "atMs": 375390,
+          "word": "Extensions."
+        },
+        {
+          "id": "full",
+          "atMs": 377790,
+          "word": "הסיומת"
+        },
+        {
+          "id": "end",
+          "atMs": 381750,
+          "word": "בסוף"
+        },
+        {
+          "id": "csv",
+          "atMs": 383810,
+          "word": "CSV"
+        },
+        {
+          "id": "xlsx",
+          "atMs": 385270,
+          "word": "XLSX."
+        },
+        {
+          "id": "helps",
+          "atMs": 387070,
+          "word": "עוזרת"
+        },
+        {
+          "id": "change",
+          "atMs": 392350,
+          "word": "ששינוי"
+        }
+      ]
+    },
+    {
+      "id": "p1-excel-experiment",
+      "startMs": 395560,
+      "endMs": 419555,
+      "title": "ניסוי קטן באקסל",
+      "summary": "We type the digit 1 in the first cell and save twice: as a regular Excel file and as CSV UTF-8, named 1.xlsx and 1.csv. Then we open both in Notepad.",
+      "narration": "עכשיו נפתח את אקסל ונכתוב בתא הראשון את הספרה אחת. נשמור את הקובץ פעם אחת בפורמט הרגיל של אקסל, ופעם נוספת בפורמט CSV-UTF-8. נקרא לקבצים 1.xlsx ו-1.csv. נסגור את אקסל וננסה לפתוח את שני הקבצים באמצעות פנקס הרשימות של Windows, Notepad.",
+      "visual": {
+        "type": "illustration",
+        "concept": "A small spreadsheet grid receives a single 1. Two files leave it, one for each format, and both travel to a Notepad window."
+      },
+      "cues": [
+        {
+          "id": "excel",
+          "atMs": 396910,
+          "word": "אקסל"
+        },
+        {
+          "id": "one",
+          "atMs": 399410,
+          "word": "אחת."
+        },
+        {
+          "id": "xlsx",
+          "atMs": 402270,
+          "word": "הרגיל"
+        },
+        {
+          "id": "csv",
+          "atMs": 405010,
+          "word": "CSV-UTF-8."
+        },
+        {
+          "id": "n1",
+          "atMs": 408050,
+          "word": "1.xlsx"
+        },
+        {
+          "id": "n2",
+          "atMs": 410370,
+          "word": "ו-1.csv."
+        },
+        {
+          "id": "notepad",
+          "atMs": 418370,
+          "word": "Notepad."
+        }
+      ]
+    },
+    {
+      "id": "p1-notepad-result",
+      "startMs": 419555,
+      "endMs": 453730,
+      "title": "מה רואים בפנקס הרשימות",
+      "summary": "The CSV shows exactly the digit 1. The Excel file shows strange characters, starting with PK, the signature of ZIP files: it is compressed, not broken. The CSV takes a few bytes, the Excel file thousands.",
+      "narration": "בקובץ ה-CSV נראה בדיוק את מה שהיינו מצפים לראות, הספרה 1. אבל בקובץ האקסל נראה רצף של תווים מוזרים. זה לא אומר שהקובץ מקולקל, פנקס הרשימות פשוט מנסה לפרש מידע דחוס כאילו הוא טקסט רגיל. ייתכן שנראה אפילו את האותיות P ו-K בתחילת הקובץ. זוהי החתימה שמאפיינת קובצי זיפ. אם נבדוק את מאפייני שני הקבצים, נגלה שקובץ ה-CSV תופס בייטים בודדים, ואילו קובץ האקסל תופס אלפי בייטים, למרות ששניהם מכילים את אותו הנתון.",
+      "visual": {
+        "type": "comparison",
+        "concept": "Two Notepad windows side by side. One holds a clean 1, the other a block of scrambled characters in which the letters PK are picked out. Two bars under the windows compare the file sizes."
+      },
+      "cues": [
+        {
+          "id": "csv",
+          "atMs": 420980,
+          "word": "ה-CSV"
+        },
+        {
+          "id": "one",
+          "atMs": 425000,
+          "word": "1."
+        },
+        {
+          "id": "weird",
+          "atMs": 428580,
+          "word": "מוזרים."
+        },
+        {
+          "id": "notbroken",
+          "atMs": 430640,
+          "word": "מקולקל,"
+        },
+        {
+          "id": "pk",
+          "atMs": 437880,
+          "word": "P"
+        },
+        {
+          "id": "zip",
+          "atMs": 442240,
+          "word": "זיפ."
+        },
+        {
+          "id": "props",
+          "atMs": 443760,
+          "word": "מאפייני"
+        },
+        {
+          "id": "small",
+          "atMs": 447740,
+          "word": "בודדים,"
+        },
+        {
+          "id": "big",
+          "atMs": 450200,
+          "word": "אלפי"
+        },
+        {
+          "id": "same",
+          "atMs": 452920,
+          "word": "אותו"
+        }
+      ]
+    },
+    {
+      "id": "p1-plain-text-research",
+      "startMs": 453730,
+      "endMs": 469475,
+      "title": "למה טקסט גולמי",
+      "summary": "For research, plain text is an advantage: many programs can read it, it does not depend on one program, and it stays readable in the future. The course therefore uses CSV files.",
+      "narration": "במחקר מדעי יש יתרון גדול לשמירת נתונים כטקסט גולמי. הנתונים נגישים לתוכנות רבות, אינם תלויים בתוכנה מסוימת ואפשר לקרוא ולעבד אותם בקלות גם בעתיד. לכן, בקורס הזה נעבוד הרבה עם קובצי CSV.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A CSV file in the centre with three benefits arriving around it, each with a small icon, and a closing line for the course."
+      },
+      "cues": [
+        {
+          "id": "adv",
+          "atMs": 455440,
+          "word": "יתרון"
+        },
+        {
+          "id": "many",
+          "atMs": 458900,
+          "word": "נגישים"
+        },
+        {
+          "id": "indep",
+          "atMs": 460920,
+          "word": "תלויים"
+        },
+        {
+          "id": "future",
+          "atMs": 464840,
+          "word": "בעתיד."
+        },
+        {
+          "id": "csv",
+          "atMs": 468500,
+          "word": "CSV."
+        }
+      ]
+    },
+    {
+      "id": "p1-gui",
+      "startMs": 469475,
+      "endMs": 486980,
+      "title": "ממשק גרפי · GUI",
+      "summary": "We usually talk to the computer with the mouse: icons, folders, dragging, menus. This is a graphical user interface.",
+      "narration": "רובנו רגילים לתקשר עם המחשב באמצעות העכבר. אנחנו לוחצים על אייקונים, פותחים תיקיות, גוררים קבצים ומשתמשים בתפריטים. צורת העבודה הזאת נקראת GUI, ראשי תיבות של Graphical User Interface, בעברית ממשק משתמש גרפי.",
+      "visual": {
+        "type": "illustration",
+        "concept": "A tiny desktop on which a pointer performs the four actions in turn: clicks an icon, opens a folder, drags a file, opens a menu. The abbreviation then unfolds into its three words."
+      },
+      "cues": [
+        {
+          "id": "mouse",
+          "atMs": 472370,
+          "word": "העכבר."
+        },
+        {
+          "id": "icons",
+          "atMs": 474150,
+          "word": "אייקונים,"
+        },
+        {
+          "id": "folders",
+          "atMs": 475210,
+          "word": "תיקיות,"
+        },
+        {
+          "id": "drag",
+          "atMs": 475930,
+          "word": "גוררים"
+        },
+        {
+          "id": "menus",
+          "atMs": 477630,
+          "word": "בתפריטים."
+        },
+        {
+          "id": "gui",
+          "atMs": 480270,
+          "word": "GUI,"
+        },
+        {
+          "id": "g",
+          "atMs": 482570,
+          "word": "Graphical"
+        },
+        {
+          "id": "heb",
+          "atMs": 485150,
+          "word": "ממשק"
+        }
+      ]
+    },
+    {
+      "id": "p1-cli",
+      "startMs": 486980,
+      "endMs": 514595,
+      "title": "שורת פקודה · CLI",
+      "summary": "Before graphical interfaces, computers were operated with text commands: a command line interface. Instead of clicking an icon we write the program's name; instead of creating a folder with the mouse we write a command.",
+      "narration": "אבל ממשקים גרפיים לא תמיד היו קיימים. לפני שהם הפכו לנפוצים, אחת הדרכים המרכזיות לתקשר עם מחשבים הייתה באמצעות פקודות טקסט. צורת העבודה הזאת נקראת CLI, ראשי תיבות של Command Line Interface, ממשק שורת פקודה. במקום ללחוץ על אייקון כדי לפתוח תוכנה, אנחנו יכולים פשוט לכתוב את השם שלה. במקום ליצור תיקייה באמצעות העכבר, אנחנו יכולים לכתוב פקודה שיוצרת תיקייה.",
+      "visual": {
+        "type": "comparison",
+        "concept": "The abbreviation CLI unfolds over a terminal. Two pairs then face each other: a click beside the typed name of a program, and a mouse-made folder beside a typed command."
+      },
+      "cues": [
+        {
+          "id": "before",
+          "atMs": 488750,
+          "word": "תמיד"
+        },
+        {
+          "id": "text",
+          "atMs": 495750,
+          "word": "טקסט."
+        },
+        {
+          "id": "cli",
+          "atMs": 498250,
+          "word": "CLI,"
+        },
+        {
+          "id": "c",
+          "atMs": 500650,
+          "word": "Command"
+        },
+        {
+          "id": "heb",
+          "atMs": 502950,
+          "word": "שורת"
+        },
+        {
+          "id": "name",
+          "atMs": 507920,
+          "word": "לכתוב"
+        },
+        {
+          "id": "folder",
+          "atMs": 510140,
+          "word": "תיקייה"
+        },
+        {
+          "id": "cmd",
+          "atMs": 512880,
+          "word": "פקודה"
+        }
+      ]
+    },
+    {
+      "id": "p1-reproducibility",
+      "startMs": 514595,
+      "endMs": 544640,
+      "title": "שחזוריות",
+      "summary": "Fifty mouse actions are hard to document and repeat. Fifty text commands can be saved in a file, sent to another researcher and run again. This is reproducibility, a core principle of science.",
+      "narration": "אבל למה שנרצה לעשות את זה? במיוחד כשאנחנו חוקרים בפסיכולוגיה, חשוב שנוכל לשחזר את הפעולות שביצענו. אם ביצענו 50 פעולות באמצעות העכבר כדי לנתח נתונים, יהיה קשה מאוד לתעד ולשחזר אותן בדיוק. לעומת זאת, אם כתבנו 50 פקודות טקסט, אנחנו יכולים לשמור אותן בקובץ, לשלוח אותן לחוקר אחר ולהריץ אותן שוב. העיקרון הזה נקרא רפרודוקטיביות או שחזוריות, והוא אחד העקרונות החשובים ביותר במחקר מדעי.",
+      "visual": {
+        "type": "comparison",
+        "concept": "On one side fifty pointer marks scatter without order. On the other, fifty lines stack into one file that is saved, sent and run again. The principle is named in large type."
+      },
+      "cues": [
+        {
+          "id": "why",
+          "atMs": 515250,
+          "word": "למה"
+        },
+        {
+          "id": "psych",
+          "atMs": 518550,
+          "word": "בפסיכולוגיה,"
+        },
+        {
+          "id": "clicks",
+          "atMs": 522930,
+          "word": "50"
+        },
+        {
+          "id": "hard",
+          "atMs": 526610,
+          "word": "קשה"
+        },
+        {
+          "id": "cmds",
+          "atMs": 531010,
+          "word": "50"
+        },
+        {
+          "id": "save",
+          "atMs": 533130,
+          "word": "לשמור"
+        },
+        {
+          "id": "send",
+          "atMs": 534510,
+          "word": "לשלוח"
+        },
+        {
+          "id": "rerun",
+          "atMs": 536030,
+          "word": "ולהריץ"
+        },
+        {
+          "id": "term",
+          "atMs": 538830,
+          "word": "רפרודוקטיביות"
+        },
+        {
+          "id": "heb",
+          "atMs": 540470,
+          "word": "שחזוריות,"
+        }
+      ]
+    },
+    {
+      "id": "p1-terminal-shell",
+      "startMs": 544640,
+      "endMs": 574105,
+      "title": "טרמינל ו-Shell",
+      "summary": "The terminal is the window we type in. The shell is the program that understands the text, interprets it and carries it out. The terminal is the telephone line, the shell the operator at the other end.",
+      "narration": "עכשיו נכיר שני מושגים שנוטים להתבלבל ביניהם. הראשון הוא טרמינל, טרמינל. הטרמינל הוא החלון שבו אנחנו מקלידים ורואים את התשובות. אבל הטרמינל עצמו לא באמת מבין את הפקודות שאנחנו כותבים. מי שמבינה אותן היא תוכנה שנקראת Shell. ה-Shell מקבלת את הטקסט שלנו, מפרשת אותו ומבצעת את הפעולות שביקשנו. אפשר לחשוב על הטרמינל בתור קו טלפון, ועל ה-Shell בתור המוקדנית שנמצאת בצד השני.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "A window frame labelled terminal, and behind it a second block labelled shell with its three steps. Below, a telephone line joins a handset to an operator."
+      },
+      "cues": [
+        {
+          "id": "term",
+          "atMs": 549490,
+          "word": "טרמינל,"
+        },
+        {
+          "id": "window",
+          "atMs": 552370,
+          "word": "החלון"
+        },
+        {
+          "id": "not",
+          "atMs": 557510,
+          "word": "מבין"
+        },
+        {
+          "id": "shell",
+          "atMs": 561930,
+          "word": "Shell."
+        },
+        {
+          "id": "recv",
+          "atMs": 563410,
+          "word": "מקבלת"
+        },
+        {
+          "id": "interp",
+          "atMs": 565130,
+          "word": "מפרשת"
+        },
+        {
+          "id": "exec",
+          "atMs": 566030,
+          "word": "ומבצעת"
+        },
+        {
+          "id": "phone",
+          "atMs": 570450,
+          "word": "טלפון,"
+        },
+        {
+          "id": "operator",
+          "atMs": 572270,
+          "word": "המוקדנית"
+        }
+      ]
+    },
+    {
+      "id": "p1-bash",
+      "startMs": 574105,
+      "endMs": 588340,
+      "title": "Bash",
+      "summary": "The course uses the Bash shell, common in research environments, Linux servers and supercomputers. Windows does not include it, so we install Git for Windows.",
+      "narration": "ה-Shell שנשתמש בה בקורס נקראת Bash. היא נפוצה מאוד בסביבות מחקר, בשרתי לינוקס ובמחשבי-על. מכיוון ש-Windows לא מגיעה עם Bash כברירת מחדל, נתקין חבילת תוכנה שנקראת Git for Windows.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The name Bash in terminal type with three places where it is at home. A Windows tile shows that Bash is missing, and a package named Git for Windows arrives to fill the gap."
+      },
+      "cues": [
+        {
+          "id": "bash",
+          "atMs": 576490,
+          "word": "Bash."
+        },
+        {
+          "id": "research",
+          "atMs": 578850,
+          "word": "מחקר,"
+        },
+        {
+          "id": "servers",
+          "atMs": 579510,
+          "word": "בשרתי"
+        },
+        {
+          "id": "hpc",
+          "atMs": 580590,
+          "word": "ובמחשבי-על."
+        },
+        {
+          "id": "win",
+          "atMs": 582660,
+          "word": "ש-Windows"
+        },
+        {
+          "id": "git",
+          "atMs": 587200,
+          "word": "Git"
+        }
+      ]
+    },
+    {
+      "id": "p1-git-install",
+      "startMs": 588340,
+      "endMs": 616860,
+      "title": "מתקינים Git for Windows",
+      "summary": "From git-scm.com we download the Windows installer (usually 64-bit) and keep the default settings. The package contains Git, used later in the course, and Git Bash, which we open from the Start menu.",
+      "narration": "ניכנס לאתר git-scm.com, נבחר בהתקנה עבור Windows ונוריד את קובץ ההתקנה שמתאים למחשב שלנו. ברוב המחשבים מדובר בגרסת 64 ביט. נפעיל את ההתקנה, נשאיר את הגדרות ברירת המחדל ונמשיך עד לסיום. החבילה כוללת כלי שנקרא Git, שאותו נכיר בהמשך הקורס, וגם את Git Bash, שבו נשתמש עכשיו. נפתח את תפריט ההתחלה של Windows, נחפש Git Bash ונפעיל אותו.",
+      "visual": {
+        "type": "walkthrough",
+        "concept": "An address bar with the site name, followed by the installation steps as a row of chips. The installed package opens into two tools, and a Start-menu search finds the second one."
+      },
+      "cues": [
+        {
+          "id": "site",
+          "atMs": 589780,
+          "word": "git-scm.com,"
+        },
+        {
+          "id": "win",
+          "atMs": 593840,
+          "word": "Windows"
+        },
+        {
+          "id": "dl",
+          "atMs": 594160,
+          "word": "ונוריד"
+        },
+        {
+          "id": "b64",
+          "atMs": 599360,
+          "word": "64"
+        },
+        {
+          "id": "run",
+          "atMs": 600880,
+          "word": "נפעיל"
+        },
+        {
+          "id": "defaults",
+          "atMs": 603120,
+          "word": "ברירת"
+        },
+        {
+          "id": "git",
+          "atMs": 607320,
+          "word": "Git,"
+        },
+        {
+          "id": "gitbash",
+          "atMs": 610360,
+          "word": "Git Bash,"
+        },
+        {
+          "id": "start",
+          "atMs": 613420,
+          "word": "ההתחלה"
+        },
+        {
+          "id": "search",
+          "atMs": 614540,
+          "word": "נחפש"
+        }
+      ]
+    },
+    {
+      "id": "p1-prompt",
+      "startMs": 616860,
+      "endMs": 645020,
+      "title": "שורת ההנחיה",
+      "summary": "The first line of Git Bash shows the user name, the computer name, MINGW64 and a tilde for the home folder. The dollar sign on the next line means Bash is waiting for a command. This line is the prompt; we do not type the dollar ourselves.",
+      "narration": "ברוכים הבאים לטרמינל! בשורה הראשונה נוכל לראות את שם המשתמש שלנו, את שם המחשב, את הכיתוב MINGW64 שמייצג את הסביבה שמאפשרת ל-Bash לפעול ב-Windows, ואת סימן הטילדה, שמייצג את תיקיית הבית שלנו. בשורה הבאה מופיע סימן דולר. הסימן הזה אומר ש-Bash ממתינה לפקודה. השורה הזאת נקראת פרומפט, שורת הנחיה. אנחנו לא צריכים להקליד בעצמנו את סימן הדולר.",
+      "visual": {
+        "type": "annotated-screen",
+        "concept": "A large terminal with one prompt. Each part of its first line is underlined and explained as it is named, then the dollar sign is singled out as the sign of waiting."
+      },
+      "cues": [
+        {
+          "id": "welcome",
+          "atMs": 616980,
+          "word": "ברוכים"
+        },
+        {
+          "id": "user",
+          "atMs": 621140,
+          "word": "המשתמש"
+        },
+        {
+          "id": "host",
+          "atMs": 622700,
+          "word": "המחשב,"
+        },
+        {
+          "id": "mingw",
+          "atMs": 624180,
+          "word": "MINGW64"
+        },
+        {
+          "id": "tilde",
+          "atMs": 630940,
+          "word": "הטילדה,"
+        },
+        {
+          "id": "dollar",
+          "atMs": 635340,
+          "word": "דולר."
+        },
+        {
+          "id": "wait",
+          "atMs": 637640,
+          "word": "ממתינה"
+        },
+        {
+          "id": "prompt",
+          "atMs": 640360,
+          "word": "פרומפט,"
+        },
+        {
+          "id": "notype",
+          "atMs": 642840,
+          "word": "צריכים"
+        }
+      ]
+    },
+    {
+      "id": "p1-first-commands",
+      "startMs": 645020,
+      "endMs": 667559,
+      "title": "הפקודות הראשונות",
+      "summary": "echo hello returns the word hello, date shows the date and time, whoami shows the user name. Work in a terminal is a loop: write a command, get an answer, and Bash waits for the next one.",
+      "narration": "נכתוב את הפקודה הראשונה שלנו, echo, רווח, ואז hello. נלחץ אנטר. Bash תחזיר לנו את המילה hello. הפקודה date תציג את התאריך והשעה, והפקודה who am i תציג את שם המשתמש שלנו. כך נראית העבודה בטרמינל. אנחנו כותבים פקודה, מקבלים תשובה, ואז Bash ממתינה לפקודה הבאה.",
+      "visual": {
+        "type": "terminal",
+        "concept": "Three commands are typed in a terminal and answered. Beside it a loop of three steps closes: command, answer, waiting."
+      },
+      "cues": [
+        {
+          "id": "echo",
+          "atMs": 647420,
+          "word": "echo,"
+        },
+        {
+          "id": "hello",
+          "atMs": 649320,
+          "word": "hello."
+        },
+        {
+          "id": "enter",
+          "atMs": 650700,
+          "word": "אנטר."
+        },
+        {
+          "id": "out",
+          "atMs": 653020,
+          "word": "hello."
+        },
+        {
+          "id": "date",
+          "atMs": 654400,
+          "word": "date"
+        },
+        {
+          "id": "dateout",
+          "atMs": 655520,
+          "word": "התאריך"
+        },
+        {
+          "id": "whoami",
+          "atMs": 657540,
+          "word": "who"
+        },
+        {
+          "id": "whoout",
+          "atMs": 659100,
+          "word": "המשתמש"
+        },
+        {
+          "id": "loop",
+          "atMs": 662720,
+          "word": "כותבים"
+        },
+        {
+          "id": "ans",
+          "atMs": 664260,
+          "word": "תשובה,"
+        },
+        {
+          "id": "wait",
+          "atMs": 665840,
+          "word": "ממתינה"
+        }
+      ]
+    }
+  ]
+}

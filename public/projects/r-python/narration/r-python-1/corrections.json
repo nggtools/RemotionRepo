@@ -1,0 +1,212 @@
+[
+  {
+    "atMs": 38510,
+    "heard": "האיחסון,",
+    "text": "האחסון,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 50450,
+    "heard": "האיחסון",
+    "text": "האחסון",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 100330,
+    "heard": "מיירדי",
+    "text": "מיליארדי",
+    "note": "billions of operations per second"
+  },
+  {
+    "atMs": 272590,
+    "heard": "ביטים",
+    "text": "בייטים",
+    "note": "a thousand bytes are about a kilobyte"
+  },
+  {
+    "atMs": 275430,
+    "heard": "ביטים",
+    "text": "בייטים",
+    "note": "a million bytes are a megabyte"
+  },
+  {
+    "atMs": 277950,
+    "heard": "ביטים",
+    "text": "בייטים",
+    "note": "a billion bytes are a gigabyte"
+  },
+  {
+    "atMs": 290610,
+    "heard": "ביתים",
+    "text": "בייטים",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 294470,
+    "heard": "ASCY,",
+    "text": "ASCII,",
+    "note": "the ASCII encoding"
+  },
+  {
+    "atMs": 316290,
+    "heard": "בית",
+    "text": "בייט",
+    "note": "one byte"
+  },
+  {
+    "atMs": 319370,
+    "heard": "ביתים.",
+    "text": "בייטים.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 320770,
+    "heard": "כורת",
+    "text": "קוראת",
+    "note": "\"reads a file\""
+  },
+  {
+    "atMs": 325470,
+    "heard": "הביתים",
+    "text": "הבייטים",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 410370,
+    "heard": "ו-1.CSV.",
+    "text": "ו-1.csv.",
+    "note": "file name"
+  },
+  {
+    "atMs": 449220,
+    "heard": "ה-XL",
+    "text": "האקסל",
+    "note": "the Excel file"
+  },
+  {
+    "atMs": 561930,
+    "heard": "של.",
+    "text": "Shell.",
+    "note": "the shell program"
+  },
+  {
+    "atMs": 562890,
+    "heard": "השל",
+    "text": "ה-Shell",
+    "note": "the shell"
+  },
+  {
+    "atMs": 571530,
+    "heard": "השל",
+    "text": "ה-Shell",
+    "note": "the shell"
+  },
+  {
+    "atMs": 574320,
+    "heard": "השל",
+    "text": "ה-Shell",
+    "note": "the shell"
+  },
+  {
+    "atMs": 576490,
+    "heard": "BAS.",
+    "text": "Bash.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 582660,
+    "heard": "שווינדאוס",
+    "text": "ש-Windows",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 584000,
+    "heard": "BAS",
+    "text": "Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 587200,
+    "heard": "GIT",
+    "text": "Git",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 607320,
+    "heard": "Geek,",
+    "text": "Git,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 610360,
+    "heard": "GeekBash,",
+    "text": "Git Bash,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 615240,
+    "heard": "GeekBash",
+    "text": "Git Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 624180,
+    "heard": "M-I-N-G-W-64",
+    "text": "MINGW64",
+    "note": "label in the Git Bash title"
+  },
+  {
+    "atMs": 628720,
+    "heard": "לבאש",
+    "text": "ל-Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 629480,
+    "heard": "בווינדאוס,",
+    "text": "ב-Windows,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 637000,
+    "heard": "שבאש",
+    "text": "ש-Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 647420,
+    "heard": "אקו,",
+    "text": "echo,",
+    "note": "the echo command"
+  },
+  {
+    "atMs": 649320,
+    "heard": "הלו.",
+    "text": "hello.",
+    "note": "the word typed after echo"
+  },
+  {
+    "atMs": 651520,
+    "heard": "באש",
+    "text": "Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 653020,
+    "heard": "הלו.",
+    "text": "hello.",
+    "note": "the output of echo"
+  },
+  {
+    "atMs": 654400,
+    "heard": "דייט",
+    "text": "date",
+    "note": "the date command"
+  },
+  {
+    "atMs": 665600,
+    "heard": "בש",
+    "text": "Bash",
+    "note": "consistent spelling of a technical term"
+  }
+]

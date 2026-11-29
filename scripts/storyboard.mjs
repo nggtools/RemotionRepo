@@ -318,8 +318,30 @@ const checkNarration = ({ projectId, audio, dir }) => {
     }
   }
 
+  // A project built on several recordings uses the scenes of all of them,
+  // so scene ids must be unique across the project's storyboards.
+  const siblingIds = narrationsOf(projectId)
+    .filter((item) => item.dir !== dir)
+    .flatMap((item) => {
+      const file = path.join(item.dir, "storyboard.json");
+      try {
+        return existsSync(file)
+          ? (readJson(file).scenes ?? []).map((scene) => scene.id)
+          : [];
+      } catch {
+        return [];
+      }
+    });
+  for (const id of inStoryboard) {
+    if (siblingIds.includes(id)) {
+      errors.push(
+        `Scene "${id}" is also in the storyboard of another recording of this project. Scene ids must be unique within a project.`,
+      );
+    }
+  }
+
   for (const id of new Set(inCode)) {
-    if (!inStoryboard.includes(id)) {
+    if (!inStoryboard.includes(id) && !siblingIds.includes(id)) {
       errors.push(
         `<NarrationScene id="${id}"> is used in the code but the storyboard has no such scene.`,
       );

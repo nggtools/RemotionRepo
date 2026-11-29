@@ -1,0 +1,652 @@
+{
+  "version": 1,
+  "source": {
+    "audio": "r-python-3.wav",
+    "sha256": "55d2713447ddd7d8bb634e8dd65ccfa8a79a80b402b8e21b05b5bd9326da9f81",
+    "durationMs": 273789
+  },
+  "language": "he",
+  "direction": "rtl",
+  "title": "מהחומרה ועד הקוד הראשון",
+  "audience": "Psychology students and researchers at the start of a course on R and Python, with no programming background.",
+  "goal": "After the lesson the viewer understands the chain from hardware to running code: storage, memory and processor; files, bytes and encodings; the terminal, Bash and PATH; the file system and the working directory; interpreters; and how R and Python are installed and started from Git Bash.",
+  "tone": "Patient, concrete and friendly: a first lesson that builds every concept on an everyday picture and on something the viewer does with their own hands.",
+  "visualLanguage": {
+    "concept": "A bright workbench. Flat paper-coloured canvas, ink-dark type, and simplified windows (terminal, Notepad, Explorer, installer) drawn as diagrams, never as screenshots. The kitchen picture of the first minutes gives three signature colours that stay with their component for the whole lesson.",
+    "palette": {
+      "canvas": "#F5F0E6",
+      "surface": "#FFFFFF",
+      "ink": "#1C2333",
+      "muted": "#6A7286",
+      "line": "#D8D0C0",
+      "storage": "#E48A1F",
+      "ram": "#149C82",
+      "cpu": "#E2504A",
+      "os": "#5757D1",
+      "terminal": "#151B28",
+      "terminalText": "#E7EDF7",
+      "prompt": "#7FE3A4",
+      "error": "#FF8077"
+    },
+    "typography": "Rubik for headings and key terms, Heebo for body text and captions, JetBrains Mono for everything typed into a terminal or an editor. Code and paths are always left-to-right.",
+    "motifs": [
+      "Storage, memory and processor as pantry, worktop and cook, each in its own colour",
+      "A dark terminal window in which commands are typed on the word that names them",
+      "Small file and folder icons with their extension on a badge",
+      "Callouts that explain one part of a line of text",
+      "A chapter strip that shows where the lesson stands"
+    ],
+    "motion": "Every element arrives on the word that names it. Commands are typed, results appear after Enter. Entrances are short rises and scale-ins; nothing loops or moves for decoration."
+  },
+  "scenes": [
+    {
+      "id": "p3-python-intro",
+      "startMs": 0,
+      "endMs": 19260,
+      "title": "Python",
+      "summary": "Python is a very common language, used among other things for data analysis, automation, research and artificial intelligence. We go to python.org, open Downloads and choose Windows.",
+      "narration": "עכשיו נעשה פעולה דומה עם שפת התכנות השנייה שנלמד בקורס, פייתון. פייתון היא שפת תכנות נפוצה מאוד, שמשמשת בין היתר לניתוח נתונים, אוטומציה, מחקר ובינה מלאכותית. ניכנס לאתר python.org, נעבור לתפריט downloads ונבחר windows.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The name Python with four fields of use around it, then an address bar and the two menu steps on the site."
+      },
+      "cues": [
+        {
+          "id": "py",
+          "atMs": 4200,
+          "word": "פייתון."
+        },
+        {
+          "id": "data",
+          "atMs": 9440,
+          "word": "נתונים,"
+        },
+        {
+          "id": "auto",
+          "atMs": 10080,
+          "word": "אוטומציה,"
+        },
+        {
+          "id": "research",
+          "atMs": 11000,
+          "word": "מחקר"
+        },
+        {
+          "id": "ai",
+          "atMs": 12240,
+          "word": "מלאכותית."
+        },
+        {
+          "id": "site",
+          "atMs": 14300,
+          "word": "python.org,"
+        },
+        {
+          "id": "dl",
+          "atMs": 16940,
+          "word": "downloads"
+        },
+        {
+          "id": "win",
+          "atMs": 18480,
+          "word": "windows."
+        }
+      ]
+    },
+    {
+      "id": "p3-python-install",
+      "startMs": 19260,
+      "endMs": 52090,
+      "title": "התיבה החשובה בהתקנה",
+      "summary": "With the classic installer, before pressing Install Now we tick the box Add python.exe to PATH at the bottom of the window. It asks the installer to add Python's folder to PATH for us, instead of doing it by hand as with R.",
+      "narration": "נוריד את גרסת פייתון 3 העדכנית שמתאימה למחשב שלנו. אם אנחנו משתמשים בקובץ ההתקנה הקלאסי, יש דבר אחד חשוב במיוחד שצריך לעשות לפני שלוחצים על install now. בתחתית חלון ההתקנה נמצאת תיבה עם הכיתוב add python.exe to path. נסמן אותה. עכשיו אנחנו כבר יודעים בדיוק מה המשמעות של התיבה הזאת. היא מבקשת מתוכנת ההתקנה להוסיף עבורנו את התיקייה של פייתון לרשימת ה-path, במקום שנצטרך לעשות זאת ידנית, כמו שעשינו עם R.",
+      "visual": {
+        "type": "walkthrough",
+        "concept": "A simplified installer window. Attention moves from the large install button down to the small checkbox, which is ticked. An arrow then carries Python's folder into the PATH list, next to the entry added by hand for R."
+      },
+      "cues": [
+        {
+          "id": "v3",
+          "atMs": 20980,
+          "word": "3"
+        },
+        {
+          "id": "classic",
+          "atMs": 25600,
+          "word": "הקלאסי,"
+        },
+        {
+          "id": "before",
+          "atMs": 29160,
+          "word": "לפני"
+        },
+        {
+          "id": "install",
+          "atMs": 30600,
+          "word": "install"
+        },
+        {
+          "id": "box",
+          "atMs": 33820,
+          "word": "תיבה"
+        },
+        {
+          "id": "add",
+          "atMs": 34920,
+          "word": "add"
+        },
+        {
+          "id": "tick",
+          "atMs": 38540,
+          "word": "נסמן"
+        },
+        {
+          "id": "meaning",
+          "atMs": 41760,
+          "word": "המשמעות"
+        },
+        {
+          "id": "adds",
+          "atMs": 45020,
+          "word": "להוסיף"
+        },
+        {
+          "id": "manual",
+          "atMs": 50360,
+          "word": "ידנית,"
+        },
+        {
+          "id": "r",
+          "atMs": 51780,
+          "word": "R."
+        }
+      ]
+    },
+    {
+      "id": "p3-install-manager",
+      "startMs": 52090,
+      "endMs": 71265,
+      "title": "Python Install Manager",
+      "summary": "If the site offers the Python install manager instead, we can use it and confirm adding the path to PATH if the option appears. Either way the aim is that Bash can find Python. Afterwards the environment variables window shows the added paths.",
+      "narration": "אם האתר מציע לנו את python install manager, במקום קובץ ההתקנה הקלאסי, נוכל להשתמש גם בו, ולאשר את הוספת הנתיב ל-Path אם האפשרות מופיעה. המטרה בשני המקרים היא ש-Bash תדע למצוא את פייתון. בסיום ההתקנה אפשר לפתוח שוב את חלון משתני הסביבה ולראות את הנתיבים שנוספו.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A second route to the same destination: two installer cards lead to one goal line, Bash finds Python. The PATH list then shows its new entries."
+      },
+      "cues": [
+        {
+          "id": "mgr",
+          "atMs": 54460,
+          "word": "manager,"
+        },
+        {
+          "id": "also",
+          "atMs": 57360,
+          "word": "להשתמש"
+        },
+        {
+          "id": "confirm",
+          "atMs": 58260,
+          "word": "ולאשר"
+        },
+        {
+          "id": "goal",
+          "atMs": 61940,
+          "word": "המטרה"
+        },
+        {
+          "id": "find",
+          "atMs": 64520,
+          "word": "למצוא"
+        },
+        {
+          "id": "env",
+          "atMs": 68850,
+          "word": "הסביבה"
+        },
+        {
+          "id": "added",
+          "atMs": 70590,
+          "word": "שנוספו."
+        }
+      ]
+    },
+    {
+      "id": "p3-python-check",
+      "startMs": 71265,
+      "endMs": 101790,
+      "title": "בודקים שההתקנה הצליחה",
+      "summary": "After reopening Git Bash, which python shows the interpreter's path and python --version shows the installed version. If Microsoft Store opens instead, we disable the App Installer shortcuts under Manage app execution aliases in Windows settings.",
+      "narration": "נסגור את Git Bash ונפתח אותו מחדש. נקליד which python. נוכל לראות את הנתיב של המפרש. לאחר מכן נקליד Python, רווח, שני מקפים, ואז version. הפקודה תציג את גרסת פייתון שמותקנת במחשב. אם הפקודה פותחת את Microsoft Store במקום את פייתון, נוכל להיכנס להגדרות של Windows, לחפש Manage App Execution Aliases ולבטל את קיצורי הדרך של App Installer שמפנים לחנות במקום להתקנת פייתון שלנו.",
+      "visual": {
+        "type": "terminal",
+        "concept": "Two checks in a terminal with their answers. A troubleshooting card then slides in for the one known detour, with two switches being turned off."
+      },
+      "cues": [
+        {
+          "id": "reopen",
+          "atMs": 71420,
+          "word": "נסגור"
+        },
+        {
+          "id": "which",
+          "atMs": 74940,
+          "word": "which"
+        },
+        {
+          "id": "path",
+          "atMs": 77320,
+          "word": "הנתיב"
+        },
+        {
+          "id": "ver",
+          "atMs": 83480,
+          "word": "version."
+        },
+        {
+          "id": "shows",
+          "atMs": 85500,
+          "word": "גרסת"
+        },
+        {
+          "id": "store",
+          "atMs": 89460,
+          "word": "Store"
+        },
+        {
+          "id": "settings",
+          "atMs": 91940,
+          "word": "להגדרות"
+        },
+        {
+          "id": "alias",
+          "atMs": 93960,
+          "word": "Manage"
+        },
+        {
+          "id": "off",
+          "atMs": 96040,
+          "word": "ולבטל"
+        }
+      ]
+    },
+    {
+      "id": "p3-python-repl",
+      "startMs": 101790,
+      "endMs": 129310,
+      "title": "מדברים עם Python",
+      "summary": "Typing python starts the interpreter: the line now begins with three greater-than signs, and a python.exe process appears in the Task Manager. 2 + 2 returns 4, and print with a text in quotes returns the text.",
+      "narration": "עכשיו נקליד Python ונלחץ Enter. שימו לב לסימן שמופיע בתחילת השורה. הפעם מופיעים שלושה סימני גדול מ. זה אומר שהמפרש של פייתון מקבל עכשיו את ההוראות שלנו. במנהל המשימות נוכל למצוא את התהליך python.exe. נכתוב 2 ועוד 2. קיבלנו 4. נכתוב print, ובתוך סוגריים ומרכאות את הטקסט Hello Python. קיבלנו את הטקסט.",
+      "visual": {
+        "type": "terminal",
+        "concept": "The terminal changes speaker: after the command, the prompt becomes three greater-than signs, which are marked. Two instructions are typed and answered, while a process row for Python appears at the side."
+      },
+      "cues": [
+        {
+          "id": "type",
+          "atMs": 103100,
+          "word": "Python"
+        },
+        {
+          "id": "enter",
+          "atMs": 104340,
+          "word": "Enter."
+        },
+        {
+          "id": "sign",
+          "atMs": 105740,
+          "word": "לסימן"
+        },
+        {
+          "id": "three",
+          "atMs": 108980,
+          "word": "שלושה"
+        },
+        {
+          "id": "recv",
+          "atMs": 112720,
+          "word": "מקבל"
+        },
+        {
+          "id": "proc",
+          "atMs": 117280,
+          "word": "python.exe."
+        },
+        {
+          "id": "sum",
+          "atMs": 120140,
+          "word": "2"
+        },
+        {
+          "id": "four",
+          "atMs": 122500,
+          "word": "4."
+        },
+        {
+          "id": "print",
+          "atMs": 123760,
+          "word": "print,"
+        },
+        {
+          "id": "text",
+          "atMs": 126720,
+          "word": "Hello"
+        },
+        {
+          "id": "got",
+          "atMs": 128720,
+          "word": "הטקסט."
+        }
+      ]
+    },
+    {
+      "id": "p3-winpty",
+      "startMs": 129310,
+      "endMs": 139810,
+      "title": "אם שורת ההנחיה לא מופיעה",
+      "summary": "If the interpreter shows no prompt in Git Bash, start it with python -i or with winpty python.",
+      "narration": "אם המפרש לא מציג את שורת ההנחיה ב-Git Bash, אפשר לנסות להפעיל אותו באמצעות פייתון עם מקף והאות i, או באמצעות winpty python.",
+      "visual": {
+        "type": "tip",
+        "concept": "A tip card with the two alternative commands, each on its own terminal line."
+      },
+      "cues": [
+        {
+          "id": "if",
+          "atMs": 129760,
+          "word": "המפרש"
+        },
+        {
+          "id": "opt1",
+          "atMs": 135340,
+          "word": "מקף"
+        },
+        {
+          "id": "opt2",
+          "atMs": 138220,
+          "word": "winpty python."
+        }
+      ]
+    },
+    {
+      "id": "p3-name-error",
+      "startMs": 139810,
+      "endMs": 170150,
+      "title": "לכל מפרש השפה שלו",
+      "summary": "Typing pwd inside Python gives a NameError: pwd is a Bash command, but Python is now receiving our instructions and does not know that name. Every interpreter has its own language and rules. exit() returns us to Bash and the dollar sign.",
+      "narration": "עכשיו, בואו ננסה להקליד פקודה שאנחנו כבר מכירים, pwd. קיבלנו שגיאה שנקראת name error. למה? כי pwd היא פקודה שאנחנו מכירים מ-Bash, אבל כרגע מי שמקבלת את ההוראות שלנו היא פייתון. מבחינת פייתון, כתבנו שם שהיא לא מכירה. לכל מפרש יש את השפה שלו ואת החוקים שלו. כדי לצאת מפייתון, נקליד exit עם זוג סוגריים ריקים. סימן הדולר חוזר, ואנחנו שוב עובדים מול Bash.",
+      "visual": {
+        "type": "terminal",
+        "concept": "The familiar command is typed at the Python prompt and answered with an error. Two speakers explain it: Bash knows the word, Python does not. The exit command brings the dollar sign back."
+      },
+      "cues": [
+        {
+          "id": "pwd",
+          "atMs": 143640,
+          "word": "pwd."
+        },
+        {
+          "id": "err",
+          "atMs": 147120,
+          "word": "name"
+        },
+        {
+          "id": "why",
+          "atMs": 148180,
+          "word": "למה?"
+        },
+        {
+          "id": "bash",
+          "atMs": 151680,
+          "word": "מ-Bash,"
+        },
+        {
+          "id": "py",
+          "atMs": 155320,
+          "word": "פייתון."
+        },
+        {
+          "id": "unknown",
+          "atMs": 158360,
+          "word": "מכירה."
+        },
+        {
+          "id": "each",
+          "atMs": 159520,
+          "word": "מפרש"
+        },
+        {
+          "id": "exit",
+          "atMs": 164320,
+          "word": "exit"
+        },
+        {
+          "id": "dollar",
+          "atMs": 167100,
+          "word": "הדולר"
+        },
+        {
+          "id": "back",
+          "atMs": 168540,
+          "word": "שוב"
+        }
+      ]
+    },
+    {
+      "id": "p3-prompts",
+      "startMs": 170150,
+      "endMs": 184780,
+      "title": "מי מקבל את ההוראות?",
+      "summary": "The prompt tells us who is receiving our instructions: a dollar sign is Bash, one greater-than sign is R, three greater-than signs are Python.",
+      "narration": "אז מעכשיו, כשאנחנו מסתכלים על שורת ההנחיה בטרמינל, אנחנו יכולים לדעת מי מקבל את ההוראות שלנו. סימן דולר מייצג את Bash, סימן גדול מ אחד מייצג את R, ושלושה סימני גדול מ מייצגים את פייתון.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Three large prompt signs, each on its own card, each joined to the name of the program that answers behind it."
+      },
+      "cues": [
+        {
+          "id": "who",
+          "atMs": 174820,
+          "word": "מי"
+        },
+        {
+          "id": "bash",
+          "atMs": 177160,
+          "word": "דולר"
+        },
+        {
+          "id": "r",
+          "atMs": 179500,
+          "word": "גדול"
+        },
+        {
+          "id": "py",
+          "atMs": 181900,
+          "word": "ושלושה"
+        }
+      ]
+    },
+    {
+      "id": "p3-script-idea",
+      "startMs": 184780,
+      "endMs": 210280,
+      "title": "מעבודה אינטראקטיבית לסקריפט",
+      "summary": "Interactive work is good for trying things out but not enough for orderly research. We want the sequence of actions in a file, to return to it, change it, share it and run it again. A text file with a sequence of instructions in a programming language is a script.",
+      "narration": "עד עכשיו עבדנו בצורה אינטראקטיבית. כתבנו פקודה אחת, קיבלנו תוצאה, והמשכנו לפקודה הבאה. זו דרך מצוינת להתנסות, אבל היא לא מספיקה כשאנחנו רוצים לבצע מחקר מסודר. אנחנו רוצים לשמור את רצף הפעולות שלנו בקובץ, כדי שנוכל לחזור אליו, לשנות אותו, לשתף אותו ולהריץ אותו שוב. קובץ טקסט שמכיל רצף של הוראות בשפת תכנות נקרא Script או סקריפט.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The loop of command and result on one side. On the other the commands are collected into a file, and four things we can now do with it appear around it. The file receives its name: script."
+      },
+      "cues": [
+        {
+          "id": "inter",
+          "atMs": 186540,
+          "word": "אינטראקטיבית."
+        },
+        {
+          "id": "one",
+          "atMs": 188480,
+          "word": "אחת,"
+        },
+        {
+          "id": "notenough",
+          "atMs": 194380,
+          "word": "מספיקה"
+        },
+        {
+          "id": "file",
+          "atMs": 199520,
+          "word": "בקובץ,"
+        },
+        {
+          "id": "back",
+          "atMs": 200840,
+          "word": "לחזור"
+        },
+        {
+          "id": "change",
+          "atMs": 201680,
+          "word": "לשנות"
+        },
+        {
+          "id": "share",
+          "atMs": 202680,
+          "word": "לשתף"
+        },
+        {
+          "id": "rerun",
+          "atMs": 203440,
+          "word": "ולהריץ"
+        },
+        {
+          "id": "script",
+          "atMs": 208520,
+          "word": "Script"
+        }
+      ]
+    },
+    {
+      "id": "p3-script-create",
+      "startMs": 210280,
+      "endMs": 244960,
+      "title": "יוצרים את הקובץ",
+      "summary": "In Git Bash we enter the research folder with cd and confirm with pwd. touch experiment.py creates an empty file; the ending py marks a Python code file. notepad followed by the file name opens it for editing.",
+      "narration": "עכשיו נכתוב את הסקריפט הראשון שלנו. נחזור ל-Git Bash וניכנס לתיקיית המחקר שיצרנו קודם. אם אנחנו בתיקיית הבית, נוכל לעשות זאת באמצעות הפקודה cd ושם תיקיית המחקר. נריץ pwd כדי לוודא שאנחנו נמצאים במקום הנכון. עכשיו נקליד touch, רווח, ואז experiment.py. הפקודה touch תיצור עבורנו קובץ ריק, והסיומת py מציינת שמדובר בקובץ קוד של פייתון. כדי לפתוח אותו לעריכה, נקליד notepad, רווח, ואת שם הקובץ.",
+      "visual": {
+        "type": "terminal",
+        "concept": "Four commands in a terminal. After the third, an empty file with a py badge appears beside the terminal; the fourth sends it into a Notepad window."
+      },
+      "cues": [
+        {
+          "id": "first",
+          "atMs": 212100,
+          "word": "הראשון"
+        },
+        {
+          "id": "cd",
+          "atMs": 220440,
+          "word": "cd"
+        },
+        {
+          "id": "pwd",
+          "atMs": 223800,
+          "word": "pwd"
+        },
+        {
+          "id": "ok",
+          "atMs": 226840,
+          "word": "הנכון."
+        },
+        {
+          "id": "touch",
+          "atMs": 228560,
+          "word": "touch,"
+        },
+        {
+          "id": "name",
+          "atMs": 230780,
+          "word": "experiment.py."
+        },
+        {
+          "id": "empty",
+          "atMs": 235680,
+          "word": "ריק,"
+        },
+        {
+          "id": "py",
+          "atMs": 236820,
+          "word": "py"
+        },
+        {
+          "id": "notepad",
+          "atMs": 242180,
+          "word": "notepad,"
+        }
+      ]
+    },
+    {
+      "id": "p3-script-code",
+      "startMs": 244960,
+      "endMs": 273789,
+      "title": "שלוש שורות של קוד",
+      "summary": "In Notepad we write three lines: the variable a equals 5, the variable b equals 10, and a print that shows the text the result is followed by the sum of the two variables. The equals sign is assignment: it stores a value under a name.",
+      "narration": "פנקס הרשימות נפתח. נכתוב שלוש שורות של קוד. בשורה הראשונה נכתוב שהמשתנה a שווה 5. בשורה השנייה נכתוב שהמשתנה b שווה 10 ובשורה השלישית נשתמש בפקודה print כדי להציג את הטקסט the result is ואחריו את התוצאה של חיבור שני המשתנים. סימן השווה כאן משמש להשמה ומאפשר לנו לשמור ערך תחת שם מסוים. נשמור את הקובץ באמצעות control ו-s בתחתית החלון של",
+      "visual": {
+        "type": "annotated-screen",
+        "concept": "A Notepad window in which the three lines are typed one after another. Beside it two labelled boxes receive their values, and the equals sign is singled out as the act of storing."
+      },
+      "cues": [
+        {
+          "id": "open",
+          "atMs": 246060,
+          "word": "נפתח."
+        },
+        {
+          "id": "three",
+          "atMs": 247360,
+          "word": "שלוש"
+        },
+        {
+          "id": "l1",
+          "atMs": 249300,
+          "word": "הראשונה"
+        },
+        {
+          "id": "l2",
+          "atMs": 252880,
+          "word": "השנייה"
+        },
+        {
+          "id": "l3",
+          "atMs": 256500,
+          "word": "השלישית"
+        },
+        {
+          "id": "print",
+          "atMs": 258060,
+          "word": "print"
+        },
+        {
+          "id": "text",
+          "atMs": 259980,
+          "word": "the"
+        },
+        {
+          "id": "sum",
+          "atMs": 262800,
+          "word": "חיבור"
+        },
+        {
+          "id": "assign",
+          "atMs": 264720,
+          "word": "השווה"
+        },
+        {
+          "id": "store",
+          "atMs": 267380,
+          "word": "לשמור"
+        }
+      ]
+    }
+  ]
+}

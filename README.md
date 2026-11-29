@@ -47,6 +47,7 @@ Start a Claude Code session on the same branch and write, for example:
 - "Create a video from `uploads/spring-talk.mp3`. Call the project `spring-talk`. Landscape and portrait."
 - For English: "The narration is in English."
 - For a talk that switches between Hebrew and English sentences: "The narration mixes Hebrew and English."
+- For one video from several recordings: upload all of them and write "Create one video from these three recordings, in this order." Claude keeps the files as they are and plays them one after another.
 
 Hebrew is assumed unless you say otherwise. A Hebrew talk that only contains a few English terms counts as Hebrew. If the talk contains names or special terms, list them in your message so they are spelled correctly.
 

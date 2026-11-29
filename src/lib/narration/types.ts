@@ -74,9 +74,28 @@ export type NarrationData = {
   /** One entry per spoken word. */
   readonly captions: Caption[];
   readonly storyboard: Storyboard;
+  /**
+   * Where playback stops, when a recording should not be played to its end
+   * (for example because it breaks off in the middle of a sentence). The
+   * file itself is never changed; captions after this point are dropped.
+   */
+  readonly playUntilMs?: number;
 };
 
 /** Props every narrated composition has. `null` until the metadata is loaded. */
 export type NarrationProps = {
   readonly narration: NarrationData | null;
+};
+
+/** One recording of a video that plays several recordings in a row. */
+export type NarrationPartData = NarrationData & {
+  /** Composition frame at which this recording starts. */
+  readonly fromFrame: number;
+  /** Frames this recording occupies, including the pause after it. */
+  readonly durationInFrames: number;
+};
+
+/** Props of a composition loaded by `narrationSeriesMetadata()`. */
+export type NarrationSeriesProps = {
+  readonly parts: readonly NarrationPartData[] | null;
 };
