@@ -89,6 +89,7 @@ export {
   NarrationScene,
   useCueFrame,
   useCueProgress,
+  useCues,
   useNarration,
   useNarrationMs,
   useScene,

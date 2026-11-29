@@ -84,3 +84,47 @@ export const useCueProgress = (
     ease: options.ease ?? "out",
   });
 };
+
+type CueOptions = { readonly seconds?: number; readonly ease?: EaseName };
+
+/**
+ * All cues of the current scene through one hook, for scenes with many
+ * synchronised moments.
+ *
+ * ```tsx
+ * const cues = useCues();
+ * <div style={{ opacity: cues.at("wall") }} />          // eased 0 to 1 from the cue
+ * <StepFlow steps={[{ title: "...", delay: cues.frame("first") }]} />
+ * ```
+ */
+export const useCues = () => {
+  const current = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const timing = useSceneTiming();
+
+  const frame = (cueId: string): number => {
+    const cue = timing.scene.cues?.find((item) => item.id === cueId);
+    if (!cue) {
+      throw new Error(
+        `Scene "${timing.scene.id}" has no cue "${cueId}" in storyboard.json. ` +
+          `Available: ${(timing.scene.cues ?? []).map((item) => item.id).join(", ") || "none"}.`,
+      );
+    }
+
+    return msToFrame(cue.atMs, fps) - timing.sequenceFrom;
+  };
+
+  return {
+    /** Frame of a cue in the scene's own frame count, for `delay` props. */
+    frame,
+    /** Eased progress from 0 to 1 that starts on the cue. */
+    at: (cueId: string, options: CueOptions = {}): number =>
+      progress(current, {
+        delay: frame(cueId),
+        durationInFrames: (options.seconds ?? 0.6) * fps,
+        ease: options.ease ?? "out",
+      }),
+    /** True once the cue has been reached. */
+    passed: (cueId: string): boolean => current >= frame(cueId),
+  };
+};

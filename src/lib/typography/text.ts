@@ -6,7 +6,9 @@ const RTL_CHARACTERS = /[\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF]/;
  * still laid out correctly.
  */
 export const isRtlText = (text: string): boolean => {
-  const words = text.split(/\s+/).filter(Boolean);
+  // Only words that contain letters decide. Numbers and punctuation are
+  // neutral, so "6 or 7 digits" in Hebrew is still a right-to-left line.
+  const words = text.split(/\s+/).filter((word) => /\p{L}/u.test(word));
   if (words.length === 0) {
     return false;
   }

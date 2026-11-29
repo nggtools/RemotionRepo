@@ -195,7 +195,7 @@ Speech recognition makes mistakes, including confident ones. In testing, two wor
 - Every scene has `id`, `title`, `summary`, `narration`, `visual.type` and `visual.concept`; the storyboard has `audience`, `goal`, `tone` and a `visualLanguage`.
 - Every storyboard scene is used exactly once as `<NarrationScene id>` in the project, and the code uses no other scene.
 
-To retime a scene or cue, edit `storyboard.json`; the code follows. Types: `src/lib/narration/types.ts`. Reference: `src/projects/narration-demo/`.
+To retime a scene or cue, edit `storyboard.json`; the code follows. Types: `src/lib/narration/types.ts`. References: `src/projects/narration-demo/` (short) and `src/projects/cross-domain-limits/` (a 7.5-minute lecture in 18 scenes, with a project-local kit of graphic parts in `kit.tsx`).
 
 ### Building blocks
 
@@ -205,6 +205,7 @@ To retime a scene or cue, edit `storyboard.json`; the code follows. Types: `src/
 | A scene timed by the storyboard, cross-faded with its neighbours | `<NarrationScene id="...">` |
 | Frame of a cue, for a component's `delay` | `useCueFrame("cue-id")` |
 | Eased 0-to-1 progress starting on a cue | `useCueProgress("cue-id", { seconds, ease })` |
+| All cues of a scene through one hook, for scenes with many cues | `const cues = useCues()`, then `cues.at("id")`, `cues.frame("id")`, `cues.passed("id")` |
 | Position in the narration, in ms | `useNarrationMs()` |
 | Scene timing and progress | `useScene()` |
 | Word-synchronised captions (`highlight`, `karaoke`, `pop`) | `<AnimatedCaptions />` |
