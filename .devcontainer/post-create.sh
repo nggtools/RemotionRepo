@@ -10,6 +10,8 @@ npx remotion browser ensure
 
 echo
 echo "Workspace ready."
-echo "  npm run dev      Start Remotion Studio on port 3000"
-echo "  npm run check    Lint, type-check and list compositions"
-echo "  npm run render   Render an MP4 (see README.md)"
+echo "  npm run dev              Start Remotion Studio on port 3000"
+echo "  npm run check            Lint, type-check and verify compositions"
+echo "  npm run stills           Render still frames for a quick visual check"
+echo "  npm run render:preview   Quick Preview MP4 (see README.md)"
+echo "  npm run render:final     Final Render MP4 at 720p"

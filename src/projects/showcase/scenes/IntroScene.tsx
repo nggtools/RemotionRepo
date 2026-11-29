@@ -68,7 +68,11 @@ export const IntroScene: React.FC<IntroSceneProps> = ({
           delay={0.5 * fps}
           stagger={4}
           style={{
-            fontSize: px(118),
+            fontSize: pickByFormat(format, {
+              landscape: px(108),
+              portrait: px(118),
+              square: px(118),
+            }),
             color: midnightTheme.text,
             maxWidth: pickByFormat(format, {
               landscape: "64%",

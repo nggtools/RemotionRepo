@@ -82,7 +82,8 @@ Start a Claude Code cloud session on this repository and describe what you want 
 - "Create a new project called `spring-campaign` with a 20-second portrait video introducing our workshop."
 - "In the Showcase project, change the headline to 'Learning that lasts' and make the accent colour orange."
 - "Add the narration file I uploaded to `public/projects/spring-campaign/narration/` and time the scenes to it."
-- "Render preview stills of all three formats and check that no text is cut off."
+- "Render stills of all three formats and check that no text is cut off."
+- "Render a quick preview of frames 0 to 150 of the portrait version."
 
 Claude reads `CLAUDE.md` at the start of every session. That file describes the project structure, animation conventions, asset rules and validation steps, so you do not need to repeat them. The repository also contains the official Remotion agent skills (in `.agents/skills`), which give Claude current Remotion guidance.
 
@@ -154,13 +155,26 @@ The workspace already includes three open-licensed fonts: Inter (Latin text), He
 | **Use workflow from** | The branch to render. |
 | **Branch to render** | Optional. Type a branch name here only if it differs from the one selected above. |
 | **Composition** | A project name such as `Showcase`, or a full composition ID such as `Showcase-Portrait`. |
-| **Resolution** | `landscape-1920x1080`, `portrait-1080x1920`, `square-1080x1080`, or `composition-default`. |
-| **Quality** | `preview` (half-size, fast, for checking) or `final` (full-size, for delivery). |
-| **Frame range** | Optional, for example `0-89` to render only the first three seconds. |
+| **Format** | `landscape-1280x720`, `portrait-720x1280`, `square-720x720`, or `composition-default`. |
+| **Profile** | `preview` for a Quick Preview, or `final` for the Final Render (see below). |
+| **Frame range** | Optional, for example `0-89` to render only the first three seconds. Useful for checking one scene. |
 
 3. Tap the green **Run workflow** button. A new run appears in the list after a few seconds.
 
-With a project name and a resolution, the workflow renders the matching registered composition (`Showcase` + portrait gives `Showcase-Portrait`).
+With a project name and a format, the workflow renders the matching registered composition (`Showcase` + portrait gives `Showcase-Portrait`).
+
+### The two profiles
+
+| Profile | Picture size | Purpose |
+| --- | --- | --- |
+| **Quick Preview** (`preview`) | Half the final width and height, for example 640 x 360 | Reviewing timing and content. Smaller file, lower picture quality. |
+| **Final Render** (`final`) | Full 720p, for example 1280 x 720 | Publication. Good quality at a moderate file size. |
+
+Both produce an MP4 with H.264 video at 30 frames per second and AAC audio at 128 kbps. The sample video (15 seconds) is about 0.7 MB as a Quick Preview and about 1 MB as a Final Render.
+
+720p is the standard and the upper limit for this workspace, because it keeps rendering fast on the small machines that GitHub provides. If you need a larger video for a specific purpose, ask Claude for it explicitly.
+
+On the sample video, both profiles took about the same time to render. The Quick Preview saves download size rather than waiting time. To check something quickly, render a frame range, or ask Claude for still images.
 
 ### Download the video
 
@@ -169,15 +183,26 @@ With a project name and a resolution, the workflow renders the matching register
 
 Rendered files are deleted automatically to keep storage usage low: **previews after 1 day, finals after 3 days**. Download what you need promptly; you can always render again.
 
-Every video is encoded as H.264 MP4 with AAC audio, which plays on all common devices and platforms.
-
 ### Render inside a Codespace (optional)
 
 ```bash
-npm run render -- --comp Showcase --format portrait --quality preview
+npm run render:preview -- --comp Showcase --format portrait
+npm run render:final -- --comp Showcase --format all
 ```
 
-The file is written to the `out/` folder. Long-press it in the file explorer and choose **Download**. For full-length final renders, the GitHub Actions workflow is the better choice: it does not use Codespaces time and runs on a clean machine.
+Files are written to the `out/` folder. Long-press a file in the file explorer and choose **Download**. `--format all` renders landscape, portrait and square in one go. For full-length final renders, the GitHub Actions workflow is the better choice: it does not use Codespaces time and runs on a clean machine.
+
+To look at single frames instead of a video, which takes a few seconds:
+
+```bash
+npm run stills -- --comp Showcase --format all
+```
+
+The images appear in `out/stills/`.
+
+### Large photos and video clips
+
+Photos from a phone and high-resolution clips contain far more detail than a 720p video can show, and they slow rendering considerably. Before each render, the workspace automatically prepares smaller working copies of such files. Your uploaded files are never changed, and the sound of a clip is kept exactly as it is. You do not need to do anything.
 
 ## 8. Start a new video project
 
@@ -202,7 +227,8 @@ Projects are isolated from one another. A project uses only its own files plus t
 | `src/projects/` | One folder per video project. `showcase` is the sample; `_template` is the starting point for new projects. |
 | `src/lib/` | Shared building blocks: animated titles, counters, lower thirds, backgrounds, transitions, music and video helpers, format-aware layout. |
 | `public/` | Media: `projects/<name>/`, `shared/` and `fonts/`. |
-| `scripts/` | Render, new-project, sync and validation scripts. |
+| `scripts/` | Render, stills, benchmark, media preparation, new-project, sync and validation scripts. |
+| `render-settings.json` | Limits for media preparation and measured rendering settings. |
 | `.devcontainer/` | The Codespaces environment definition. |
 | `.github/workflows/render.yml` | The **Render video** workflow. |
 | `.agents/skills/` | Official Remotion skills for AI coding agents. |
@@ -212,9 +238,9 @@ Every project supports three formats from one piece of code:
 
 | Format | Size | Typical use |
 | --- | --- | --- |
-| Landscape 16:9 | 1920 x 1080 | Presentations, YouTube, websites |
-| Portrait 9:16 | 1080 x 1920 | Stories, Reels, Shorts |
-| Square 1:1 | 1080 x 1080 | Social feeds |
+| Landscape 16:9 | 1280 x 720 | Presentations, YouTube, websites |
+| Portrait 9:16 | 720 x 1280 | Stories, Reels, Shorts |
+| Square 1:1 | 720 x 720 | Social feeds |
 
 ## 10. Command reference
 
@@ -224,10 +250,15 @@ Run these in a Codespace terminal. Claude Code uses the same commands.
 | --- | --- |
 | `npm run dev` | Start Remotion Studio on port 3000 |
 | `npm run sync -- <branch>` | Switch to a branch and download the latest changes |
-| `npm run check` | Check code quality, project isolation, and list all compositions |
-| `npm run compositions` | List composition IDs |
-| `npm run render -- --comp <name> --format <format> --quality <preview or final>` | Render an MP4 into `out/` |
+| `npm run check` | Check code quality, project isolation, and that every composition is 720p at 30 fps |
+| `npm run compositions` | List composition IDs, sizes and durations |
+| `npm run stills -- --comp <name> --format all` | Render still images into `out/stills/` |
+| `npm run render:preview -- --comp <name> --format <format>` | Quick Preview MP4 into `out/` |
+| `npm run render:final -- --comp <name> --format <format>` | Final Render MP4 into `out/` |
+| `npm run benchmark -- --comp <name>` | Measure how fast a composition renders on the current machine |
 | `npm run new-project -- <name>` | Create a new video project |
+
+Add `--frames 0-89` to a render command to render only part of a video. `<format>` is `landscape`, `portrait`, `square` or `all`.
 
 ## 11. Costs and licensing
 
@@ -249,6 +280,8 @@ Fonts in `public/fonts` are distributed under the SIL Open Font License; the lic
 | Studio does not show Claude's latest change | Run `npm run sync -- <branch-name>` in the Codespace. |
 | `npm run sync` stops with a message about both sides having changed | Commit your Codespaces work first, then run the command shown in the message, or ask Claude to reconcile the branch. |
 | A file will not upload | It is probably over 25 MB (website) or 100 MB (GitHub limit). Compress or shorten it. |
+| A render takes much longer than expected | Ask Claude to benchmark the composition. Very large video clips and heavy visual effects are the usual causes. |
+| A photo or clip looks soft when zoomed in | Ask Claude to use the original file for that item instead of the smaller working copy. |
 | Text looks different from Studio in the rendered file | Use the bundled fonts or add your font file to the project so both environments use the same one. |
 | The Codespace feels slow | When creating it, choose **New with options** and pick a larger machine type. Larger machines use the allowance faster. |
 

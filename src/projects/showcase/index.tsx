@@ -17,8 +17,8 @@ export const ShowcaseCompositions: React.FC = () => {
         schema={showcaseSchema}
         durationInFrames={456}
         fps={30}
-        width={1920}
-        height={1080}
+        width={1280}
+        height={720}
         defaultProps={{
           headline: "Produce video in the cloud.",
           highlight: "cloud",
@@ -31,8 +31,8 @@ export const ShowcaseCompositions: React.FC = () => {
         schema={showcaseSchema}
         durationInFrames={456}
         fps={30}
-        width={1080}
-        height={1920}
+        width={720}
+        height={1280}
         defaultProps={{
           headline: "Produce video in the cloud.",
           highlight: "cloud",
@@ -45,8 +45,8 @@ export const ShowcaseCompositions: React.FC = () => {
         schema={showcaseSchema}
         durationInFrames={456}
         fps={30}
-        width={1080}
-        height={1080}
+        width={720}
+        height={720}
         defaultProps={{
           headline: "Produce video in the cloud.",
           highlight: "cloud",

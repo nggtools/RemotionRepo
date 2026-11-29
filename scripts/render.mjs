@@ -1,248 +1,273 @@
 #!/usr/bin/env node
 /**
- * Renders a composition to an H.264 MP4 with a named quality preset.
- * Used locally, in Codespaces and by the GitHub Actions workflow, so every
- * environment renders the same way.
+ * Renders compositions to MP4 (H.264 video, AAC audio at 128 kbps) with one
+ * of the two standard profiles. Codespaces, Claude Code sessions and the
+ * GitHub Actions workflow all render through this script.
  *
- *   npm run render -- --comp Showcase --format portrait --quality preview
+ *   npm run render:preview -- --comp Showcase --format portrait
+ *   npm run render:final   -- --comp Showcase --format all
+ *
+ * Profiles
+ *   preview   Quick Preview: half the final width and height, CRF 28, x264 ultrafast.
+ *   final     Final Render: full 720p size, CRF 23, x264 veryfast.
  *
  * Options
- *   --comp <id>        Composition ID, or a project prefix such as "Showcase".
- *   --format <name>    landscape | portrait | square | default   (default: default)
- *   --quality <name>   preview | final                            (default: preview)
- *   --frames <range>   Optional frame range, e.g. 0-89.
- *   --props <value>    Optional input props: inline JSON or a path to a JSON file.
- *   --out <file>       Optional output path. Default: out/<id>-<quality>.mp4
- *   --tag <text>       Optional suffix for the default file name, e.g. a run number.
- *   --list             Print the available composition IDs and exit.
+ *   --comp <id>          Composition ID, or a project name such as "Showcase".
+ *   --format <names>     landscape | portrait | square | default | all, or a
+ *                        comma-separated list. Default: default.
+ *   --profile <name>     preview | final. Default: preview.
+ *   --frames <range>     Render only a frame range, e.g. 0-89, to test one scene.
+ *   --props <value>      Input props: inline JSON or a path to a JSON file.
+ *   --concurrency <n>    Browser tabs rendering in parallel. Default: chosen
+ *                        from CPU cores, memory and saved benchmark results.
+ *   --resolution <px>    Short side of the final output. 720 is the default and
+ *                        the maximum; pass a larger value only when the owner
+ *                        has explicitly asked for it.
+ *   --out <file>         Output path (single format only). Default:
+ *                        out/<id>-<profile>.mp4
+ *   --tag <text>         Suffix for the default file name, e.g. a run number.
+ *   --list               Print the registered compositions and exit.
+ *
+ * The project is bundled once and one browser is opened; both are reused
+ * for every format rendered in the same run.
  */
-import { spawnSync } from "node:child_process";
-import { appendFileSync, existsSync, mkdirSync, statSync } from "node:fs";
+import { renderMedia } from "@remotion/renderer";
+import { appendFileSync, mkdirSync, statSync } from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import {
+  DEFAULT_FPS,
+  DEFAULT_RESOLUTION,
+  ENCODING,
+  FORMATS,
+  openSession,
+  parseArgs,
+  parseFrameRange,
+  pickConcurrency,
+  planOutput,
+  PROFILES,
+  readProps,
+  RenderError,
+  resolveComposition,
+  root,
+  runMain,
+} from "./lib/engine.mjs";
+import { optimizeAssets } from "./optimize-assets.mjs";
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const remotionBin = path.join(root, "node_modules", ".bin", "remotion");
-
-const FORMATS = {
-  landscape: { width: 1920, height: 1080 },
-  portrait: { width: 1080, height: 1920 },
-  square: { width: 1080, height: 1080 },
-};
-
-// Preview: half resolution and fast encoding, for checking timing and layout.
-// Final: full resolution at a visually lossless quality level.
-const QUALITY = {
-  preview: [
-    "--scale=0.5",
-    "--crf=28",
-    "--jpeg-quality=70",
-    "--x264-preset=veryfast",
-  ],
-  final: ["--scale=1", "--crf=18", "--jpeg-quality=95", "--x264-preset=medium"],
-};
-
-const fail = (message) => {
-  console.error(`\nRender stopped: ${message}\n`);
-  process.exit(1);
-};
-
-const parseArgs = (argv) => {
-  const options = { format: "default", quality: "preview" };
-  for (let i = 0; i < argv.length; i++) {
-    const arg = argv[i];
-    if (arg === "--list") {
-      options.list = true;
-      continue;
+const formatList = (value) => {
+  const names =
+    value === "all"
+      ? Object.keys(FORMATS)
+      : value.split(",").map((name) => name.trim());
+  for (const name of names) {
+    if (name !== "default" && !FORMATS[name]) {
+      throw new RenderError(
+        `Unknown format "${name}". Use landscape, portrait, square, default or all.`,
+      );
     }
-
-    const match =
-      /^--(comp|format|quality|frames|props|out|tag)(?:=(.*))?$/.exec(arg);
-    if (!match) {
-      fail(`Unknown option "${arg}". See the header of scripts/render.mjs.`);
-    }
-
-    const value = match[2] ?? argv[++i];
-    if (value === undefined || value === "") {
-      // An empty value means "not set"; the workflow passes optional inputs this way.
-      continue;
-    }
-
-    options[match[1]] = value.trim();
   }
 
-  return options;
+  return [...new Set(names)];
 };
 
-const run = (args, { capture = false } = {}) => {
-  const result = spawnSync(remotionBin, args, {
-    cwd: root,
-    encoding: "utf8",
-    stdio: capture ? ["ignore", "pipe", "inherit"] : "inherit",
+runMain(async () => {
+  const options = parseArgs(process.argv.slice(2), {
+    values: [
+      "comp",
+      "format",
+      "profile",
+      "quality", // Earlier name of --profile, still accepted.
+      "frames",
+      "props",
+      "concurrency",
+      "resolution",
+      "out",
+      "tag",
+    ],
+    flags: ["list"],
   });
-  if (result.error) {
-    fail(
-      `Could not start Remotion (${result.error.message}). Run "npm ci" first.`,
+
+  const profile = options.profile ?? options.quality ?? "preview";
+  if (!PROFILES[profile]) {
+    throw new RenderError(
+      `Unknown profile "${profile}". Use preview or final.`,
     );
   }
 
-  if (result.status !== 0) {
-    process.exit(result.status ?? 1);
-  }
+  const formats = formatList(options.format ?? "default");
+  const frameRange = options.frames ? parseFrameRange(options.frames) : null;
+  const inputProps = readProps(options.props);
 
-  return result.stdout ?? "";
-};
-
-const listCompositions = () => {
-  const output = run(["compositions", "--quiet"], { capture: true });
-  const lines = output
-    .split("\n")
-    .map((line) => line.trim())
-    .filter(Boolean);
-  return (lines.at(-1) ?? "").split(/\s+/).filter(Boolean);
-};
-
-const capitalise = (word) => word.charAt(0).toUpperCase() + word.slice(1);
-
-/**
- * Maps the requested composition and format to a registered ID.
- *
- * 1. "<comp>-<Format>" exists           -> render it as registered.
- * 2. "<comp>" exists                    -> render it; a named format resizes the canvas.
- * 3. Only "<comp>-Landscape" exists and
- *    no format was requested            -> render the landscape registration.
- */
-const resolveComposition = (ids, comp, format) => {
-  const find = (candidate) =>
-    ids.find((id) => id.toLowerCase() === candidate.toLowerCase());
-
-  if (format !== "default") {
-    const variant = find(`${comp}-${capitalise(format)}`);
-    if (variant) {
-      return { id: variant, resize: null };
+  let resolution;
+  if (options.resolution !== undefined) {
+    resolution = Number(options.resolution);
+    if (!Number.isInteger(resolution) || resolution < 2) {
+      throw new RenderError(
+        `Invalid resolution "${options.resolution}". Use a value such as 720.`,
+      );
     }
   }
 
-  const exact = find(comp);
-  if (exact) {
-    return { id: exact, resize: format === "default" ? null : FORMATS[format] };
+  if (options.tag && !/^[A-Za-z0-9._-]+$/.test(options.tag)) {
+    throw new RenderError(
+      `Invalid tag "${options.tag}". Use letters, numbers, dots, dashes or underscores.`,
+    );
   }
 
-  if (format === "default") {
-    const landscape = find(`${comp}-Landscape`);
-    if (landscape) {
-      return { id: landscape, resize: null };
+  if (options.out && formats.length > 1) {
+    throw new RenderError(
+      "--out can only be used when rendering a single format.",
+    );
+  }
+
+  if (!options.list && !options.comp) {
+    throw new RenderError(
+      "Pass a composition with --comp, or use --list to see the choices.",
+    );
+  }
+
+  if (!options.list) {
+    await optimizeAssets({ quiet: true });
+  }
+
+  const session = await openSession();
+  try {
+    const compositions = await session.compositions(inputProps);
+
+    if (options.list) {
+      for (const c of compositions) {
+        console.log(
+          `${c.id.padEnd(32)} ${`${c.width}x${c.height}`.padEnd(10)} ${c.fps} fps  ` +
+            `${c.durationInFrames} frames (${(c.durationInFrames / c.fps).toFixed(1)}s)`,
+        );
+      }
+
+      return;
     }
+
+    // Resolve everything first, so a typo fails before any rendering starts.
+    const jobs = formats.map((format) => {
+      const composition = resolveComposition(
+        compositions,
+        options.comp,
+        format,
+      );
+      const output = planOutput({ composition, profile, resolution });
+      const fileName = [composition.id, profile, options.tag]
+        .filter(Boolean)
+        .join("-");
+      return {
+        composition,
+        output,
+        file: path.resolve(
+          root,
+          options.out ?? path.join("out", `${fileName}.mp4`),
+        ),
+      };
+    });
+
+    if (resolution !== undefined && resolution > DEFAULT_RESOLUTION) {
+      console.log(
+        `\nNote: rendering above the ${DEFAULT_RESOLUTION}p standard because --resolution ${resolution} was requested.`,
+      );
+    }
+
+    const results = [];
+    for (const { composition, output, file } of jobs) {
+      const concurrency = pickConcurrency({
+        requested: options.concurrency,
+        compositionId: composition.id,
+      });
+      const frames = Array.isArray(frameRange)
+        ? frameRange[1] - frameRange[0] + 1
+        : frameRange === null
+          ? composition.durationInFrames
+          : 1;
+
+      console.log(
+        `\n${PROFILES[profile].label}: ${composition.id}\n` +
+          `  Output       ${output.width}x${output.height}, ${composition.fps} fps, ${frames} frames` +
+          (Array.isArray(frameRange)
+            ? ` (${frameRange[0]}-${frameRange[1]})`
+            : "") +
+          `\n  Encoding     H.264 CRF ${PROFILES[profile].crf}, preset ${PROFILES[profile].x264Preset}, AAC ${ENCODING.audioBitrate}` +
+          `\n  Concurrency  ${concurrency.value} (${concurrency.reason})`,
+      );
+      if (composition.fps !== DEFAULT_FPS) {
+        console.log(
+          `  Note         this composition runs at ${composition.fps} fps, not the ${DEFAULT_FPS} fps standard.`,
+        );
+      }
+
+      mkdirSync(path.dirname(file), { recursive: true });
+      const startedAt = performance.now();
+      let lastReport = startedAt;
+      await renderMedia({
+        ...ENCODING,
+        serveUrl: session.serveUrl,
+        composition,
+        inputProps,
+        puppeteerInstance: session.browser,
+        chromiumOptions: session.chromiumOptions,
+        outputLocation: file,
+        overwrite: true,
+        concurrency: concurrency.value,
+        scale: output.scale,
+        crf: PROFILES[profile].crf,
+        x264Preset: PROFILES[profile].x264Preset,
+        frameRange,
+        logLevel: "error",
+        // Organisations that hold a Remotion company licence set
+        // REMOTION_LICENSE_KEY as a secret. Previews are reported as
+        // non-production so they are not counted as billable renders.
+        ...(process.env.REMOTION_LICENSE_KEY
+          ? {
+              licenseKey: process.env.REMOTION_LICENSE_KEY,
+              isProduction: profile === "final",
+            }
+          : {}),
+        onProgress: ({ renderedFrames, progress }) => {
+          const now = performance.now();
+          if (now - lastReport > 5000 && progress < 1) {
+            lastReport = now;
+            console.log(
+              `  ${String(Math.round(progress * 100)).padStart(3)}%          ${renderedFrames}/${frames} frames rendered`,
+            );
+          }
+        },
+      });
+
+      const seconds = (performance.now() - startedAt) / 1000;
+      const sizeMb = statSync(file).size / (1024 * 1024);
+      const relative = path.relative(root, file);
+      console.log(
+        `  Done         ${relative} (${sizeMb.toFixed(2)} MB) in ${seconds.toFixed(1)}s, ` +
+          `${(frames / seconds).toFixed(1)} frames/s`,
+      );
+      results.push({
+        composition,
+        output,
+        relative,
+        sizeMb,
+        seconds,
+        concurrency: concurrency.value,
+      });
+    }
+
+    console.log("");
+
+    if (process.env.GITHUB_OUTPUT) {
+      const first = results[0];
+      appendFileSync(
+        process.env.GITHUB_OUTPUT,
+        `file=${first.relative}\n` +
+          `composition=${first.composition.id}\n` +
+          `dimensions=${first.output.width}x${first.output.height}\n` +
+          `size_mb=${first.sizeMb.toFixed(2)}\n` +
+          `seconds=${first.seconds.toFixed(1)}\n` +
+          `concurrency=${first.concurrency}\n`,
+      );
+    }
+  } finally {
+    await session.close();
   }
-
-  return null;
-};
-
-const options = parseArgs(process.argv.slice(2));
-
-if (!existsSync(remotionBin)) {
-  fail('Dependencies are not installed. Run "npm ci" first.');
-}
-
-const ids = listCompositions();
-
-if (options.list) {
-  console.log(ids.join("\n"));
-  process.exit(0);
-}
-
-if (!options.comp) {
-  fail(`Pass a composition with --comp. Available: ${ids.join(", ")}`);
-}
-
-if (options.format !== "default" && !FORMATS[options.format]) {
-  fail(
-    `Unknown format "${options.format}". Use landscape, portrait, square or default.`,
-  );
-}
-
-if (!QUALITY[options.quality]) {
-  fail(`Unknown quality "${options.quality}". Use preview or final.`);
-}
-
-if (options.frames && !/^\d+(-\d+)?$/.test(options.frames)) {
-  fail(`Invalid frame range "${options.frames}". Use a form such as 0-89.`);
-}
-
-const resolved = resolveComposition(ids, options.comp, options.format);
-if (!resolved) {
-  fail(
-    `No composition matches "${options.comp}". Available: ${ids.join(", ")}`,
-  );
-}
-
-if (options.tag && !/^[A-Za-z0-9._-]+$/.test(options.tag)) {
-  fail(
-    `Invalid tag "${options.tag}". Use letters, numbers, dots, dashes or underscores.`,
-  );
-}
-
-const fileName = [resolved.id, options.quality, options.tag]
-  .filter(Boolean)
-  .join("-");
-const output = path.resolve(
-  root,
-  options.out ?? path.join("out", `${fileName}.mp4`),
-);
-mkdirSync(path.dirname(output), { recursive: true });
-
-const args = [
-  "render",
-  resolved.id,
-  output,
-  "--codec=h264",
-  "--pixel-format=yuv420p",
-  ...QUALITY[options.quality],
-];
-
-if (resolved.resize) {
-  args.push(
-    `--width=${resolved.resize.width}`,
-    `--height=${resolved.resize.height}`,
-  );
-}
-
-if (options.frames) {
-  args.push(`--frames=${options.frames}`);
-}
-
-if (options.props) {
-  args.push(`--props=${options.props}`);
-}
-
-// Organisations that hold a Remotion company licence set REMOTION_LICENSE_KEY
-// (as a repository or Codespaces secret). Preview renders are reported as
-// non-production so they are not counted as billable renders.
-if (process.env.REMOTION_LICENSE_KEY) {
-  args.push(`--license-key=${process.env.REMOTION_LICENSE_KEY}`);
-  if (options.quality === "preview") {
-    args.push("--is-production=false");
-  }
-}
-
-console.log(
-  `\nRendering ${resolved.id} | quality: ${options.quality}` +
-    (resolved.resize
-      ? ` | resized to ${resolved.resize.width}x${resolved.resize.height}`
-      : "") +
-    (options.frames ? ` | frames ${options.frames}` : "") +
-    "\n",
-);
-
-run(args);
-
-const sizeMb = (statSync(output).size / (1024 * 1024)).toFixed(2);
-const relative = path.relative(root, output);
-console.log(`\nDone: ${relative} (${sizeMb} MB)\n`);
-
-if (process.env.GITHUB_OUTPUT) {
-  appendFileSync(
-    process.env.GITHUB_OUTPUT,
-    `file=${relative}\ncomposition=${resolved.id}\nsize_mb=${sizeMb}\n`,
-  );
-}
+});

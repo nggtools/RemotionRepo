@@ -1,6 +1,5 @@
 import type React from "react";
 import {
-  AbsoluteFill,
   Interactive,
   type InteractivitySchema,
   useCurrentFrame,
@@ -16,7 +15,7 @@ type GradientBackgroundProps = {
   readonly glowA?: string;
   /** Colour of the second glow. */
   readonly glowB?: string;
-  /** Draws a faint grid over the gradient. */
+  /** Draws a faint grid over the gradient. Off by default: it adds render time. */
   readonly showGrid?: boolean;
   /** How fast the glows drift. 0 keeps them still. */
   readonly speed?: number;
@@ -27,7 +26,7 @@ const GradientBackgroundInner: React.FC<GradientBackgroundProps> = ({
   colorAlt = "#0F1838",
   glowA = "#6C8CFF",
   glowB = "#27D3C3",
-  showGrid = true,
+  showGrid = false,
   speed = 1,
 }) => {
   const frame = useCurrentFrame();
@@ -36,52 +35,42 @@ const GradientBackgroundInner: React.FC<GradientBackgroundProps> = ({
   const reach = Math.max(width, height);
   const cell = Math.round(Math.min(width, height) / 12);
 
-  // Two slow, out-of-phase orbits. Radial gradients are used instead of
-  // CSS blur filters because they render quickly at any resolution.
+  // Two slow, out-of-phase orbits, as percentages of the frame.
   const ax = 22 + Math.sin(time * 0.35) * 9;
   const ay = 24 + Math.cos(time * 0.28) * 8;
   const bx = 80 + Math.cos(time * 0.3 + 1.4) * 9;
   const by = 78 + Math.sin(time * 0.24 + 0.6) * 9;
 
+  // Everything is painted as the background of one element. Stacking the
+  // glows, grid and vignette as separate translucent full-frame layers
+  // looked the same but measured slower on CPU-only machines, because each
+  // layer is blended on every frame. Listed top-most first.
+  const layers = [
+    "radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.42) 100%)",
+    ...(showGrid
+      ? [
+          "linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px)",
+          "linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px)",
+        ]
+      : []),
+    `radial-gradient(${reach * 0.5}px circle at ${bx}% ${by}%, color-mix(in srgb, ${glowB} 32%, transparent) 0%, transparent 70%)`,
+    `radial-gradient(${reach * 0.55}px circle at ${ax}% ${ay}%, color-mix(in srgb, ${glowA} 50%, transparent) 0%, transparent 70%)`,
+    `linear-gradient(160deg, ${color} 0%, ${colorAlt} 100%)`,
+  ];
+  const gridSize = `${cell}px ${cell}px`;
+
   return (
-    <>
-      <AbsoluteFill
-        style={{
-          background: `linear-gradient(160deg, ${color} 0%, ${colorAlt} 100%)`,
-        }}
-      />
-      <AbsoluteFill
-        style={{
-          opacity: 0.5,
-          background: `radial-gradient(${reach * 0.55}px circle at ${ax}% ${ay}%, ${glowA} 0%, transparent 70%)`,
-        }}
-      />
-      <AbsoluteFill
-        style={{
-          opacity: 0.32,
-          background: `radial-gradient(${reach * 0.5}px circle at ${bx}% ${by}%, ${glowB} 0%, transparent 70%)`,
-        }}
-      />
-      {showGrid ? (
-        <AbsoluteFill
-          style={{
-            opacity: 0.07,
-            backgroundImage:
-              "linear-gradient(to right, #FFFFFF 1px, transparent 1px), linear-gradient(to bottom, #FFFFFF 1px, transparent 1px)",
-            backgroundSize: `${cell}px ${cell}px`,
-            backgroundPosition: "center",
-            maskImage:
-              "radial-gradient(ellipse at center, black 0%, transparent 78%)",
-          }}
-        />
-      ) : null}
-      <AbsoluteFill
-        style={{
-          background:
-            "radial-gradient(ellipse at center, transparent 55%, rgba(0, 0, 0, 0.42) 100%)",
-        }}
-      />
-    </>
+    <div
+      style={{
+        position: "absolute",
+        inset: 0,
+        backgroundImage: layers.join(", "),
+        backgroundSize: showGrid
+          ? `auto, ${gridSize}, ${gridSize}, auto, auto, auto`
+          : "auto",
+        backgroundPosition: "center",
+      }}
+    />
   );
 };
 
@@ -112,7 +101,7 @@ const gradientBackgroundSchema = {
   },
   showGrid: {
     type: "boolean",
-    default: true,
+    default: false,
     description: "Show grid",
     keyframable: false,
   },
@@ -130,6 +119,9 @@ const gradientBackgroundSchema = {
 /**
  * Full-frame animated backdrop: a two-colour gradient, two drifting glows,
  * an optional grid and a soft vignette.
+ *
+ * Gradients are among the more expensive things to draw without a GPU. Set
+ * `speed={0}` for a still backdrop, which is the cheapest option.
  */
 export const GradientBackground = Interactive.create({
   Component: GradientBackgroundInner,

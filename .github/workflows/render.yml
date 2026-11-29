@@ -1,6 +1,6 @@
 name: Render video
 
-run-name: "Render ${{ inputs.composition }} · ${{ inputs.resolution }} · ${{ inputs.quality }}"
+run-name: "Render ${{ inputs.composition }} · ${{ inputs.resolution }} · ${{ inputs.profile }}"
 
 # Started by hand from the Actions tab. Nothing renders automatically.
 on:
@@ -17,17 +17,17 @@ on:
         required: true
         default: "Showcase"
       resolution:
-        description: "Resolution"
+        description: "Format (720p is the standard output size)"
         type: choice
         required: true
-        default: "landscape-1920x1080"
+        default: "landscape-1280x720"
         options:
-          - "landscape-1920x1080"
-          - "portrait-1080x1920"
-          - "square-1080x1080"
+          - "landscape-1280x720"
+          - "portrait-720x1280"
+          - "square-720x720"
           - "composition-default"
-      quality:
-        description: "Quality: preview is half-size and fast, final is full-size"
+      profile:
+        description: "Profile: preview = Quick Preview (half size, for review), final = Final Render (720p, for publication)"
         type: choice
         required: true
         default: "preview"
@@ -35,7 +35,7 @@ on:
           - "preview"
           - "final"
       frames:
-        description: "Optional frame range, e.g. 0-89. Leave empty for the full video."
+        description: "Optional frame range to test one scene, e.g. 0-89. Leave empty for the full video."
         type: string
         required: false
         default: ""
@@ -94,12 +94,22 @@ jobs:
       - name: Install the Remotion browser
         run: npx remotion browser ensure
 
+      # Render-sized copies of oversized images and footage. They are rebuilt
+      # only when the media, the limits or the processing script change.
+      - name: Restore processed media
+        uses: actions/cache@v6
+        with:
+          path: public/_cache
+          key: media-${{ hashFiles('public/projects/**', 'public/shared/**', 'render-settings.json', 'scripts/optimize-assets.mjs') }}
+
+      # Concurrency is chosen by the script from the runner's CPU cores and
+      # memory, and from benchmark results saved in render-settings.json.
       - name: Render
         id: render
         env:
           COMPOSITION: ${{ inputs.composition }}
           RESOLUTION: ${{ inputs.resolution }}
-          QUALITY: ${{ inputs.quality }}
+          PROFILE: ${{ inputs.profile }}
           FRAMES: ${{ inputs.frames }}
           # Optional. Only needed by organisations that hold a Remotion company licence.
           REMOTION_LICENSE_KEY: ${{ secrets.REMOTION_LICENSE_KEY }}
@@ -109,7 +119,7 @@ jobs:
           node scripts/render.mjs \
             --comp "$COMPOSITION" \
             --format "$format" \
-            --quality "$QUALITY" \
+            --profile "$PROFILE" \
             --frames "$FRAMES" \
             --tag "run${GITHUB_RUN_NUMBER}"
 
@@ -117,8 +127,11 @@ jobs:
         env:
           FILE: ${{ steps.render.outputs.file }}
           COMPOSITION_ID: ${{ steps.render.outputs.composition }}
+          DIMENSIONS: ${{ steps.render.outputs.dimensions }}
           SIZE_MB: ${{ steps.render.outputs.size_mb }}
-          QUALITY: ${{ inputs.quality }}
+          SECONDS_TAKEN: ${{ steps.render.outputs.seconds }}
+          CONCURRENCY: ${{ steps.render.outputs.concurrency }}
+          PROFILE: ${{ inputs.profile }}
         run: |
           {
             echo "### Render complete"
@@ -126,7 +139,9 @@ jobs:
             echo "| | |"
             echo "|---|---|"
             echo "| Composition | \`$COMPOSITION_ID\` |"
-            echo "| Quality | $QUALITY |"
+            echo "| Profile | $PROFILE |"
+            echo "| Output | $DIMENSIONS, H.264 + AAC |"
+            echo "| Render time | ${SECONDS_TAKEN}s with $CONCURRENCY parallel tabs on $(nproc) CPU cores |"
             echo "| Commit | \`$(git rev-parse --short HEAD)\` |"
             echo "| File | \`$(basename "$FILE")\` ($SIZE_MB MB) |"
             echo
@@ -141,4 +156,4 @@ jobs:
           path: ${{ steps.render.outputs.file }}
           archive: false
           if-no-files-found: error
-          retention-days: ${{ inputs.quality == 'final' && 3 || 1 }}
+          retention-days: ${{ inputs.profile == 'final' && 3 || 1 }}

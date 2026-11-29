@@ -1,14 +1,16 @@
 /**
  * The three delivery formats supported by every project in this workspace.
+ * 720p is both the default and the maximum output size; a larger size is
+ * produced only on the owner's explicit request (see CLAUDE.md).
  *
  * Composition registrations keep their width and height as inline literals
  * (so Remotion Studio can edit them); these constants are the reference
  * values for components, scripts and documentation.
  */
 export const FORMATS = {
-  landscape: { width: 1920, height: 1080, label: "Landscape 16:9" },
-  portrait: { width: 1080, height: 1920, label: "Portrait 9:16" },
-  square: { width: 1080, height: 1080, label: "Square 1:1" },
+  landscape: { width: 1280, height: 720, label: "Landscape 16:9" },
+  portrait: { width: 720, height: 1280, label: "Portrait 9:16" },
+  square: { width: 720, height: 720, label: "Square 1:1" },
 } as const;
 
 export type FormatName = keyof typeof FORMATS;
