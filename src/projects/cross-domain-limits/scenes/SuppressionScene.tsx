@@ -12,6 +12,7 @@ import {
   Strike,
   Tag,
 } from "../kit";
+import { paper } from "../paper";
 import { colors, headingFont } from "../theme";
 
 /**
@@ -87,10 +88,18 @@ export const SuppressionScene: React.FC = () => {
                       opacity: aloud,
                     }}
                   >
-                    חוזרים על הספרות בקול רם
+                    חוזרים על הספרות בקול רם, כ-
+                    <span dir="ltr">
+                      {paper.recitationDigitsPerSecond}
+                    </span>{" "}
+                    בשנייה
                   </div>
                 ) : (
-                  <Note size={26}>שלב {number}</Note>
+                  <Note size={22}>
+                    {number === 1
+                      ? "שומעים את הספרות"
+                      : "מקלידים אותן מהזיכרון"}
+                  </Note>
                 )}
               </div>
             );

@@ -1,6 +1,7 @@
 import type React from "react";
 import { Icon, useCues, useLayout } from "../../../lib";
 import { Note, Pop, SceneFrame, Tag } from "../kit";
+import { paper } from "../paper";
 import { colors, headingFont } from "../theme";
 
 /** Opening: the paper under review, named part by part. */
@@ -10,24 +11,24 @@ export const WelcomeScene: React.FC = () => {
 
   return (
     <SceneFrame chapter={-1}>
-      <div style={{ display: "flex", alignItems: "center", gap: px(70) }}>
+      <div style={{ display: "flex", alignItems: "center", gap: px(60) }}>
         <Icon
           icon="document"
-          size={px(250)}
+          size={px(230)}
           strokeWidth={1.1}
           color={colors.central}
           draw
           delay={cues.frame("paper")}
         />
-        <div style={{ display: "flex", flexDirection: "column", gap: px(22) }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: px(16) }}>
           <Pop cue="hello">
-            <Note size={34}>ברוכים הבאים לסקירה האקדמית</Note>
+            <Note size={32}>ברוכים הבאים לסקירה האקדמית</Note>
           </Pop>
           <Pop cue="authors">
             <div
               style={{
                 fontFamily: headingFont,
-                fontSize: px(104),
+                fontSize: px(98),
                 fontWeight: 800,
                 lineHeight: 1.05,
               }}
@@ -37,7 +38,7 @@ export const WelcomeScene: React.FC = () => {
           </Pop>
           <div style={{ display: "flex", alignItems: "center", gap: px(20) }}>
             <Pop cue="year" from="scale" ease="springBouncy">
-              <Tag color={colors.verbal} solid size={40} ltr>
+              <Tag color={colors.verbal} solid size={38} ltr>
                 2004
               </Tag>
             </Pop>
@@ -45,7 +46,7 @@ export const WelcomeScene: React.FC = () => {
               <div
                 style={{
                   fontFamily: headingFont,
-                  fontSize: px(60),
+                  fontSize: px(56),
                   fontWeight: 600,
                   color: colors.visual,
                 }}
@@ -53,11 +54,29 @@ export const WelcomeScene: React.FC = () => {
                 זיכרון עבודה
               </div>
             </Pop>
+            <Pop cue="level">
+              <Tag color={colors.muted} size={24}>
+                ברמת תואר שני
+              </Tag>
+            </Pop>
           </div>
-          <Pop cue="level">
-            <Tag color={colors.muted} size={26}>
-              ברמת תואר שני
-            </Tag>
+          <Pop cue="topic" seconds={1}>
+            <div dir="ltr" style={{ textAlign: "right", marginTop: px(6) }}>
+              <div
+                style={{
+                  fontFamily: headingFont,
+                  fontSize: px(28),
+                  fontWeight: 600,
+                  color: colors.text,
+                }}
+              >
+                {paper.title}
+              </div>
+              <Note size={22}>{paper.subtitle}</Note>
+              <Note size={19} style={{ marginTop: px(4), opacity: 0.8 }}>
+                {paper.journal}
+              </Note>
+            </div>
           </Pop>
         </div>
       </div>

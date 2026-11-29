@@ -11,6 +11,7 @@ import {
   Tag,
   useStagger,
 } from "../kit";
+import { paper } from "../paper";
 import { colors, headingFont } from "../theme";
 
 /**
@@ -95,10 +96,17 @@ export const GapScene: React.FC = () => {
               />
             ))}
           </div>
-          <Pop cue="push" seconds={1.2}>
-            <Tag color={colors.critique} size={24}>
-              רוב הריבועים נדחקים החוצה
+          <Pop cue="expected">
+            <Tag color={colors.critique} size={22}>
+              {`אובדן צפוי: בין ${paper.sevenDigitChunks} ל-7 ריבועים`}
             </Tag>
+          </Pop>
+          <Pop cue="room" seconds={0.4}>
+            <Note size={18}>
+              ריבוע לכל ספרה, או חצי ריבוע אם <span dir="ltr">7</span> ספרות הן
+              כ-
+              <span dir="ltr">{paper.sevenDigitChunks}</span> יחידות
+            </Note>
           </Pop>
           <Strike amount={broken} />
         </div>
@@ -110,7 +118,7 @@ export const GapScene: React.FC = () => {
           }}
         >
           <div style={{ ...heading, color: colors.visual }}>בפועל</div>
-          <Note size={24}>מה שנמדד בניסוי</Note>
+          <Note size={24}>מה שנמדד, כשהספרות נזכרו נכון</Note>
           <div style={{ ...store, outlineColor: colors.visual }}>
             {SEVEN_DIGITS.map((digit) => (
               <Digit key={digit} value={digit} size={46} />
@@ -124,11 +132,11 @@ export const GapScene: React.FC = () => {
                 justifyContent: "center",
               }}
             >
-              {[0, 1, 2, 3].map((index) => (
+              {[0, 1, 2, 3, 4].map((index) => (
                 <div
                   key={index}
                   style={{
-                    clipPath: index === 3 ? "inset(80% 0 0 0)" : undefined,
+                    clipPath: index === 4 ? "inset(80% 0 0 0)" : undefined,
                   }}
                 >
                   <Square index={index} size={46} />
@@ -137,7 +145,7 @@ export const GapScene: React.FC = () => {
             </div>
           </div>
           <Tag color={colors.visual} solid size={26}>
-            אבדו רק <span dir="ltr">0.8</span> ריבועים
+            אבדו רק <span dir="ltr">{paper.costRange}</span> ריבועים
           </Tag>
         </div>
       </div>

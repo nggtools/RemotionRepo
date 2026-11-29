@@ -33,7 +33,7 @@ export const ParadigmScene: React.FC = () => {
       >
         <Pop cue="authors">
           <Tag color={colors.muted} size={28}>
-            לאק ופוגל
+            לאק ופוגל <span dir="ltr">(1997)</span>
           </Tag>
         </Pop>
         <div style={{ display: "flex", alignItems: "flex-start", gap: px(40) }}>

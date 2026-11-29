@@ -9,7 +9,7 @@
   "direction": "rtl",
   "title": "מורי וקוואן (2004): גבולות חוצי-תחומים בזיכרון עבודה",
   "audience": "Graduate students preparing a reading assignment on the paper. They know basic cognitive psychology and need the argument, the method and above all the critique.",
-  "goal": "Give the viewer a structured, critical understanding of the paper: the theoretical dispute, how the experiment tests it, what was found, why the conclusion can be challenged, and how to write the assignment.",
+  "goal": "Give the viewer a structured, critical understanding of the paper: the theoretical dispute, how the experiment tests it, what was found, why the conclusion can be challenged, and how to write the assignment. Figures on screen are the ones reported in the paper.",
   "tone": "Academic but conversational: clear, energetic, a lecturer talking to students.",
   "visualLanguage": {
     "concept": "Memory as containers. Verbal memory is a tank of digits, visual memory a tank of coloured squares, and central attention a core between them. Every stage of the argument is told by what happens to these three objects.",
@@ -43,7 +43,7 @@
       "narration": "היי כולם, ברוכים הבאים לסקירה האקדמית שלנו. היום אנחנו הולכים לפרק לגורמים, ברמה של תואר שני, את המאמר הקלאסי של מורי וקוואן משנת 2004 על זיכרון עבודה.",
       "visual": {
         "type": "illustration",
-        "concept": "A journal page draws itself and is labelled with the authors, the year and the topic as each is named.",
+        "concept": "A journal page draws itself; the authors, year, topic and the full title of the paper appear as each is named.",
         "elements": [
           "paper sheet",
           "author line",
@@ -54,7 +54,8 @@
       "onScreenText": [
         "מורי וקוואן",
         "2004",
-        "זיכרון עבודה"
+        "זיכרון עבודה",
+        "When visual and verbal memories compete: Evidence of cross-domain limits in working memory"
       ],
       "cues": [
         {
@@ -469,19 +470,20 @@
       "narration": "אז איך באמת בודקים טענה כזו? בואו נעבור למתודולוגיה ונראה את מסלול המכשולים הקוגניטיבי שהם בנו. כדי לבחון את המערכת תחת עומס קיצוני, החוקרים העבירו את המשתתפים ניסוי של מטלה כפולה קלאסית, Dual Task. הרעיון הוא פשוט לאלץ את הזיכרון החזותי והמילולי להתחרות באותו זמן בדיוק. המשתתף שומע רצף של ספרות, ותוך כדי שהוא מנסה להחזיק אותן בראש, הוא פתאום צריך לפתור מטלה חזותית מהירה של זיהוי שינויים בריבועים צבעוניים. משימה בכלל לא פשוטה.",
       "visual": {
         "type": "diagram",
-        "concept": "One trial as two parallel tracks: digits arrive on the verbal track and are held; on the visual track a square array appears, disappears and returns with one square changed.",
+        "concept": "One trial drawn as the timeline of the experiment: digits are heard, recited aloud throughout, a sample array is shown for 500 ms, a 900 ms blank follows, then a test array with one square circled; finally the digits are typed.",
         "elements": [
-          "two tracks",
-          "digit chips",
-          "square arrays",
-          "changed square"
+          "trial timeline",
+          "recitation bar",
+          "sample and test arrays"
         ]
       },
       "onScreenText": [
         "Dual Task",
-        "שומעים ספרות",
-        "מחזיקים בראש",
-        "זיהוי שינוי"
+        "500 מ״ש",
+        "900 מ״ש",
+        "אותו דבר או שונה?",
+        "24 משתתפים",
+        "4, 6 או 8 ריבועים"
       ],
       "cues": [
         {
@@ -507,6 +509,18 @@
           "atMs": 153680,
           "word": "להחזיק",
           "action": "Digits are held"
+        },
+        {
+          "id": "visual",
+          "atMs": 155920,
+          "word": "חזותית",
+          "action": "The first array appears for 500 ms"
+        },
+        {
+          "id": "change",
+          "atMs": 157480,
+          "word": "שינויים",
+          "action": "The blank interval and the test array"
         },
         {
           "id": "squares",
@@ -600,7 +614,7 @@
       "narration": "עכשיו, כדי לוודא שזה עובד, החוקרים גיוונו את רמות הקושי. אבל הדבר הכי מבריק פה לדעתי הוא תנאי הביקורת. מספר הטלפון האישי של המשתתף. תחשבו על זה, זה עומס של שבע ספרות שצריך להגיד בקול רם, בדיוק כמו התנאי הקשה, אבל זה מידע שכבר שמור בזיכרון לטווח ארוך. הוא לא גוזל משאבים מזיכרון העבודה. ככה הם בודדו את העומס הקוגניטיבי נטו, בלי קשר לעצם פעולת הדיבור. אם התאוריה של קוואן נכונה, הביצועים ירדו רק בתנאי של שבע ספרות אקראיות וקשות, ולא כשמדקלמים את מספר הטלפון.",
       "visual": {
         "type": "data",
-        "concept": "A three-row comparison of the conditions with two properties each: speaking aloud and working-memory load. The predicted drop is marked on the seven-random-digits row only.",
+        "concept": "The four conditions of the experiment compared on speaking aloud and working-memory load. The phone number is the control. The predicted drop is marked on the seven-random-digits row only.",
         "elements": [
           "comparison table",
           "phone row",
@@ -608,12 +622,12 @@
         ]
       },
       "onScreenText": [
+        "ללא ספרות",
         "2 ספרות",
         "7 ספרות אקראיות",
         "מספר הטלפון האישי",
-        "דיבור בקול",
-        "עומס על זיכרון העבודה",
-        "זיכרון לטווח ארוך"
+        "דיבור בקול רם",
+        "עומס על זיכרון העבודה"
       ],
       "cues": [
         {
@@ -681,21 +695,26 @@
       "narration": "אז הגענו לרגע האמת בתוצאות. מה קרה כשהמוח של המשתתפים נדחק לקצה? מה שבאמת מרתק בתוצאות הוא לא רק לראות שקשה יותר עם שבע ספרות, אלא ההבחנה הדקה שהחוקרים עשו. הביצועים במטלה החזותית כמעט ולא נפגעו כששיננו שתי ספרות או את מספר הטלפון. אבל תסתכלו על התחתית. הזיכרון החזותי קרס בצורה חמורה באמת רק במקרה אחד ספציפי, כשהמשתתף לא הצליח לזכור נכונה את שבע הספרות. כלומר, רק כשהעומס המילולי בפועל הכריע את המערכת.",
       "visual": {
         "type": "data",
-        "concept": "A schematic bar chart of visual-task performance by condition, clearly marked as an illustration. Three bars stay high; the bar for seven digits recalled wrongly collapses.",
+        "concept": "The reported accuracy on the visual task by condition: 91, 92 and 90 percent without load, with two digits and with the phone number; 85 percent with seven digits recalled correctly; 74 percent when their recall failed.",
         "elements": [
-          "schematic bars",
-          "collapse marker"
+          "bar chart with reported values"
         ]
       },
       "onScreenText": [
-        "ביצוע במטלה החזותית",
-        "2 ספרות",
-        "מספר טלפון",
-        "7 ספרות, נזכרו נכון",
-        "7 ספרות, טעות בזכירה",
-        "המחשה סכמטית"
+        "91%",
+        "92%",
+        "90%",
+        "85%",
+        "74%",
+        "7 ספרות נזכרו נכון רק ב-45% מהניסיונות"
       ],
       "cues": [
+        {
+          "id": "baseline",
+          "atMs": 236560,
+          "word": "הביצועים",
+          "action": "The no-load baseline bar"
+        },
         {
           "id": "two",
           "atMs": 239740,
@@ -754,7 +773,8 @@
       "onScreenText": [
         "קו-וריאציה",
         "לא trade-off",
-        "טעויות יחד",
+        "84% מול 72%",
+        "48% מול 33%",
         "משאב מרכזי משותף"
       ],
       "cues": [
@@ -775,6 +795,12 @@
           "atMs": 268690,
           "word": "ממש",
           "action": "The see-saw is struck out"
+        },
+        {
+          "id": "errors",
+          "atMs": 269590,
+          "word": "טעויות",
+          "action": "The paired figures from the paper"
         },
         {
           "id": "together",
@@ -864,7 +890,7 @@
       "narration": "בואו נשתמש בנשק של החוקרים נגדם. נלסון קוואן פיתח בעברו נוסחה מתמטית סופר מוכרת שנקראת Cowan's K. זו נוסחה שמעריכה כמה פריטים בדיוק נשמרו בזיכרון החזותי. ממש ברמת המספר. אם ניקח את הנוסחה הזו ונפעיל אותה על התוצאות של הניסוי הזה עצמו, נוכל לחשב בדיוק מה היה המחיר שהזיכרון החזותי שילם בגלל העומס של שבע הספרות. והנה המספר שמתקבל, 0.8. כן, שמעתם נכון. העומס המטורף הזה של שבע ספרות שגרם למערכת לקרוס, הוביל לאובדן קיבולת של פחות מריבוע חזותי אחד. המערכת איבדה רק 0.8 ריבועים.",
       "visual": {
         "type": "data",
-        "concept": "The K measure is introduced as a gauge of items held. A row of squares stands for items in visual memory; under the seven-digit load, one square loses four fifths of itself. The number 0.8 dominates the frame.",
+        "concept": "Cowan's k with its formula. Five squares stand for the roughly five items held without load; under a correctly recalled seven-digit load, k falls from 5.0 to 4.2 and the fifth square loses four fifths of itself. The k for failed recall, 2.9, is noted.",
         "elements": [
           "K badge",
           "row of squares",
@@ -873,7 +899,8 @@
       },
       "onScreenText": [
         "Cowan's K",
-        "כמה פריטים נשמרו",
+        "k = N × (2p − 1)",
+        "5.0 → 4.2",
         "0.8",
         "פחות מריבוע אחד"
       ],
@@ -883,6 +910,12 @@
           "atMs": 298240,
           "word": "בנשק",
           "action": "The tool is introduced"
+        },
+        {
+          "id": "formula",
+          "atMs": 301710,
+          "word": "נוסחה",
+          "action": "The formula for k"
         },
         {
           "id": "k",
@@ -937,15 +970,15 @@
       "narration": "המציאות המתמטית הזו חושפת פער לוגי ענק בטיעון המרכזי שלהם, וזו בדיוק הביקורת שאתם צריכים להביא למטלה שלכם. תחשבו על זה. אם הזיכרון המילולי והחזותי חולקים את אותו מכל אחסון, כמו שהם טוענים, עומס פליש של שבע ספרות היה צריך לדחוק החוצה הרבה הרבה יותר ריבועים. הרי אם יש לי במשאב המרכזי מקום לכמה פריטים בודדים, איך בדיוק נכנסו לשם גם שבע ספרות וגם כמעט כל הריבועים החזותיים? הממצא הזה פשוט מפרק את ההנחה של מאגר אחסון משותף וצר.",
       "visual": {
         "type": "diagram",
-        "concept": "Expected against actual. Left: a narrow shared store where seven digits eject most squares. Right: what was measured, with almost every square still in place.",
+        "concept": "Expected against measured. If digits and squares shared one store, seven digits should cost about 3.5 to 7 squares; the measured cost is 0.6 to 0.8.",
         "elements": [
           "expected panel",
           "actual panel"
         ]
       },
       "onScreenText": [
-        "הציפייה",
-        "בפועל",
+        "הציפייה: 3.5 עד 7 ריבועים",
+        "בפועל: 0.6–0.8",
         "מאגר משותף וצר"
       ],
       "cues": [
@@ -960,6 +993,12 @@
           "atMs": 347090,
           "word": "מכל",
           "action": "The narrow shared store"
+        },
+        {
+          "id": "expected",
+          "atMs": 350230,
+          "word": "שבע",
+          "action": "What a shared store predicts in squares lost"
         },
         {
           "id": "push",
@@ -1006,8 +1045,8 @@
       "onScreenText": [
         "קשב בזמן הקידוד",
         "צוואר בקבוק",
-        "אחסון רחב",
-        "Episodic Buffer"
+        "אחסון ללא מגבלת קיבולת",
+        "Episodic Buffer, Baddeley (2000)"
       ],
       "cues": [
         {
@@ -1045,6 +1084,12 @@
           "atMs": 382540,
           "word": "צוואר",
           "action": "The neck is highlighted"
+        },
+        {
+          "id": "transfer",
+          "atMs": 384040,
+          "word": "attentional",
+          "action": "The transfer into memory is named"
         },
         {
           "id": "encoding",

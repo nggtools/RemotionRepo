@@ -9,6 +9,7 @@ import {
   useLayout,
   useScene,
 } from "../../lib";
+import { paper } from "./paper";
 import { bodyFont, colors, headingFont, squareColors } from "./theme";
 
 export const CHAPTERS = [
@@ -475,3 +476,25 @@ export const useStagger = () => {
 
 /** Seven arbitrary digits, used wherever a heavy verbal load is shown. */
 export const SEVEN_DIGITS = [3, 8, 1, 6, 9, 2, 5] as const;
+
+/** Where a figure on screen comes from in the paper. */
+export const Source: React.FC<{
+  readonly page: string;
+  readonly style?: React.CSSProperties;
+}> = ({ page, style }) => {
+  const { px } = useLayout();
+  return (
+    <div
+      dir="ltr"
+      style={{
+        fontFamily: bodyFont,
+        fontSize: px(18),
+        color: colors.muted,
+        opacity: 0.85,
+        ...style,
+      }}
+    >
+      {paper.citation.split(",")[0]}, p. {page}
+    </div>
+  );
+};

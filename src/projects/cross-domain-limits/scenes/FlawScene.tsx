@@ -118,7 +118,7 @@ export const FlawScene: React.FC = () => {
               />
             ))}
             <Note
-              size={28}
+              size={25}
               color={colors.central}
               style={{ fontFamily: headingFont, marginInlineStart: px(10) }}
             >
@@ -131,34 +131,39 @@ export const FlawScene: React.FC = () => {
             display: "flex",
             flexDirection: "column",
             alignItems: "flex-start",
-            gap: px(26),
-            width: px(470),
+            gap: px(16),
+            width: px(520),
           }}
         >
           <Pop cue="two">
             <div
               style={{
                 fontFamily: headingFont,
-                fontSize: px(52),
+                fontSize: px(46),
                 fontWeight: 700,
               }}
             >
               עומס של <span style={{ color: colors.verbal }}>2 ספרות</span> בלבד
             </div>
           </Pop>
+          <Pop cue="two" seconds={1}>
+            <Note size={22}>
+              כך אצל לאק ופוגל <span dir="ltr">(1997)</span>
+            </Note>
+          </Pop>
           <Stamp amount={cues.at("flaw", { seconds: 0.35 })}>
             פגם מתודולוגי
           </Stamp>
           <Pop cue="bh">
             <Tag color={colors.muted} size={26}>
-              בדלי והיץ', שנות ה-70
+              בדלי והיץ' (1974): כשש ספרות עד שנוצרת הפרעה
             </Tag>
           </Pop>
           <Pop cue="seven">
             <div
               style={{
                 fontFamily: headingFont,
-                fontSize: px(52),
+                fontSize: px(46),
                 fontWeight: 700,
               }}
             >

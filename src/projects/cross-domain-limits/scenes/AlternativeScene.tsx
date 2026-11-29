@@ -43,7 +43,7 @@ export const AlternativeScene: React.FC = () => {
               opacity: mix(1, 0.25, inside),
             }}
           >
-            {[0, 1, 2, 3].map((index) => (
+            {[0, 1, 2, 3, 4].map((index) => (
               <Square
                 key={index}
                 index={index}
@@ -89,11 +89,11 @@ export const AlternativeScene: React.FC = () => {
                 shown={stagger("inside", index, 0.1)}
               />
             ))}
-            {[0, 1, 2, 3].map((index) => (
+            {[0, 1, 2, 3, 4].map((index) => (
               <div
                 key={index}
                 style={{
-                  clipPath: index === 3 ? "inset(80% 0 0 0)" : undefined,
+                  clipPath: index === 4 ? "inset(80% 0 0 0)" : undefined,
                 }}
               >
                 <Square
@@ -111,7 +111,7 @@ export const AlternativeScene: React.FC = () => {
             display: "flex",
             flexDirection: "column",
             alignItems: "flex-start",
-            gap: px(16),
+            gap: px(11),
           }}
         >
           <Pop cue="alt">
@@ -125,15 +125,22 @@ export const AlternativeScene: React.FC = () => {
               אולי האחסון בכלל לא הבעיה
             </div>
           </Pop>
-          <div style={{ display: "flex", alignItems: "center", gap: px(14) }}>
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              gap: px(10),
+            }}
+          >
             <Pop cue="big">
               <Tag color={colors.central} size={26}>
-                מיכל גדול מספיק
+                אחסון בלי מגבלת קיבולת משלו
               </Tag>
             </Pop>
             <Pop cue="buffer">
               <Tag color={colors.central} size={22} ltr>
-                Episodic Buffer · Baddeley
+                Episodic Buffer · Baddeley (2000)
               </Tag>
             </Pop>
           </div>
@@ -141,6 +148,11 @@ export const AlternativeScene: React.FC = () => {
             <Tag color={colors.critique} solid size={32}>
               צוואר בקבוק של קשב
             </Tag>
+          </Pop>
+          <Pop cue="transfer">
+            <Note size={24} color={colors.text}>
+              המגבלה בהעברת המידע פנימה (<span dir="ltr">transfer</span>)
+            </Note>
           </Pop>
           <Pop cue="encoding">
             <Note size={28} color={colors.text}>
