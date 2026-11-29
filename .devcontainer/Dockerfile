@@ -28,3 +28,7 @@ RUN apt-get update \
     fonts-noto-color-emoji \
   && apt-get clean \
   && rm -rf /var/lib/apt/lists/*
+
+# uv runs the transcription tool (tools/transcribe) in its own pinned Python
+# environment. The same version is pinned in scripts/transcribe.mjs.
+COPY --from=ghcr.io/astral-sh/uv:0.11.32 /uv /uvx /usr/local/bin/

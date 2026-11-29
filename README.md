@@ -11,6 +11,8 @@ A video production workspace built on [Remotion](https://www.remotion.dev) (Reac
 
 ## Contents
 
+- [Start here: a video from a narration recording](#start-here-a-video-from-a-narration-recording)
+
 1. [How the workflow fits together](#1-how-the-workflow-fits-together)
 2. [One-time setup](#2-one-time-setup)
 3. [Preview a video in Codespaces](#3-preview-a-video-in-codespaces)
@@ -23,6 +25,72 @@ A video production workspace built on [Remotion](https://www.remotion.dev) (Reac
 10. [Command reference](#10-command-reference)
 11. [Costs and licensing](#11-costs-and-licensing)
 12. [Troubleshooting](#12-troubleshooting)
+
+## Start here: a video from a narration recording
+
+The main way to use this workspace: record a narration, upload it, and ask Claude for the video. Claude transcribes the recording, plans the scenes, builds the animation in time with your voice, and shows you preview frames. You do not run any command.
+
+### 1. Upload the recording from the tablet
+
+1. On github.com, open the repository and switch to the branch you are working on.
+2. Open the `uploads` folder.
+3. Tap **Add file > Upload files**, choose the recording, and commit.
+
+Supported formats are MP3, WAV, M4A, AAC and FLAC. The GitHub website accepts files up to 25 MB, which is about 25 minutes of MP3 or M4A at normal quality but only about 2 minutes of WAV. For a long recording use MP3 or M4A, or upload inside a Codespace (long-press the `uploads` folder, then **Upload...**, then commit and push).
+
+Tips for a good result: record in a quiet room, speak at a normal level, and leave a short pause between topics. Pauses become natural scene changes.
+
+### 2. Ask Claude
+
+Start a Claude Code session on the same branch and write, for example:
+
+- "Create a video from `uploads/spring-talk.mp3`. Call the project `spring-talk`. Landscape and portrait."
+- For English: "The narration is in English."
+- For a talk that switches between Hebrew and English sentences: "The narration mixes Hebrew and English."
+
+Hebrew is assumed unless you say otherwise. A Hebrew talk that only contains a few English terms counts as Hebrew. If the talk contains names or special terms, list them in your message so they are spelled correctly.
+
+### 3. What Claude does
+
+1. Moves the recording into its own project folder, unchanged. Your recording is the sound of the final video.
+2. Transcribes it, word by word, with timing. This takes roughly a third to a half of the recording's length, plus about a minute the first time in a session.
+3. Reads the transcript and decides what the talk is about, who it is for and what it should achieve.
+4. Divides it into scenes, designs one visual style for the whole video, and ties the animation to the words you speak.
+5. Checks the result and looks at preview frames before reporting back.
+
+Claude may come back with questions about words it could not make out. Speech recognition is good but not perfect, and names and numbers are where it slips.
+
+### 4. Review
+
+Ask for what you want to see: "Show me stills of every scene", or "Render a quick preview of the landscape version". For a live preview, open a Codespace and pull the branch (sections 3 and 5). When you are satisfied, run the final render (section 7).
+
+To change something, say it in plain words: "Scene three should start when I say 'second step'", "Make the captions larger", "Use a lighter colour scheme".
+
+### What is stored with each recording
+
+Next to every recording, a folder of the same name holds the results. They are saved in the repository, so nothing is transcribed twice.
+
+| File | Contents |
+| --- | --- |
+| `transcript.txt` | The transcript, easy to read |
+| `transcript.json` | Every word with its timing and a confidence value |
+| `captions.json` | Word-by-word captions used by the video |
+| `subtitles.srt` | Standard subtitles, usable in other players and platforms |
+| `audio-metadata.json` | Exact length and technical details of the recording |
+| `corrections.json` | Words Claude corrected after checking the transcript, if any |
+| `storyboard.json` | Claude's plan: scenes, visual style and timing cues |
+
+The repository includes a short Hebrew example, `NarrationDemo`, that you can render to see captions, right-to-left layout and word-timed animation.
+
+### If transcription cannot run in the Claude session
+
+Transcription needs about 3 GB of memory. If a session cannot provide that, Claude will ask you to run it on GitHub instead:
+
+1. Open the **Actions** tab and select **Transcribe narration**.
+2. Tap **Run workflow**. Choose the branch, enter the path of the recording (for example `uploads/spring-talk.mp3`) and the language, then tap **Run workflow**.
+3. When the run shows a green tick, tell Claude: "The transcript is on the branch. Pull and continue."
+
+The workflow saves the transcript files to your branch, so Claude receives them directly. Like the render workflow, it appears in the Actions tab only after this workspace has been merged into `main`.
 
 ## 1. How the workflow fits together
 
@@ -118,6 +186,8 @@ If you edited files or uploaded media in the Codespace:
 
 ## 6. Upload images, video, music, narration and fonts
 
+A narration recording for a new video goes in the `uploads` folder; see "Start here" above. Everything else is uploaded as follows.
+
 Each project keeps its media in its own folder: `public/projects/<project-name>/`. Suggested sub-folders are `images/`, `footage/`, `music/`, `narration/` and `fonts/`. Media used by several projects (a logo, for example) goes in `public/shared/`.
 
 ### Option A: upload through the GitHub website
@@ -141,7 +211,7 @@ To put files in a new sub-folder, use **Add file > Create new file** and type th
 - Use lower-case file names with hyphens and no spaces: `team-interview.mp4`.
 - Only upload media you have the right to use.
 
-The workspace already includes three open-licensed fonts: Inter (Latin text), Heebo (Hebrew) and JetBrains Mono (code and numbers).
+The workspace already includes open-licensed fonts: Inter for Latin text, JetBrains Mono for code and numbers, and four families that cover both Hebrew and Latin (Heebo, Rubik, Assistant and Frank Ruhl Libre).
 
 ## 7. Render and download an MP4
 
@@ -228,9 +298,12 @@ Projects are isolated from one another. A project uses only its own files plus t
 | `src/lib/` | Shared building blocks: animated titles, counters, lower thirds, backgrounds, transitions, music and video helpers, format-aware layout. |
 | `public/` | Media: `projects/<name>/`, `shared/` and `fonts/`. |
 | `scripts/` | Render, stills, benchmark, media preparation, new-project, sync and validation scripts. |
-| `render-settings.json` | Limits for media preparation and measured rendering settings. |
+| `render-settings.json` | Limits for media preparation, transcription defaults and measured rendering settings. |
+| `tools/transcribe/` | The transcription tool. |
+| `uploads/` | Where you upload new narration recordings. |
 | `.devcontainer/` | The Codespaces environment definition. |
 | `.github/workflows/render.yml` | The **Render video** workflow. |
+| `.github/workflows/transcribe.yml` | The **Transcribe narration** workflow. |
 | `.agents/skills/` | Official Remotion skills for AI coding agents. |
 | `CLAUDE.md` | Working instructions for Claude Code. |
 
@@ -256,6 +329,8 @@ Run these in a Codespace terminal. Claude Code uses the same commands.
 | `npm run render:preview -- --comp <name> --format <format>` | Quick Preview MP4 into `out/` |
 | `npm run render:final -- --comp <name> --format <format>` | Final Render MP4 into `out/` |
 | `npm run benchmark -- --comp <name>` | Measure how fast a composition renders on the current machine |
+| `npm run transcribe -- <recording>` | Transcribe a narration recording (Claude normally does this) |
+| `npm run storyboard -- --project <name>` | Check that a narrated video's plan matches its recording |
 | `npm run new-project -- <name>` | Create a new video project |
 
 Add `--frames 0-89` to a render command to render only part of a video. `<format>` is `landscape`, `portrait`, `square` or `all`.
@@ -268,7 +343,9 @@ No paid third-party service is used. Three points need your attention; allowance
 - **GitHub Actions.** Rendering uses GitHub Actions minutes. Public repositories render free of charge; private repositories draw on the monthly allowance of the account or organisation that owns the repository. The workflow runs only when you start it. See https://docs.github.com/en/billing/concepts/product-billing/github-actions.
 - **GitHub Codespaces.** Personal accounts include a monthly allowance of free usage; beyond it, or when an organisation pays for Codespaces, usage is billed. Stop the Codespace when you are not previewing. See https://docs.github.com/en/billing/concepts/product-billing/github-codespaces.
 
-Fonts in `public/fonts` are distributed under the SIL Open Font License; the licence texts are stored next to them. The music bed in the sample project was generated for this repository and carries no third-party rights.
+- **Transcription.** It runs on the machine in use with open-source software (faster-whisper) and openly licensed speech models downloaded from Hugging Face. No paid service or account is involved. When it runs in GitHub Actions it uses Actions minutes, like rendering.
+
+Fonts in `public/fonts` are distributed under the SIL Open Font License; the licence texts are stored next to them. The recording in the `NarrationDemo` example comes from the FLEURS data set (CC BY 4.0); see the attribution file in its project folder. The music bed in the sample project was generated for this repository and carries no third-party rights.
 
 ## 12. Troubleshooting
 
@@ -280,6 +357,11 @@ Fonts in `public/fonts` are distributed under the SIL Open Font License; the lic
 | Studio does not show Claude's latest change | Run `npm run sync -- <branch-name>` in the Codespace. |
 | `npm run sync` stops with a message about both sides having changed | Commit your Codespaces work first, then run the command shown in the message, or ask Claude to reconcile the branch. |
 | A file will not upload | It is probably over 25 MB (website) or 100 MB (GitHub limit). Compress or shorten it. |
+| Claude reports that transcription failed | Run the **Transcribe narration** workflow as described in "Start here", then tell Claude to pull. |
+| Words in the captions are wrong | Tell Claude the correct words. Claude corrects the transcript without transcribing again, and timing is kept. |
+| Parts of the talk are missing from the transcript | The recording is probably very quiet in those parts. Record again closer to the microphone, or raise the volume before uploading. |
+| Animation is slightly early or late on a word | Tell Claude which word and which direction; the timing cue is adjusted in the storyboard. |
+| You replaced a recording with a new take | Tell Claude. It is transcribed again and the scene timing is re-checked against the new take. |
 | A render takes much longer than expected | Ask Claude to benchmark the composition. Very large video clips and heavy visual effects are the usual causes. |
 | A photo or clip looks soft when zoomed in | Ask Claude to use the original file for that item instead of the smaller working copy. |
 | Text looks different from Studio in the rendered file | Use the bundled fonts or add your font file to the project so both environments use the same one. |

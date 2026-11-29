@@ -1,0 +1,540 @@
+{
+  "version": 1,
+  "source": {
+    "file": "fleurs-hebrew-sample.mp3",
+    "sha256": "df3b6601b948896b35949d8e100d79cb050141acff52dd51a9a5b7565df20b6f",
+    "durationSeconds": 34.98,
+    "durationMs": 34980
+  },
+  "engine": {
+    "name": "faster-whisper",
+    "key": "v1|ivrit-ai/whisper-large-v3-turbo-ct2|he|int8|beam5|noprompt",
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2",
+    "requestedLanguage": "he",
+    "computeType": "int8",
+    "beamSize": 5,
+    "wordTimestamps": true,
+    "vadFilter": true,
+    "prompt": null,
+    "detectedLanguage": "he",
+    "detectedLanguageProbability": 1
+  },
+  "language": "he",
+  "languageSpans": [],
+  "durationMs": 34980,
+  "segments": [
+    {
+      "language": "he",
+      "confidence": 0.9044,
+      "words": [
+        {
+          "text": "תוצאות",
+          "startMs": 2230,
+          "endMs": 2870,
+          "confidence": 0.9956
+        },
+        {
+          "text": "ניתוח",
+          "startMs": 2870,
+          "endMs": 3330,
+          "confidence": 0.9979
+        },
+        {
+          "text": "הגרף",
+          "startMs": 3330,
+          "endMs": 3810,
+          "confidence": 0.8491,
+          "heard": "הגרב"
+        },
+        {
+          "text": "יפורסמו",
+          "startMs": 3810,
+          "endMs": 4590,
+          "confidence": 0.9935
+        },
+        {
+          "text": "באתר",
+          "startMs": 4590,
+          "endMs": 5110,
+          "confidence": 0.9996
+        },
+        {
+          "text": "אינטרנט",
+          "startMs": 5110,
+          "endMs": 5930,
+          "confidence": 0.9974
+        },
+        {
+          "text": "ציבורי.",
+          "startMs": 5930,
+          "endMs": 6730,
+          "confidence": 0.9973
+        }
+      ],
+      "id": 0,
+      "startMs": 2230,
+      "endMs": 6730,
+      "text": "תוצאות ניתוח הגרף יפורסמו באתר אינטרנט ציבורי."
+    },
+    {
+      "language": "he",
+      "confidence": 0.9044,
+      "words": [
+        {
+          "text": "בבעלותה",
+          "startMs": 8930,
+          "endMs": 9690,
+          "confidence": 0.9942
+        },
+        {
+          "text": "של",
+          "startMs": 9690,
+          "endMs": 9790,
+          "confidence": 0.9992
+        },
+        {
+          "text": "יפן",
+          "startMs": 9790,
+          "endMs": 10110,
+          "confidence": 0.9987
+        },
+        {
+          "text": "כמעט",
+          "startMs": 10110,
+          "endMs": 10450,
+          "confidence": 0.9953
+        },
+        {
+          "text": "7,000",
+          "startMs": 10450,
+          "endMs": 11070,
+          "confidence": 0.9124
+        },
+        {
+          "text": "איים,",
+          "startMs": 11070,
+          "endMs": 11530,
+          "confidence": 0.5328,
+          "heard": "אי-אמה,"
+        }
+      ],
+      "id": 1,
+      "startMs": 8930,
+      "endMs": 11530,
+      "text": "בבעלותה של יפן כמעט 7,000 איים,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.9044,
+      "words": [
+        {
+          "text": "שהגדול",
+          "startMs": 11590,
+          "endMs": 12070,
+          "confidence": 0.9951
+        },
+        {
+          "text": "מביניהם",
+          "startMs": 12070,
+          "endMs": 12550,
+          "confidence": 0.9907
+        },
+        {
+          "text": "הוא",
+          "startMs": 12550,
+          "endMs": 12750,
+          "confidence": 0.9992
+        },
+        {
+          "text": "הונשו,",
+          "startMs": 12750,
+          "endMs": 13210,
+          "confidence": 0.9941
+        }
+      ],
+      "id": 2,
+      "startMs": 11590,
+      "endMs": 13210,
+      "text": "שהגדול מביניהם הוא הונשו,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.9044,
+      "words": [
+        {
+          "text": "מה",
+          "startMs": 13390,
+          "endMs": 13650,
+          "confidence": 0.9991
+        },
+        {
+          "text": "שהופך",
+          "startMs": 13650,
+          "endMs": 14010,
+          "confidence": 0.9994
+        },
+        {
+          "text": "את",
+          "startMs": 14010,
+          "endMs": 14090,
+          "confidence": 0.9995
+        },
+        {
+          "text": "יפן",
+          "startMs": 14090,
+          "endMs": 14410,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לאי",
+          "startMs": 14410,
+          "endMs": 14710,
+          "confidence": 0.9806
+        },
+        {
+          "text": "השבע",
+          "startMs": 14710,
+          "endMs": 15030,
+          "confidence": 0.7675
+        },
+        {
+          "text": "בגודלו",
+          "startMs": 15030,
+          "endMs": 15490,
+          "confidence": 0.9988
+        },
+        {
+          "text": "בעולם.",
+          "startMs": 15490,
+          "endMs": 15850,
+          "confidence": 0.9995
+        }
+      ],
+      "id": 3,
+      "startMs": 13390,
+      "endMs": 15850,
+      "text": "מה שהופך את יפן לאי השבע בגודלו בעולם."
+    },
+    {
+      "language": "he",
+      "confidence": 0.9044,
+      "words": [
+        {
+          "text": "כשהגעתי",
+          "startMs": 18000,
+          "endMs": 18580,
+          "confidence": 0.9221
+        },
+        {
+          "text": "למדינה",
+          "startMs": 18580,
+          "endMs": 19000,
+          "confidence": 0.9985
+        },
+        {
+          "text": "זרה",
+          "startMs": 19000,
+          "endMs": 19280,
+          "confidence": 0.9994
+        },
+        {
+          "text": "בהתחלה,",
+          "startMs": 19280,
+          "endMs": 19720,
+          "confidence": 0.9992
+        }
+      ],
+      "id": 4,
+      "startMs": 18000,
+      "endMs": 19720,
+      "text": "כשהגעתי למדינה זרה בהתחלה,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.9044,
+      "words": [
+        {
+          "text": "כנראה",
+          "startMs": 19760,
+          "endMs": 20140,
+          "confidence": 0.9998
+        },
+        {
+          "text": "שאנשים",
+          "startMs": 20140,
+          "endMs": 20520,
+          "confidence": 0.9644
+        },
+        {
+          "text": "היו",
+          "startMs": 20520,
+          "endMs": 20700,
+          "confidence": 0.9999
+        },
+        {
+          "text": "סבלניים",
+          "startMs": 20700,
+          "endMs": 21180,
+          "confidence": 0.919
+        },
+        {
+          "text": "ומבינים",
+          "startMs": 21180,
+          "endMs": 21680,
+          "confidence": 0.999
+        },
+        {
+          "text": "בידיעה",
+          "startMs": 21680,
+          "endMs": 22100,
+          "confidence": 0.9969
+        },
+        {
+          "text": "שמטיילים",
+          "startMs": 22100,
+          "endMs": 22700,
+          "confidence": 0.9964
+        },
+        {
+          "text": "במדינות",
+          "startMs": 22700,
+          "endMs": 23220,
+          "confidence": 0.9987
+        },
+        {
+          "text": "חדשות",
+          "startMs": 23220,
+          "endMs": 23600,
+          "confidence": 0.9996
+        },
+        {
+          "text": "צריכים",
+          "startMs": 23600,
+          "endMs": 23960,
+          "confidence": 0.9976
+        },
+        {
+          "text": "להתאקלם.",
+          "startMs": 23960,
+          "endMs": 24440,
+          "confidence": 0.9933
+        }
+      ],
+      "id": 5,
+      "startMs": 19760,
+      "endMs": 24440,
+      "text": "כנראה שאנשים היו סבלניים ומבינים בידיעה שמטיילים במדינות חדשות צריכים להתאקלם."
+    },
+    {
+      "language": "he",
+      "confidence": 0.9044,
+      "words": [
+        {
+          "text": "תאוריות",
+          "startMs": 26840,
+          "endMs": 27520,
+          "confidence": 0.874
+        },
+        {
+          "text": "אלה",
+          "startMs": 27520,
+          "endMs": 27740,
+          "confidence": 0.967
+        },
+        {
+          "text": "מצביעות",
+          "startMs": 27740,
+          "endMs": 28280,
+          "confidence": 0.9996
+        },
+        {
+          "text": "על",
+          "startMs": 28280,
+          "endMs": 28520,
+          "confidence": 0.9994
+        },
+        {
+          "text": "כך",
+          "startMs": 28520,
+          "endMs": 28880,
+          "confidence": 0.9983
+        },
+        {
+          "text": "שלאנשים",
+          "startMs": 28880,
+          "endMs": 29460,
+          "confidence": 0.9993
+        },
+        {
+          "text": "יש",
+          "startMs": 29460,
+          "endMs": 29680,
+          "confidence": 0.9995
+        },
+        {
+          "text": "צרכים",
+          "startMs": 29680,
+          "endMs": 30220,
+          "confidence": 0.9959
+        }
+      ],
+      "id": 6,
+      "startMs": 26840,
+      "endMs": 30220,
+      "text": "תאוריות אלה מצביעות על כך שלאנשים יש צרכים"
+    },
+    {
+      "language": "he",
+      "confidence": 0.9044,
+      "words": [
+        {
+          "text": "ואו",
+          "startMs": 30220,
+          "endMs": 30540,
+          "confidence": 0.6599
+        },
+        {
+          "text": "רצונות",
+          "startMs": 30540,
+          "endMs": 30940,
+          "confidence": 0.9995
+        },
+        {
+          "text": "מסוימים",
+          "startMs": 30940,
+          "endMs": 31580,
+          "confidence": 0.9996
+        },
+        {
+          "text": "שהם",
+          "startMs": 31580,
+          "endMs": 31820,
+          "confidence": 0.9458
+        },
+        {
+          "text": "מפנימים",
+          "startMs": 31820,
+          "endMs": 32300,
+          "confidence": 0.9095
+        },
+        {
+          "text": "ככל",
+          "startMs": 32300,
+          "endMs": 32680,
+          "confidence": 0.9909
+        },
+        {
+          "text": "שהם",
+          "startMs": 32680,
+          "endMs": 32900,
+          "confidence": 0.9995
+        },
+        {
+          "text": "מתבגרים.",
+          "startMs": 32900,
+          "endMs": 33360,
+          "confidence": 0.9989
+        }
+      ],
+      "id": 7,
+      "startMs": 30220,
+      "endMs": 33360,
+      "text": "ואו רצונות מסוימים שהם מפנימים ככל שהם מתבגרים."
+    }
+  ],
+  "speech": [
+    {
+      "startMs": 2232,
+      "endMs": 6984
+    },
+    {
+      "startMs": 8920,
+      "endMs": 16200
+    },
+    {
+      "startMs": 18072,
+      "endMs": 24744
+    },
+    {
+      "startMs": 26904,
+      "endMs": 33736
+    }
+  ],
+  "silences": [
+    {
+      "startMs": 0,
+      "endMs": 1350
+    },
+    {
+      "startMs": 1686,
+      "endMs": 2386
+    },
+    {
+      "startMs": 6967,
+      "endMs": 9091
+    },
+    {
+      "startMs": 16118,
+      "endMs": 18189
+    },
+    {
+      "startMs": 24493,
+      "endMs": 27060
+    },
+    {
+      "startMs": 33658,
+      "endMs": 34980
+    }
+  ],
+  "direction": "rtl",
+  "mixedDirection": false,
+  "text": "תוצאות ניתוח הגרף יפורסמו באתר אינטרנט ציבורי. בבעלותה של יפן כמעט 7,000 איים, שהגדול מביניהם הוא הונשו, מה שהופך את יפן לאי השבע בגודלו בעולם. כשהגעתי למדינה זרה בהתחלה, כנראה שאנשים היו סבלניים ומבינים בידיעה שמטיילים במדינות חדשות צריכים להתאקלם. תאוריות אלה מצביעות על כך שלאנשים יש צרכים ואו רצונות מסוימים שהם מפנימים ככל שהם מתבגרים.",
+  "stats": {
+    "segments": 8,
+    "words": 56,
+    "averageWordConfidence": 0.9662,
+    "lowConfidenceWords": 0
+  },
+  "paragraphs": [
+    {
+      "id": 0,
+      "startMs": 2230,
+      "endMs": 6730,
+      "text": "תוצאות ניתוח הגרף יפורסמו באתר אינטרנט ציבורי.",
+      "segmentIds": [
+        0
+      ]
+    },
+    {
+      "id": 1,
+      "startMs": 8930,
+      "endMs": 15850,
+      "text": "בבעלותה של יפן כמעט 7,000 איים, שהגדול מביניהם הוא הונשו, מה שהופך את יפן לאי השבע בגודלו בעולם.",
+      "segmentIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 18000,
+      "endMs": 24440,
+      "text": "כשהגעתי למדינה זרה בהתחלה, כנראה שאנשים היו סבלניים ומבינים בידיעה שמטיילים במדינות חדשות צריכים להתאקלם.",
+      "segmentIds": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": 3,
+      "startMs": 26840,
+      "endMs": 33360,
+      "text": "תאוריות אלה מצביעות על כך שלאנשים יש צרכים ואו רצונות מסוימים שהם מפנימים ככל שהם מתבגרים.",
+      "segmentIds": [
+        6,
+        7
+      ]
+    }
+  ]
+}

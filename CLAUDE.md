@@ -24,8 +24,14 @@ npx remotion browser ensure   # Chrome Headless Shell used for rendering
 | `npm run render:preview -- --comp <id> [--format <f>] [--frames 0-89]` | Quick Preview MP4 in `out/` |
 | `npm run render:final -- --comp <id> [--format <f>]` | Final Render MP4 in `out/` |
 | `npm run assets` | Build render-sized copies of oversized media in `public/_cache/` |
+| `npm run transcribe -- <audio> [--language he\|en\|mixed\|auto]` | Transcribe a narration recording; skipped when a valid transcript exists |
+| `npm run transcribe -- --project <id>` | Transcribe every recording of a project |
+| `npm run storyboard -- --project <id>` | Check storyboard.json against the audio, the transcript and the code |
+| `npm run storyboard -- --project <id> --find "<words>"` | Show when a word or phrase is spoken, for writing cues |
+| `npm run storyboard -- --project <id> --init` | Write a timing skeleton for storyboard.json |
 | `npm run benchmark -- --comp <id> [--save]` | Measure render time and memory per concurrency level |
 | `npm run new-project -- <kebab-name>` | Scaffold an isolated project from the template |
+| `npm run new-project -- <kebab-name> --narration <audio>` | Scaffold a narrated project and move the recording into it |
 | `npm run sync -- [branch]` | Fast-forward to GitHub, reinstall if the lockfile changed |
 | `npx remotion add <package>` | Add a Remotion package at the matching version |
 | `npx remotion skills update` | Update the Remotion agent skills |
@@ -76,7 +82,7 @@ Every frame is drawn by a browser without a GPU. Measured on the sample composit
 - Animate `opacity`, `translate`, `scale` and `rotate`. Prefer SVG and plain DOM over canvas and WebGL.
 - Keep per-frame JavaScript small: no layout measurement, sorting or data processing inside components that run every frame. Compute once with `useMemo` or at module level, and keep `useCurrentFrame()` in the smallest component that needs it.
 - Animation must be a deterministic function of the frame number. No `Math.random()` without a fixed seed, no timers, no CSS transitions or animations.
-- Do not fetch data during render. Put data in the repository.
+- Do not fetch from the network during render. Put data in the repository. Local JSON is loaded once, in `calculateMetadata` (as `narrationMetadata()` does), not in components.
 
 ### Media
 
@@ -86,7 +92,7 @@ Every frame is drawn by a browser without a GPU. Measured on the sample composit
 - Footage copies keep their audio track bit for bit (`-c:a copy`), and audio-only files (narration, music) are never processed, so narration quality and synchronisation are preserved. Do not re-encode, trim or resample narration files; trim with `trimBefore` / `durationInFrames` in the composition.
 - When footage or an image is zoomed, cropped hard, or shown in a different orientation than it was shot, the smaller copy can look soft. Check a still. If it does, list the file under `assets.keepOriginal` in `render-settings.json` (path relative to `public/`), or pass `asset(path, { original: true })`.
 - Left untouched by design: 10-bit / HDR footage, WebP and GIF images, and anything that fails to process. The script reports these. Footage larger than 1080p that is left untouched makes renders several times slower; tell the owner.
-- Transcription is slow on CPU. Save every transcription result as JSON next to the audio it belongs to (`public/projects/<project-id>/captions/<audio-file-name>.json`), commit it, and reuse it. Transcribe again only when the audio file itself has changed.
+- Transcription results are cached next to the recording and committed; see "Narrated videos". Never transcribe a recording whose transcript is valid, and never delete transcript files to force a re-run: use `--force` only when the settings must change.
 
 ### Concurrency
 
@@ -134,6 +140,149 @@ What these show:
 - Quick Preview and Final Render took the same time on the sample (20.6 s and 20.1 s on two cores). At these sizes, drawing frames dominates and encoding does not. Quick Preview saves file size, not time; for speed, use stills and frame ranges.
 - Chrome's default graphics backend was as fast as any alternative; `swangle` was about 30% slower. Do not set `gl`.
 
+## Narrated videos
+
+The owner's main workflow: upload a narration recording, then ask for a video. When a request names an audio file (usually in `uploads/`) or asks for a video "from the narration", carry out all ten steps without being asked for each one. Do not ask the owner to run any command.
+
+### The ten steps
+
+1. **Locate and validate the recording.** Pull the branch first. Look in `uploads/` and in `public/projects/*/narration/`. Supported: MP3, WAV, M4A, AAC, FLAC. If several files could be meant, or none is found, ask. Then create the project with the recording: `npm run new-project -- <project-id> --narration uploads/<file>`. This moves the file, byte for byte, to `public/projects/<project-id>/narration/` with a tidy name. Never convert, trim, normalise or re-encode the recording: it is the audio of the final video.
+2. **Transcribe, unless a valid transcript exists.** `npm run transcribe -- --project <project-id>`. The command decides by the SHA-256 of the audio; an unchanged file is not transcribed again. Language: Hebrew is the default. Pass `--language en` for English, `--language mixed` when the speaker alternates between Hebrew and English passages. A Hebrew talk with occasional English terms is `he`, not `mixed`.
+3. **Read everything.** Read `transcript.txt` in full, then `transcript.json` for timings, `audio-metadata.json` for duration and pauses. Do not design from a skim.
+4. **Analyse.** Decide what the narration argues, who it is for, what the viewer should know or do afterwards, and its tone. Record this in the storyboard (`title`, `audience`, `goal`, `tone`).
+5. **Divide into scenes by meaning.** One idea per scene. Put boundaries in pauses (`silences` in the transcript), never inside a word. Scenes must cover the narration from 0 to its exact end with no gaps. `--init` gives a timing skeleton by pauses; regroup it by meaning.
+6. **Design one visual language** for the whole video and record it under `visualLanguage`: concept, palette, typography, recurring motifs, motion principles. Create the project's `theme.ts` from it.
+7. **Synchronise.** For every moment where something on screen should react to a word, add a cue with the word and its time (`--find` lists them). Animate from cues with `useCueFrame()` / `useCueProgress()`, never from guessed frame numbers.
+8. **Build the composition.** One component per scene in `scenes/`, one `<NarrationScene id="...">` per storyboard scene in the project's main component.
+9. **Duration comes from the audio.** Keep `calculateMetadata={loadNarration}` on every registration; it measures the recording and sets `durationInFrames`. Never hard-code the length of a narrated video.
+10. **Validate and inspect.** `npm run check`, then stills at the cue moments of every scene in every registered format (`npm run stills -- --comp <Project> --format all --frames ...`). Look at each still. Then render a Quick Preview of one format and report.
+
+### Files of a narration
+
+```
+public/projects/<project-id>/narration/
+  <name>.mp3                 the recording, exactly as uploaded
+  <name>/
+    transcript.txt           readable transcript, one paragraph per block of speech
+    transcript.json          segments, words, confidence, paragraphs, speech and silence (ms)
+    captions.json            one entry per word, in the Caption format of @remotion/captions
+    subtitles.srt            standard subtitles
+    audio-metadata.json      exact duration, format details, loudness, speech and silence
+    corrections.json         optional, written by Claude: fixes for mis-heard words
+    storyboard.json          written by Claude: analysis, visual language, scenes, cues
+```
+
+All of these are committed. They are the cache: a later session, a Codespace and GitHub Actions reuse them without transcribing again. All times are whole milliseconds on the timeline of the original recording.
+
+### Checking and correcting the transcript
+
+Speech recognition makes mistakes, including confident ones. In testing, two words of a 35-second Hebrew clip were wrong.
+
+- Read the transcript critically. Names, numbers, technical terms and English terms inside Hebrew speech are the usual errors. The command lists low-confidence words.
+- When the intended word is clear from context, add it to `corrections.json` in the narration folder: a list of `{ "atMs": 3330, "heard": "word as recognised", "text": "word as it should read", "note": "why" }`. Then run `npm run transcribe` again: nothing is transcribed, the correction is applied, and every file is rebuilt. Timings never change, and corrections survive a later re-transcription of the same recording.
+- Do not edit `transcript.json`, `captions.json`, `subtitles.srt` or `transcript.txt` by hand; they are generated.
+- When it is not clear, ask the owner. Never put a guessed name or number on screen.
+- Terms can be supplied up front: `--prompt "Remotion, GitHub Actions"`.
+- On-screen text is written copy, not transcript. It may use the correct form even where the speaker was informal.
+
+### Storyboard rules
+
+`npm run storyboard -- --project <id>` (part of `npm run check`) enforces:
+
+- `source.sha256` equals the audio file's hash; the transcript belongs to the current audio.
+- Scenes are contiguous from 0 to the exact audio duration; none shorter than 1.5 seconds; none starting inside a word.
+- Every cue lies in its scene; a cue that names a `word` must be within 150 ms of that word as spoken.
+- Every scene has `id`, `title`, `summary`, `narration`, `visual.type` and `visual.concept`; the storyboard has `audience`, `goal`, `tone` and a `visualLanguage`.
+- Every storyboard scene is used exactly once as `<NarrationScene id>` in the project, and the code uses no other scene.
+
+To retime a scene or cue, edit `storyboard.json`; the code follows. Types: `src/lib/narration/types.ts`. Reference: `src/projects/narration-demo/`.
+
+### Building blocks
+
+| Need | Use |
+| --- | --- |
+| Root of a narrated video (plays the recording) | `<NarratedVideo narration={narration}>` |
+| A scene timed by the storyboard, cross-faded with its neighbours | `<NarrationScene id="...">` |
+| Frame of a cue, for a component's `delay` | `useCueFrame("cue-id")` |
+| Eased 0-to-1 progress starting on a cue | `useCueProgress("cue-id", { seconds, ease })` |
+| Position in the narration, in ms | `useNarrationMs()` |
+| Scene timing and progress | `useScene()` |
+| Word-synchronised captions (`highlight`, `karaoke`, `pop`) | `<AnimatedCaptions />` |
+| A key phrase arriving word by word | `<KineticWords fromMs toMs emphasis />` |
+| Process or sequence | `<StepFlow steps />` |
+| Quantities | `<BarChart />`, `<RingStat />`, `<Counter />` |
+| Line icons that draw themselves | `<Icon icon="..." draw />` |
+
+### Creative standard
+
+A narrated video is not the transcript set in motion. For each scene, ask what picture would explain the idea to someone watching without sound, and build that.
+
+- Carry each idea with a diagram, a chart, an illustration, an icon system or a visual metaphor that develops as the narration proceeds. Layer foreground, supporting elements and background.
+- Text on screen is short: a title, a label, a number, a key phrase. `KineticWords` is for one emphatic statement in a scene, not for running narration.
+- Captions are optional support, placed in the lower safe area. Leave that area free in every scene (see `SceneFrame` in the demo).
+- Motion has a reason in the narration: an element arrives on the word that names it. No movement for decoration.
+- Show only what the narration states. Do not invent figures, names or facts to fill a chart.
+- One visual language per video. Do not restyle scene by scene.
+- The library components are starting points. Build bespoke scene graphics (SVG and DOM) when the idea needs them, within the performance rules.
+
+### Hebrew and mixed-direction text
+
+- Set `dir="rtl"` on the layout root of a Hebrew video; start-aligned layouts then begin on the right. Use logical CSS (`insetInlineStart`, `marginInlineEnd`, `textAlign: "start"`), not `left` / `right`.
+- Fonts with Hebrew and Latin in one design: `loadHebrewFont("Heebo" | "Rubik" | "Assistant" | "Frank Ruhl Libre")`, called at module level in the project's `theme.ts`. The default `FONT_FAMILY` (Inter with Heebo) is also Hebrew-capable.
+- Animate whole words. When words are animated individually, group them with `groupBidiRuns()` so an English phrase inside a Hebrew line keeps its reading order; `AnimatedCaptions` and `KineticWords` do this already.
+- Numbers and Latin terms are left-to-right inside right-to-left text: wrap a standalone number in `dir="ltr"`.
+- No `letterSpacing` or `textTransform` on Hebrew.
+- Charts and flows read right to left: `BarChart` and `StepFlow` take their direction from their labels.
+
+### Transcription: requirements, limits, recovery
+
+Engine: faster-whisper 1.2.1 on CPU with INT8 quantisation, word timestamps and voice-activity filtering, in a pinned Python 3.12 environment managed by uv (`tools/transcribe/`, `uv.lock`). No paid service and no external transcription API. Models download from Hugging Face on first use into `.cache/transcribe/models/` (ignored by Git; never commit model files).
+
+| Language option | Model | Notes |
+| --- | --- | --- |
+| `he` (default) | `ivrit-ai/whisper-large-v3-turbo-ct2` | Hebrew. English terms inside Hebrew speech may come out transliterated. |
+| `en`, other codes, `auto` | `large-v3-turbo` | Standard multilingual Whisper. `--model small` and others are accepted. |
+| `mixed` | both | Each passage is assigned Hebrew or English and sent to that language's model. |
+
+Measured (4-core cloud machine; two-core figures on the same machine restricted to two cores):
+
+| Case | Speed | Peak memory |
+| --- | --- | --- |
+| Hebrew, 5 min 15 s recording, 4 cores | 94 s (3.3x faster than real time) | 2.7 GB |
+| Hebrew, same recording, 2 cores | 119 s (2.6x faster than real time) | 2.8 GB |
+| English, 28 s clip, 4 cores | 6 s (4.8x) | 2.1 GB |
+| Mixed, 51 s clip, 4 cores | 47 s (1.1x) | 3.7 GB |
+| Any recording with a valid transcript | under 1 s | none |
+
+Limits to keep in mind and state when relevant:
+
+- A Claude Code cloud session starts without the models. The first transcription in a session downloads 1.6 GB per model (about 20 seconds here), plus the Python packages.
+- `mixed` was tested on a recording that alternates whole sentences; it identified all five passages correctly. Switching language inside a sentence is not separated: the passage goes to its dominant language. Single-pass automatic modes were rejected because the standard model translated Hebrew passages into English.
+- Very quiet recordings lose passages; the command warns when the peak level is low or little speech is found.
+- Two recordings in one folder must not share a name (`talk.mp3` and `talk.wav`).
+- Timings from different encodings of the same recording agreed within 20 ms. Raw `.aac` files state a wrong duration in their header; the measured duration in `audio-metadata.json` is correct.
+- This replaces the transcription method in the `remotion-captions` skill (`@remotion/whisper-webgpu`), which needs a GPU.
+
+Recovery:
+
+| Problem | Action |
+| --- | --- |
+| Model download interrupted | Run the command again; the download resumes. |
+| Out of memory, or the process is killed | Try `--model small` for a draft, or use the GitHub Actions fallback below. |
+| "Python 3 with the venv module is needed" | The machine has neither uv nor a usable Python. In Codespaces rebuild the container. In a Claude session, use the fallback. |
+| Audio changed after transcription | `npm run check` reports it. Run `npm run transcribe` again, then re-check every cue in the storyboard. |
+| Wrong language detected or garbled text | Run again with an explicit `--language` and `--force`. |
+
+### GitHub Actions fallback
+
+When transcription cannot run in the current session, use the "Transcribe narration" workflow (`.github/workflows/transcribe.yml`): inputs are the branch, the recording's path (or a project name), the language, and whether to force. It transcribes on a GitHub runner and commits the result files to the branch.
+
+1. Make sure the recording is committed and pushed on the working branch.
+2. Start the workflow: with the GitHub tool `actions_run_trigger` if it is available in the session, otherwise ask the owner to run it from the Actions tab and give them the exact field values.
+3. When the run has finished, `git pull`. The transcript files are then in the working copy. Continue from step 3 of the ten steps.
+
+The workflow exists in the Actions tab only once its file is on the default branch, and it cannot push to a branch that blocks direct pushes.
+
 ## Architecture
 
 ```
@@ -147,15 +296,21 @@ src/
     motion/                <GradientBackground> <InfoCard> <LowerThird> <OrbitRings> <ProgressBar>
     transitions/           fade/slide/wipe/flip/clockWipe, zoomFade, easedTiming
     media/                 createProjectAssets, <MusicBed> <Narration> <VideoClip> <KenBurns>
+    narration/             <NarratedVideo> <NarrationScene>, cue hooks, narrationMetadata
+    captions/              <AnimatedCaptions> <KineticWords>, caption paging
+    visuals/               <Icon> <BarChart> <RingStat> <StepFlow>
+    hebrewFonts.ts         loadHebrewFont: Heebo, Rubik, Assistant, Frank Ruhl Libre
   projects/
     _template/             copied by new-project; not registered in Root.tsx
+    _template-narrated/    copied by new-project --narration
+    narration-demo/        reference example of a narrated Hebrew video
     <project-id>/          one folder per video project
       index.tsx            <Folder> + <Composition> registrations
       assets.ts            asset() resolver for this project
       schema.ts            optional Zod schema for input props
       <Main>.tsx, scenes/  the video itself
 public/
-  fonts/                   workspace fonts (Inter, Heebo, JetBrains Mono)
+  fonts/                   workspace fonts (Inter, JetBrains Mono, and four Hebrew-capable families)
   shared/                  media used by more than one project
   projects/<project-id>/   media owned by one project
   _cache/                  generated render-sized copies (ignored by Git)
@@ -163,11 +318,16 @@ scripts/
   lib/engine.mjs           profiles, encoding, 720p cap, concurrency, shared bundle and browser
   lib/settings.mjs         reads and writes render-settings.json
   lib/system.mjs           CPU and memory detection
+  lib/narration-formats.mjs  builds transcript, captions, subtitles and text files
   render.mjs stills.mjs benchmark.mjs optimize-assets.mjs
+  transcribe.mjs storyboard.mjs
   check-isolation.mjs check-compositions.mjs new-project.mjs sync.sh
-render-settings.json       asset limits, saved concurrency, approved exceptions
+tools/transcribe/          Python transcription tool (faster-whisper), pinned with uv.lock
+uploads/                   inbox for recordings uploaded from the tablet
+render-settings.json       asset limits, transcription defaults, saved concurrency, approved exceptions
 .devcontainer/             GitHub Codespaces image and setup
-.github/workflows/render.yml   manually triggered render
+.github/workflows/render.yml       manually triggered render
+.github/workflows/transcribe.yml   manually triggered transcription fallback
 .agents/skills/            official Remotion agent skills (.claude/skills links to them)
 ```
 
@@ -179,7 +339,7 @@ These rules are enforced by `scripts/check-isolation.mjs` (part of `npm run chec
 
 - A project imports only from its own folder and from `src/lib`. It never imports from another project.
 - `src/lib` never imports from `src/projects`.
-- A project reads media only through its own `asset()` (files in `public/projects/<project-id>/`) or `sharedAsset()` (files in `public/shared/`).
+- A project reads media only through its own `asset()` (files in `public/projects/<project-id>/`) or `sharedAsset()` (files in `public/shared/`). A narrated project names its own project id and recording in its `narration.ts`.
 - When two projects need the same component, move it into `src/lib` and export it from `src/lib/index.ts`. Do not copy across projects and do not import sideways.
 - When working on one project, do not edit another project's files. A change to `src/lib` affects every project: keep existing props backwards compatible and re-check the other projects' compositions.
 
@@ -227,14 +387,14 @@ Follow the Remotion interactivity guidance so work stays editable in Remotion St
 
 ## Assets
 
-- Project media: `public/projects/<project-id>/`, grouped by type (`images/`, `footage/`, `music/`, `narration/`, `captions/`, `fonts/`). Reference with `asset("music/theme.mp3")` from the project's `assets.ts`. Never build `staticFile()` paths by hand inside a project; that bypasses the render-sized copies.
+- Project media: `public/projects/<project-id>/`, grouped by type (`images/`, `footage/`, `music/`, `narration/`, `fonts/`). Reference with `asset("music/theme.mp3")` from the project's `assets.ts`. Never build `staticFile()` paths by hand inside a project; that bypasses the render-sized copies.
 - Shared media (logo, signature sound): `public/shared/`, referenced with `sharedAsset()`.
 - File names: lower-case, hyphen-separated, no spaces.
 - Video and audio use `<Video>` and `<Audio>` from `@remotion/media`, or the wrappers `VideoClip`, `MusicBed`, `Narration`. Images use `<Img>` (or `KenBurns`); never a plain `<img>` or CSS `background-image` for photographs, which do not wait for loading.
 - Preferred formats: MP4 (H.264 + AAC) for footage, MP3 or M4A for audio, JPG or PNG for images, SVG for graphics, WOFF2 for fonts.
 - Git limits: GitHub rejects files over 100 MB and the web upload accepts 25 MB per file. Ask the owner to compress or trim larger media before upload. Do not introduce Git LFS or external storage without being asked.
-- Fonts: the workspace loads Inter, Heebo (Hebrew) and JetBrains Mono from `public/fonts` in `src/lib/fonts.ts`; use `FONT_FAMILY` and `MONO_FONT_FAMILY`. A project font goes in `public/projects/<project-id>/fonts/` and is loaded with `loadFont()` from `@remotion/fonts` in a module inside the project. Loading fonts from local files keeps renders independent of external services.
-- When scene timing depends on a narration or music file, measure the file and set the duration through `calculateMetadata` (see the `remotion-markup` skill, `calculate-metadata.md`).
+- Fonts: the workspace loads Inter, Heebo (Hebrew) and JetBrains Mono from `public/fonts` in `src/lib/fonts.ts`; use `FONT_FAMILY` and `MONO_FONT_FAMILY`. Further Hebrew-capable families load on request with `loadHebrewFont()`. A project font goes in `public/projects/<project-id>/fonts/` and is loaded with `loadFont()` from `@remotion/fonts` in a module inside the project. Loading fonts from local files keeps renders independent of external services.
+- A video built on a narration uses `narrationMetadata()`, which measures the recording and sets the duration; see "Narrated videos". For music-driven timing, measure the file in `calculateMetadata` in the same way.
 - Do not download media from the internet into the repository unless the owner supplies it or confirms its licence.
 
 ## Rendering in GitHub Actions
@@ -247,7 +407,7 @@ Licence: Remotion is free for individuals and for companies of up to three peopl
 
 ## Validation before committing
 
-1. `npm run check` passes: lint, types, isolation, and every composition at 720p / 30 fps (or listed as an approved exception).
+1. `npm run check` passes: lint, types, isolation, narration and storyboard consistency, and every composition at 720p / 30 fps (or listed as an approved exception).
 2. Render stills of every changed composition in each format it is registered in, and look at them:
 
    ```bash
@@ -272,4 +432,4 @@ The official Remotion skills are installed in `.agents/skills/` (source: `remoti
 - Any docs page is available as Markdown by appending `.md`, for example `https://www.remotion.dev/docs/renderer/render-media.md`.
 - Verify a rendering option against the installed version before relying on it (`npx remotion render --help`, or the type definitions in `node_modules/@remotion/renderer`).
 - Upgrade Remotion with the `remotion-upgrade` skill (`npx remotion upgrade`), which keeps all `@remotion/*` packages on the same version. Afterwards run the validation steps and `npm run benchmark -- --comp Showcase-Landscape`, and update the measurements above if they have moved.
-- Where a skill conflicts with this file on rendering (for example by suggesting `npx remotion render` directly, or opening Studio in a local browser), this file takes precedence.
+- Where a skill conflicts with this file on rendering or transcription (for example by suggesting `npx remotion render` directly, GPU transcription, or opening Studio in a local browser), this file takes precedence.

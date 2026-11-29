@@ -1,5 +1,6 @@
 import type React from "react";
 import { ShowcaseCompositions } from "./projects/showcase";
+import { NarrationDemoCompositions } from "./projects/narration-demo";
 
 /**
  * Registers every video project in the workspace.
@@ -13,6 +14,7 @@ export const RemotionRoot: React.FC = () => {
     <>
       {/* projects:start */}
       <ShowcaseCompositions />
+      <NarrationDemoCompositions />
       {/* projects:end */}
     </>
   );

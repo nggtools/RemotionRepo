@@ -65,8 +65,9 @@ for (const file of walk(src)) {
 
   if (ownProject) {
     // The template refers to itself through a placeholder that new-project replaces.
-    const expected =
-      ownProject === "_template" ? "project-template" : ownProject;
+    const expected = ownProject.startsWith("_template")
+      ? "project-template"
+      : ownProject;
     for (const pattern of [assetPattern, resolverPattern]) {
       for (const [, referenced] of source.matchAll(pattern)) {
         if (referenced !== expected) {

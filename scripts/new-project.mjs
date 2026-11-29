@@ -7,13 +7,22 @@
  * It creates src/projects/spring-campaign/ and public/projects/spring-campaign/,
  * and registers the project in src/Root.tsx. The new compositions are named
  * SpringCampaign-Landscape, SpringCampaign-Portrait and SpringCampaign-Square.
+ *
+ * For a video built on a narration recording:
+ *
+ *   npm run new-project -- spring-campaign --narration uploads/talk.mp3
+ *
+ * This uses the narrated template and moves the recording, unchanged, to
+ * public/projects/spring-campaign/narration/talk.mp3.
  */
+import { spawnSync } from "node:child_process";
 import {
   cpSync,
   existsSync,
   mkdirSync,
   readdirSync,
   readFileSync,
+  renameSync,
   writeFileSync,
 } from "node:fs";
 import path from "node:path";
@@ -39,7 +48,40 @@ const pascal = projectId
   .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
   .join("");
 
-const templateDir = path.join(root, "src", "projects", "_template");
+const AUDIO_EXTENSIONS = new Set([".mp3", ".wav", ".m4a", ".aac", ".flac"]);
+const narrationFlag = process.argv.indexOf("--narration");
+const narrationArg =
+  narrationFlag === -1 ? null : (process.argv[narrationFlag + 1] ?? "").trim();
+let narrationSource = null;
+let narrationName = null;
+if (narrationArg !== null) {
+  narrationSource = path.resolve(root, narrationArg);
+  const extension = path.extname(narrationSource).toLowerCase();
+  if (!narrationArg || !existsSync(narrationSource)) {
+    fail(`The narration file "${narrationArg}" was not found.`);
+  }
+
+  if (!AUDIO_EXTENSIONS.has(extension)) {
+    fail("The narration must be an MP3, WAV, M4A, AAC or FLAC file.");
+  }
+
+  // A tidy file name: lower-case, hyphen-separated, no spaces.
+  const stem =
+    path
+      .basename(narrationSource, path.extname(narrationSource))
+      .normalize("NFKD")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "narration";
+  narrationName = `${stem}${extension}`;
+}
+
+const templateDir = path.join(
+  root,
+  "src",
+  "projects",
+  narrationSource ? "_template-narrated" : "_template",
+);
 const projectDir = path.join(root, "src", "projects", projectId);
 const publicDir = path.join(root, "public", "projects", projectId);
 const rootFile = path.join(root, "src", "Root.tsx");
@@ -70,6 +112,7 @@ const rewrite = (dir) => {
     }
 
     const updated = readFileSync(full, "utf8")
+      .replaceAll("narration-file.mp3", narrationName ?? "narration-file.mp3")
       .replaceAll("project-template", projectId)
       .replaceAll("ProjectTemplate", pascal);
     writeFileSync(full, updated);
@@ -81,6 +124,48 @@ rewrite(projectDir);
 // 2. Create the project's media folder.
 mkdirSync(publicDir, { recursive: true });
 writeFileSync(path.join(publicDir, ".gitkeep"), "");
+
+// The narration recording moves into the project, byte for byte.
+if (narrationSource) {
+  const narrationDir = path.join(publicDir, "narration");
+  mkdirSync(narrationDir, { recursive: true });
+  const target = path.join(narrationDir, narrationName);
+  const tracked =
+    spawnSync("git", ["ls-files", "--error-unmatch", narrationSource], {
+      cwd: root,
+      stdio: "ignore",
+    }).status === 0;
+  const moved =
+    tracked &&
+    spawnSync("git", ["mv", narrationSource, target], {
+      cwd: root,
+      stdio: "ignore",
+    }).status === 0;
+  if (!moved) {
+    renameSync(narrationSource, target);
+  }
+
+  // If the recording was already transcribed where it was uploaded (for
+  // example by the GitHub workflow), its results move with it.
+  const resultsSource = path.join(
+    path.dirname(narrationSource),
+    path.basename(narrationSource, path.extname(narrationSource)),
+  );
+  const resultsTarget = path.join(
+    narrationDir,
+    path.basename(narrationName, path.extname(narrationName)),
+  );
+  if (existsSync(path.join(resultsSource, "transcript.json"))) {
+    const movedResults =
+      spawnSync("git", ["mv", resultsSource, resultsTarget], {
+        cwd: root,
+        stdio: "ignore",
+      }).status === 0;
+    if (!movedResults) {
+      renameSync(resultsSource, resultsTarget);
+    }
+  }
+}
 
 // 3. Register the project in src/Root.tsx.
 const importLine = `import { ${pascal}Compositions } from "./projects/${projectId}";`;
@@ -105,6 +190,13 @@ Created project "${projectId}".
   Code    src/projects/${projectId}/
   Media   public/projects/${projectId}/
   IDs     ${pascal}-Landscape, ${pascal}-Portrait, ${pascal}-Square
+${
+  narrationName
+    ? `  Audio   public/projects/${projectId}/narration/${narrationName}
 
-Next: run "npm run dev" to preview it, or "npm run check" to validate.
+Next: run "npm run transcribe -- --project ${projectId}", then write the storyboard
+(see CLAUDE.md, "Narrated videos").`
+    : `
+Next: run "npm run dev" to preview it, or "npm run check" to validate.`
+}
 `);

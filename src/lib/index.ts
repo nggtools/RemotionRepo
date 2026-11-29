@@ -22,6 +22,7 @@ export {
   type ThemeName,
 } from "./theme";
 export { FONT_FAMILY, MONO_FONT_FAMILY, fontsReady } from "./fonts";
+export { loadHebrewFont, type HebrewFontName } from "./hebrewFonts";
 
 // Animation
 export {
@@ -38,7 +39,15 @@ export { AnimatedTitle } from "./typography/AnimatedTitle";
 export { Counter } from "./typography/Counter";
 export { Kicker } from "./typography/Kicker";
 export { Typewriter } from "./typography/Typewriter";
-export { isRtlText, splitWords } from "./typography/text";
+export {
+  directionOf,
+  groupBidiRuns,
+  isRtlText,
+  splitWords,
+  wordDirection,
+  type BidiRun,
+  type TextDirection,
+} from "./typography/text";
 
 // Motion graphics
 export { GradientBackground } from "./motion/GradientBackground";
@@ -71,3 +80,46 @@ export { KenBurns } from "./media/KenBurns";
 export { MusicBed, type DuckRange } from "./media/MusicBed";
 export { Narration } from "./media/Narration";
 export { VideoClip } from "./media/VideoClip";
+
+// Narration-driven videos
+export {
+  msToFrame,
+  NarratedVideo,
+  narrationMetadata,
+  NarrationScene,
+  useCueFrame,
+  useCueProgress,
+  useNarration,
+  useNarrationMs,
+  useScene,
+  type NarrationData,
+  type NarrationProps,
+  type Storyboard,
+  type StoryboardCue,
+  type StoryboardScene,
+} from "./narration";
+
+// Captions and kinetic typography
+export {
+  AnimatedCaptions,
+  KineticWords,
+  pageAt,
+  paginateCaptions,
+  wordsBetween,
+  type CaptionPage,
+  type CaptionVariant,
+  type CaptionWord,
+  type PageOptions,
+} from "./captions";
+
+// Diagrams, data and icons
+export {
+  BarChart,
+  Icon,
+  ICON_NAMES,
+  RingStat,
+  StepFlow,
+  type BarDatum,
+  type FlowStep,
+  type IconName,
+} from "./visuals";

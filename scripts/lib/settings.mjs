@@ -1,8 +1,8 @@
 /**
  * Reads and writes render-settings.json, the one file that holds
  * workspace-level rendering settings that are data rather than code:
- * asset size limits, measured concurrency per composition, and approved
- * exceptions to the 720p / 30 fps standard.
+ * asset size limits, transcription defaults, measured concurrency per
+ * composition, and approved exceptions to the 720p / 30 fps standard.
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -24,6 +24,25 @@ const DEFAULTS = {
     /** Paths under public/ that must always be used at original size. */
     keepOriginal: [],
   },
+  transcription: {
+    /** Language assumed when `npm run transcribe` is run without --language. */
+    defaultLanguage: "he",
+    /** Model per language. Other languages use `multilingualModel`. */
+    models: {
+      he: "ivrit-ai/whisper-large-v3-turbo-ct2",
+    },
+    /** Standard Whisper model for all other languages and for `auto`. */
+    multilingualModel: "large-v3-turbo",
+    /** Languages that `--language mixed` chooses between, passage by passage. */
+    mixedLanguages: ["he", "en"],
+    /** INT8 quantisation: the fastest and smallest option on a CPU. */
+    computeType: "int8",
+    beamSize: 5,
+    /** Below this much free memory, the command warns before it starts. */
+    minimumMemoryMb: 3000,
+    /** What counts as silence in audio-metadata.json. */
+    silence: { thresholdDb: -35, minDurationMs: 400 },
+  },
   /** Concurrency measured with `npm run benchmark -- --save`, by composition ID. */
   concurrency: {},
   /** Compositions the owner has approved above 720p or at another frame rate. */
@@ -44,6 +63,18 @@ export const readSettings = () => {
 
   return {
     assets: { ...DEFAULTS.assets, ...stored.assets },
+    transcription: {
+      ...DEFAULTS.transcription,
+      ...stored.transcription,
+      models: {
+        ...DEFAULTS.transcription.models,
+        ...stored.transcription?.models,
+      },
+      silence: {
+        ...DEFAULTS.transcription.silence,
+        ...stored.transcription?.silence,
+      },
+    },
     concurrency: { ...stored.concurrency },
     exceptions: { ...stored.exceptions },
   };

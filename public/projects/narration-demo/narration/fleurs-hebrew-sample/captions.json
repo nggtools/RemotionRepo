@@ -1,0 +1,394 @@
+[
+  {
+    "text": "תוצאות",
+    "startMs": 2230,
+    "endMs": 2870,
+    "timestampMs": 2550,
+    "confidence": 0.9956
+  },
+  {
+    "text": " ניתוח",
+    "startMs": 2870,
+    "endMs": 3330,
+    "timestampMs": 3100,
+    "confidence": 0.9979
+  },
+  {
+    "text": " הגרף",
+    "startMs": 3330,
+    "endMs": 3810,
+    "timestampMs": 3570,
+    "confidence": 0.8491
+  },
+  {
+    "text": " יפורסמו",
+    "startMs": 3810,
+    "endMs": 4590,
+    "timestampMs": 4200,
+    "confidence": 0.9935
+  },
+  {
+    "text": " באתר",
+    "startMs": 4590,
+    "endMs": 5110,
+    "timestampMs": 4850,
+    "confidence": 0.9996
+  },
+  {
+    "text": " אינטרנט",
+    "startMs": 5110,
+    "endMs": 5930,
+    "timestampMs": 5520,
+    "confidence": 0.9974
+  },
+  {
+    "text": " ציבורי.",
+    "startMs": 5930,
+    "endMs": 6730,
+    "timestampMs": 6330,
+    "confidence": 0.9973
+  },
+  {
+    "text": " בבעלותה",
+    "startMs": 8930,
+    "endMs": 9690,
+    "timestampMs": 9310,
+    "confidence": 0.9942
+  },
+  {
+    "text": " של",
+    "startMs": 9690,
+    "endMs": 9790,
+    "timestampMs": 9740,
+    "confidence": 0.9992
+  },
+  {
+    "text": " יפן",
+    "startMs": 9790,
+    "endMs": 10110,
+    "timestampMs": 9950,
+    "confidence": 0.9987
+  },
+  {
+    "text": " כמעט",
+    "startMs": 10110,
+    "endMs": 10450,
+    "timestampMs": 10280,
+    "confidence": 0.9953
+  },
+  {
+    "text": " 7,000",
+    "startMs": 10450,
+    "endMs": 11070,
+    "timestampMs": 10760,
+    "confidence": 0.9124
+  },
+  {
+    "text": " איים,",
+    "startMs": 11070,
+    "endMs": 11530,
+    "timestampMs": 11300,
+    "confidence": 0.5328
+  },
+  {
+    "text": " שהגדול",
+    "startMs": 11590,
+    "endMs": 12070,
+    "timestampMs": 11830,
+    "confidence": 0.9951
+  },
+  {
+    "text": " מביניהם",
+    "startMs": 12070,
+    "endMs": 12550,
+    "timestampMs": 12310,
+    "confidence": 0.9907
+  },
+  {
+    "text": " הוא",
+    "startMs": 12550,
+    "endMs": 12750,
+    "timestampMs": 12650,
+    "confidence": 0.9992
+  },
+  {
+    "text": " הונשו,",
+    "startMs": 12750,
+    "endMs": 13210,
+    "timestampMs": 12980,
+    "confidence": 0.9941
+  },
+  {
+    "text": " מה",
+    "startMs": 13390,
+    "endMs": 13650,
+    "timestampMs": 13520,
+    "confidence": 0.9991
+  },
+  {
+    "text": " שהופך",
+    "startMs": 13650,
+    "endMs": 14010,
+    "timestampMs": 13830,
+    "confidence": 0.9994
+  },
+  {
+    "text": " את",
+    "startMs": 14010,
+    "endMs": 14090,
+    "timestampMs": 14050,
+    "confidence": 0.9995
+  },
+  {
+    "text": " יפן",
+    "startMs": 14090,
+    "endMs": 14410,
+    "timestampMs": 14250,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לאי",
+    "startMs": 14410,
+    "endMs": 14710,
+    "timestampMs": 14560,
+    "confidence": 0.9806
+  },
+  {
+    "text": " השבע",
+    "startMs": 14710,
+    "endMs": 15030,
+    "timestampMs": 14870,
+    "confidence": 0.7675
+  },
+  {
+    "text": " בגודלו",
+    "startMs": 15030,
+    "endMs": 15490,
+    "timestampMs": 15260,
+    "confidence": 0.9988
+  },
+  {
+    "text": " בעולם.",
+    "startMs": 15490,
+    "endMs": 15850,
+    "timestampMs": 15670,
+    "confidence": 0.9995
+  },
+  {
+    "text": " כשהגעתי",
+    "startMs": 18000,
+    "endMs": 18580,
+    "timestampMs": 18290,
+    "confidence": 0.9221
+  },
+  {
+    "text": " למדינה",
+    "startMs": 18580,
+    "endMs": 19000,
+    "timestampMs": 18790,
+    "confidence": 0.9985
+  },
+  {
+    "text": " זרה",
+    "startMs": 19000,
+    "endMs": 19280,
+    "timestampMs": 19140,
+    "confidence": 0.9994
+  },
+  {
+    "text": " בהתחלה,",
+    "startMs": 19280,
+    "endMs": 19720,
+    "timestampMs": 19500,
+    "confidence": 0.9992
+  },
+  {
+    "text": " כנראה",
+    "startMs": 19760,
+    "endMs": 20140,
+    "timestampMs": 19950,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שאנשים",
+    "startMs": 20140,
+    "endMs": 20520,
+    "timestampMs": 20330,
+    "confidence": 0.9644
+  },
+  {
+    "text": " היו",
+    "startMs": 20520,
+    "endMs": 20700,
+    "timestampMs": 20610,
+    "confidence": 0.9999
+  },
+  {
+    "text": " סבלניים",
+    "startMs": 20700,
+    "endMs": 21180,
+    "timestampMs": 20940,
+    "confidence": 0.919
+  },
+  {
+    "text": " ומבינים",
+    "startMs": 21180,
+    "endMs": 21680,
+    "timestampMs": 21430,
+    "confidence": 0.999
+  },
+  {
+    "text": " בידיעה",
+    "startMs": 21680,
+    "endMs": 22100,
+    "timestampMs": 21890,
+    "confidence": 0.9969
+  },
+  {
+    "text": " שמטיילים",
+    "startMs": 22100,
+    "endMs": 22700,
+    "timestampMs": 22400,
+    "confidence": 0.9964
+  },
+  {
+    "text": " במדינות",
+    "startMs": 22700,
+    "endMs": 23220,
+    "timestampMs": 22960,
+    "confidence": 0.9987
+  },
+  {
+    "text": " חדשות",
+    "startMs": 23220,
+    "endMs": 23600,
+    "timestampMs": 23410,
+    "confidence": 0.9996
+  },
+  {
+    "text": " צריכים",
+    "startMs": 23600,
+    "endMs": 23960,
+    "timestampMs": 23780,
+    "confidence": 0.9976
+  },
+  {
+    "text": " להתאקלם.",
+    "startMs": 23960,
+    "endMs": 24440,
+    "timestampMs": 24200,
+    "confidence": 0.9933
+  },
+  {
+    "text": " תאוריות",
+    "startMs": 26840,
+    "endMs": 27520,
+    "timestampMs": 27180,
+    "confidence": 0.874
+  },
+  {
+    "text": " אלה",
+    "startMs": 27520,
+    "endMs": 27740,
+    "timestampMs": 27630,
+    "confidence": 0.967
+  },
+  {
+    "text": " מצביעות",
+    "startMs": 27740,
+    "endMs": 28280,
+    "timestampMs": 28010,
+    "confidence": 0.9996
+  },
+  {
+    "text": " על",
+    "startMs": 28280,
+    "endMs": 28520,
+    "timestampMs": 28400,
+    "confidence": 0.9994
+  },
+  {
+    "text": " כך",
+    "startMs": 28520,
+    "endMs": 28880,
+    "timestampMs": 28700,
+    "confidence": 0.9983
+  },
+  {
+    "text": " שלאנשים",
+    "startMs": 28880,
+    "endMs": 29460,
+    "timestampMs": 29170,
+    "confidence": 0.9993
+  },
+  {
+    "text": " יש",
+    "startMs": 29460,
+    "endMs": 29680,
+    "timestampMs": 29570,
+    "confidence": 0.9995
+  },
+  {
+    "text": " צרכים",
+    "startMs": 29680,
+    "endMs": 30220,
+    "timestampMs": 29950,
+    "confidence": 0.9959
+  },
+  {
+    "text": " ואו",
+    "startMs": 30220,
+    "endMs": 30540,
+    "timestampMs": 30380,
+    "confidence": 0.6599
+  },
+  {
+    "text": " רצונות",
+    "startMs": 30540,
+    "endMs": 30940,
+    "timestampMs": 30740,
+    "confidence": 0.9995
+  },
+  {
+    "text": " מסוימים",
+    "startMs": 30940,
+    "endMs": 31580,
+    "timestampMs": 31260,
+    "confidence": 0.9996
+  },
+  {
+    "text": " שהם",
+    "startMs": 31580,
+    "endMs": 31820,
+    "timestampMs": 31700,
+    "confidence": 0.9458
+  },
+  {
+    "text": " מפנימים",
+    "startMs": 31820,
+    "endMs": 32300,
+    "timestampMs": 32060,
+    "confidence": 0.9095
+  },
+  {
+    "text": " ככל",
+    "startMs": 32300,
+    "endMs": 32680,
+    "timestampMs": 32490,
+    "confidence": 0.9909
+  },
+  {
+    "text": " שהם",
+    "startMs": 32680,
+    "endMs": 32900,
+    "timestampMs": 32790,
+    "confidence": 0.9995
+  },
+  {
+    "text": " מתבגרים.",
+    "startMs": 32900,
+    "endMs": 33360,
+    "timestampMs": 33130,
+    "confidence": 0.9989
+  }
+]

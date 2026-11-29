@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "file": "fleurs-hebrew-sample.mp3",
+  "sha256": "df3b6601b948896b35949d8e100d79cb050141acff52dd51a9a5b7565df20b6f",
+  "sizeBytes": 560945,
+  "durationSeconds": 34.98,
+  "durationMs": 34980,
+  "container": {
+    "format": "mp3",
+    "formatLongName": null,
+    "reportedDurationSeconds": 35.030204,
+    "reportedDurationDiffersBySeconds": 0.05,
+    "startTimeSeconds": 0.025057,
+    "bitRate": 128105
+  },
+  "audio": {
+    "codec": "mp3",
+    "codecLongName": "unknown",
+    "profile": null,
+    "sampleRate": 44100,
+    "channels": 1,
+    "channelLayout": "mono",
+    "bitsPerSample": 0,
+    "bitRate": 128000
+  },
+  "level": {
+    "peakDb": -1.4,
+    "rmsDb": -17.9
+  },
+  "speech": {
+    "segments": [
+      {
+        "startMs": 2232,
+        "endMs": 6984
+      },
+      {
+        "startMs": 8920,
+        "endMs": 16200
+      },
+      {
+        "startMs": 18072,
+        "endMs": 24744
+      },
+      {
+        "startMs": 26904,
+        "endMs": 33736
+      }
+    ],
+    "totalMs": 25536,
+    "firstSpeechMs": 2232,
+    "lastSpeechMs": 33736,
+    "shareOfDuration": 0.73
+  },
+  "silence": {
+    "thresholdDb": -35,
+    "minDurationMs": 400,
+    "intervals": [
+      {
+        "startMs": 0,
+        "endMs": 1350
+      },
+      {
+        "startMs": 1686,
+        "endMs": 2386
+      },
+      {
+        "startMs": 6967,
+        "endMs": 9091
+      },
+      {
+        "startMs": 16118,
+        "endMs": 18189
+      },
+      {
+        "startMs": 24493,
+        "endMs": 27060
+      },
+      {
+        "startMs": 33658,
+        "endMs": 34980
+      }
+    ],
+    "leadingMs": 1350,
+    "trailingMs": 1322
+  },
+  "tags": {
+    "encoder": "Lavf60.16.100"
+  }
+}

@@ -12,6 +12,13 @@ out
 # Render-sized copies of oversized media, rebuilt by `npm run assets`.
 public/_cache
 
+# Transcription: Python environment and downloaded model weights.
+# Model files are large and must never be committed.
+.cache
+tools/transcribe/.venv
+__pycache__
+*.pyc
+
 # Environment files and OS clutter
 .env
 .env.*
