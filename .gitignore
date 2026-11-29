@@ -1,0 +1,17 @@
+# Dependencies
+node_modules
+
+# Remotion bundle output and caches
+build
+dist
+.remotion
+
+# Rendered videos, stills and logs. Media you import belongs in public/, not here.
+out
+
+# Environment files and OS clutter
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log

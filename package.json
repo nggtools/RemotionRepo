@@ -1,0 +1,52 @@
+{
+  "name": "remotion-video-workspace",
+  "version": "1.0.0",
+  "description": "Cloud-first Remotion video production workspace",
+  "license": "UNLICENSED",
+  "private": true,
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "studio": "remotion studio",
+    "compositions": "remotion compositions",
+    "render": "node scripts/render.mjs",
+    "render:preview": "node scripts/render.mjs --quality preview",
+    "render:final": "node scripts/render.mjs --quality final",
+    "still": "remotion still",
+    "browser": "remotion browser ensure",
+    "new-project": "node scripts/new-project.mjs",
+    "sync": "bash scripts/sync.sh",
+    "typecheck": "tsc",
+    "lint": "eslint src && tsc",
+    "format": "prettier --write src scripts",
+    "check": "npm run lint && node scripts/check-isolation.mjs && remotion compositions",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "check:isolation": "node scripts/check-isolation.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/fonts": "4.0.547",
+    "@remotion/layout-utils": "4.0.547",
+    "@remotion/media": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "@remotion/zod-types": "4.0.547",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.547",
+    "@types/react": "19.3.0",
+    "@types/web": "0.0.166",
+    "eslint": "10.15.0",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "allowScripts": {
+    "esbuild": false
+  }
+}
