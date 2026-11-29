@@ -1,0 +1,156 @@
+name: Transcribe narration
+
+run-name: "Transcribe ${{ inputs.audio }} · ${{ inputs.language }}"
+
+# Fallback for when transcription cannot run where Claude Code is working,
+# for example for lack of memory. Started by hand from the Actions tab. The
+# transcript files are committed to the selected branch, so Claude Code (or
+# a Codespace) receives them with an ordinary pull.
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Branch that holds the recording. Leave empty to use the branch selected above."
+        type: string
+        required: false
+        default: ""
+      audio:
+        description: "Path of the recording, e.g. uploads/talk.mp3, or a project name to transcribe all its recordings"
+        type: string
+        required: true
+      language:
+        description: "Language: he = Hebrew, en = English, mixed = Hebrew and English passages, auto = detect one language"
+        type: choice
+        required: true
+        default: "he"
+        options:
+          - "he"
+          - "en"
+          - "mixed"
+          - "auto"
+      force:
+        description: "Transcribe again even if an up-to-date transcript exists"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  # Needed to commit the transcript files to the branch.
+  contents: write
+
+concurrency:
+  group: transcribe-${{ inputs.branch || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  transcribe:
+    name: Transcribe
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+
+    steps:
+      - name: Check out the selected branch
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ inputs.branch || github.ref }}
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      # FFmpeg and ffprobe come with the Remotion packages.
+      - name: Install project dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      # The same pinned uv version that scripts/transcribe.mjs installs elsewhere.
+      - name: Install uv
+        run: python -m pip install --disable-pip-version-check uv==0.11.32
+
+      - name: Restore the Python environment
+        uses: actions/cache@v6
+        with:
+          path: |
+            .cache/transcribe/venv
+            ~/.cache/uv
+          key: transcribe-python-${{ hashFiles('tools/transcribe/uv.lock') }}
+
+      # Model weights are large (about 1.6 GB each). They are kept in the
+      # Actions cache between runs and are never committed.
+      - name: Restore speech models
+        uses: actions/cache@v6
+        with:
+          path: .cache/transcribe/models
+          key: transcribe-models-${{ inputs.language }}-${{ hashFiles('scripts/lib/settings.mjs', 'render-settings.json') }}
+          restore-keys: |
+            transcribe-models-${{ inputs.language }}-
+
+      - name: Transcribe
+        env:
+          AUDIO: ${{ inputs.audio }}
+          LANGUAGE: ${{ inputs.language }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          args=()
+          if [ -f "$AUDIO" ]; then
+            args+=("$AUDIO")
+          elif [ -d "public/projects/$AUDIO/narration" ]; then
+            args+=(--project "$AUDIO")
+          else
+            echo "::error::'$AUDIO' is neither a file on this branch nor a project with a narration folder."
+            exit 1
+          fi
+          args+=(--language "$LANGUAGE")
+          if [ "$FORCE" = "true" ]; then args+=(--force); fi
+          node scripts/transcribe.mjs "${args[@]}" | tee transcribe.log
+
+      - name: Commit the transcript files
+        id: commit
+        env:
+          AUDIO: ${{ inputs.audio }}
+          BRANCH: ${{ inputs.branch || github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Only transcript folders can be new or changed in this checkout.
+          git add -A -- public/projects uploads
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "The transcript on the branch was already up to date."
+            exit 0
+          fi
+          git commit -m "Add transcript for $AUDIO"
+          # Another commit may have landed on the branch in the meantime.
+          git pull --rebase origin "$BRANCH"
+          git push origin "HEAD:refs/heads/$BRANCH"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          echo "commit=$(git rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
+
+      - name: Summarise
+        env:
+          AUDIO: ${{ inputs.audio }}
+          BRANCH: ${{ inputs.branch || github.ref_name }}
+          CHANGED: ${{ steps.commit.outputs.changed }}
+          COMMIT: ${{ steps.commit.outputs.commit }}
+        run: |
+          {
+            echo "### Transcription complete"
+            echo
+            if [ "$CHANGED" = "true" ]; then
+              echo "The transcript files for \`$AUDIO\` were committed to \`$BRANCH\` (commit \`$COMMIT\`)."
+              echo
+              echo "Tell Claude: \"The transcript is on the branch. Pull and continue.\""
+            else
+              echo "The transcript for \`$AUDIO\` on \`$BRANCH\` was already up to date. Nothing was committed."
+            fi
+            echo
+            echo '```'
+            grep -v '^$' transcribe.log | tail -n 30
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

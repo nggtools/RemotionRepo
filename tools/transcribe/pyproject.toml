@@ -1,0 +1,14 @@
+[project]
+name = "remotion-workspace-transcribe"
+version = "1.0.0"
+description = "CPU transcription for narration files, built on faster-whisper"
+# One Python version everywhere keeps the locked dependency set identical in
+# Codespaces, GitHub Actions and Claude Code sessions. uv downloads it if the
+# machine does not have it.
+requires-python = "==3.12.*"
+dependencies = [
+    "faster-whisper==1.2.1",
+]
+
+[tool.uv]
+package = false

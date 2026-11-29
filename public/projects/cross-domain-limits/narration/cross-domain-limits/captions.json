@@ -1,0 +1,7702 @@
+[
+  {
+    "text": "היי",
+    "startMs": 90,
+    "endMs": 410,
+    "timestampMs": 250,
+    "confidence": 0.9834
+  },
+  {
+    "text": " כולם,",
+    "startMs": 410,
+    "endMs": 630,
+    "timestampMs": 520,
+    "confidence": 0.9918
+  },
+  {
+    "text": " ברוכים",
+    "startMs": 850,
+    "endMs": 1410,
+    "timestampMs": 1130,
+    "confidence": 0.9988
+  },
+  {
+    "text": " הבאים",
+    "startMs": 1410,
+    "endMs": 1670,
+    "timestampMs": 1540,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לסקירה",
+    "startMs": 1670,
+    "endMs": 2130,
+    "timestampMs": 1900,
+    "confidence": 0.9992
+  },
+  {
+    "text": " האקדמית",
+    "startMs": 2130,
+    "endMs": 2630,
+    "timestampMs": 2380,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שלנו.",
+    "startMs": 2630,
+    "endMs": 2890,
+    "timestampMs": 2760,
+    "confidence": 0.9999
+  },
+  {
+    "text": " היום",
+    "startMs": 3050,
+    "endMs": 3470,
+    "timestampMs": 3260,
+    "confidence": 0.9989
+  },
+  {
+    "text": " אנחנו",
+    "startMs": 3470,
+    "endMs": 3650,
+    "timestampMs": 3560,
+    "confidence": 0.9957
+  },
+  {
+    "text": " הולכים",
+    "startMs": 3650,
+    "endMs": 3870,
+    "timestampMs": 3760,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לפרק",
+    "startMs": 3870,
+    "endMs": 4270,
+    "timestampMs": 4070,
+    "confidence": 0.9996
+  },
+  {
+    "text": " לגורמים,",
+    "startMs": 4270,
+    "endMs": 4730,
+    "timestampMs": 4500,
+    "confidence": 0.9998
+  },
+  {
+    "text": " ברמה",
+    "startMs": 4790,
+    "endMs": 5130,
+    "timestampMs": 4960,
+    "confidence": 0.9997
+  },
+  {
+    "text": " של",
+    "startMs": 5130,
+    "endMs": 5290,
+    "timestampMs": 5210,
+    "confidence": 1
+  },
+  {
+    "text": " תואר",
+    "startMs": 5290,
+    "endMs": 5550,
+    "timestampMs": 5420,
+    "confidence": 0.9969
+  },
+  {
+    "text": " שני,",
+    "startMs": 5550,
+    "endMs": 5790,
+    "timestampMs": 5670,
+    "confidence": 0.9996
+  },
+  {
+    "text": " את",
+    "startMs": 6010,
+    "endMs": 6170,
+    "timestampMs": 6090,
+    "confidence": 0.9998
+  },
+  {
+    "text": " המאמר",
+    "startMs": 6170,
+    "endMs": 6430,
+    "timestampMs": 6300,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הקלאסי",
+    "startMs": 6430,
+    "endMs": 6910,
+    "timestampMs": 6670,
+    "confidence": 0.9997
+  },
+  {
+    "text": " של",
+    "startMs": 6910,
+    "endMs": 7090,
+    "timestampMs": 7000,
+    "confidence": 0.9996
+  },
+  {
+    "text": " מורי",
+    "startMs": 7090,
+    "endMs": 7410,
+    "timestampMs": 7250,
+    "confidence": 0.9983
+  },
+  {
+    "text": " וקוואן",
+    "startMs": 7410,
+    "endMs": 7870,
+    "timestampMs": 7640,
+    "confidence": 0.9576
+  },
+  {
+    "text": " משנת",
+    "startMs": 7870,
+    "endMs": 8230,
+    "timestampMs": 8050,
+    "confidence": 0.9905
+  },
+  {
+    "text": " 2004",
+    "startMs": 8230,
+    "endMs": 8570,
+    "timestampMs": 8400,
+    "confidence": 0.9988
+  },
+  {
+    "text": " על",
+    "startMs": 8570,
+    "endMs": 9090,
+    "timestampMs": 8830,
+    "confidence": 0.9309
+  },
+  {
+    "text": " זיכרון",
+    "startMs": 9090,
+    "endMs": 9430,
+    "timestampMs": 9260,
+    "confidence": 0.999
+  },
+  {
+    "text": " עבודה.",
+    "startMs": 9430,
+    "endMs": 9650,
+    "timestampMs": 9540,
+    "confidence": 0.9997
+  },
+  {
+    "text": " המטרה",
+    "startMs": 10240,
+    "endMs": 10740,
+    "timestampMs": 10490,
+    "confidence": 0.9993
+  },
+  {
+    "text": " שלי",
+    "startMs": 10740,
+    "endMs": 10900,
+    "timestampMs": 10820,
+    "confidence": 0.9995
+  },
+  {
+    "text": " כאן",
+    "startMs": 10900,
+    "endMs": 11080,
+    "timestampMs": 10990,
+    "confidence": 1
+  },
+  {
+    "text": " היא",
+    "startMs": 11080,
+    "endMs": 11200,
+    "timestampMs": 11140,
+    "confidence": 0.9986
+  },
+  {
+    "text": " לא",
+    "startMs": 11200,
+    "endMs": 11360,
+    "timestampMs": 11280,
+    "confidence": 0.9991
+  },
+  {
+    "text": " סתם",
+    "startMs": 11360,
+    "endMs": 11560,
+    "timestampMs": 11460,
+    "confidence": 0.9999
+  },
+  {
+    "text": " להקריא",
+    "startMs": 11560,
+    "endMs": 11800,
+    "timestampMs": 11680,
+    "confidence": 0.9998
+  },
+  {
+    "text": " לכם",
+    "startMs": 11800,
+    "endMs": 12060,
+    "timestampMs": 11930,
+    "confidence": 0.9999
+  },
+  {
+    "text": " סיכום",
+    "startMs": 12060,
+    "endMs": 12420,
+    "timestampMs": 12240,
+    "confidence": 0.9995
+  },
+  {
+    "text": " של",
+    "startMs": 12420,
+    "endMs": 12540,
+    "timestampMs": 12480,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המאמר,",
+    "startMs": 12540,
+    "endMs": 12920,
+    "timestampMs": 12730,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ממש",
+    "startMs": 13060,
+    "endMs": 13500,
+    "timestampMs": 13280,
+    "confidence": 0.9996
+  },
+  {
+    "text": " לא.",
+    "startMs": 13500,
+    "endMs": 13600,
+    "timestampMs": 13550,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אנחנו",
+    "startMs": 13800,
+    "endMs": 14260,
+    "timestampMs": 14030,
+    "confidence": 0.9983
+  },
+  {
+    "text": " הולכים",
+    "startMs": 14260,
+    "endMs": 14500,
+    "timestampMs": 14380,
+    "confidence": 1
+  },
+  {
+    "text": " לבנות",
+    "startMs": 14500,
+    "endMs": 14780,
+    "timestampMs": 14640,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כאן",
+    "startMs": 14780,
+    "endMs": 14940,
+    "timestampMs": 14860,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הבנה",
+    "startMs": 14940,
+    "endMs": 15320,
+    "timestampMs": 15130,
+    "confidence": 0.9997
+  },
+  {
+    "text": " עמוקה,",
+    "startMs": 15320,
+    "endMs": 15720,
+    "timestampMs": 15520,
+    "confidence": 0.9999
+  },
+  {
+    "text": " תאורטית,",
+    "startMs": 15860,
+    "endMs": 16700,
+    "timestampMs": 16280,
+    "confidence": 0.8755
+  },
+  {
+    "text": " מתודולוגית",
+    "startMs": 16860,
+    "endMs": 17520,
+    "timestampMs": 17190,
+    "confidence": 0.9982
+  },
+  {
+    "text": " ובעיקר",
+    "startMs": 17520,
+    "endMs": 18080,
+    "timestampMs": 17800,
+    "confidence": 0.9511
+  },
+  {
+    "text": " ביקורתית.",
+    "startMs": 18080,
+    "endMs": 18600,
+    "timestampMs": 18340,
+    "confidence": 0.9944
+  },
+  {
+    "text": " הבנה",
+    "startMs": 19100,
+    "endMs": 19480,
+    "timestampMs": 19290,
+    "confidence": 0.9997
+  },
+  {
+    "text": " כזו",
+    "startMs": 19480,
+    "endMs": 19700,
+    "timestampMs": 19590,
+    "confidence": 0.9985
+  },
+  {
+    "text": " שתאפשר",
+    "startMs": 19700,
+    "endMs": 20140,
+    "timestampMs": 19920,
+    "confidence": 0.9995
+  },
+  {
+    "text": " לכם",
+    "startMs": 20140,
+    "endMs": 20360,
+    "timestampMs": 20250,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לגשת",
+    "startMs": 20360,
+    "endMs": 20660,
+    "timestampMs": 20510,
+    "confidence": 0.9999
+  },
+  {
+    "text": " למטלת",
+    "startMs": 20660,
+    "endMs": 21000,
+    "timestampMs": 20830,
+    "confidence": 0.9535
+  },
+  {
+    "text": " הקריאה",
+    "startMs": 21000,
+    "endMs": 21320,
+    "timestampMs": 21160,
+    "confidence": 0.9993
+  },
+  {
+    "text": " שלכם",
+    "startMs": 21320,
+    "endMs": 21640,
+    "timestampMs": 21480,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בשיא",
+    "startMs": 21640,
+    "endMs": 21900,
+    "timestampMs": 21770,
+    "confidence": 0.9986
+  },
+  {
+    "text": " הביטחון",
+    "startMs": 21900,
+    "endMs": 22340,
+    "timestampMs": 22120,
+    "confidence": 0.9998
+  },
+  {
+    "text": " ולכתוב",
+    "startMs": 22340,
+    "endMs": 22900,
+    "timestampMs": 22620,
+    "confidence": 0.9588
+  },
+  {
+    "text": " אותה",
+    "startMs": 22900,
+    "endMs": 23060,
+    "timestampMs": 22980,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לגמרי",
+    "startMs": 23060,
+    "endMs": 23460,
+    "timestampMs": 23260,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בעצמכם.",
+    "startMs": 23460,
+    "endMs": 23880,
+    "timestampMs": 23670,
+    "confidence": 0.9997
+  },
+  {
+    "text": " אז",
+    "startMs": 24280,
+    "endMs": 24560,
+    "timestampMs": 24420,
+    "confidence": 0.989
+  },
+  {
+    "text": " יאללה,",
+    "startMs": 24560,
+    "endMs": 25140,
+    "timestampMs": 24850,
+    "confidence": 0.9766
+  },
+  {
+    "text": " בואו",
+    "startMs": 25260,
+    "endMs": 25560,
+    "timestampMs": 25410,
+    "confidence": 0.9992
+  },
+  {
+    "text": " נצלול",
+    "startMs": 25560,
+    "endMs": 25760,
+    "timestampMs": 25660,
+    "confidence": 0.9954
+  },
+  {
+    "text": " פנימה.",
+    "startMs": 25760,
+    "endMs": 26040,
+    "timestampMs": 25900,
+    "confidence": 0.9996
+  },
+  {
+    "text": " אז",
+    "startMs": 26600,
+    "endMs": 27040,
+    "timestampMs": 26820,
+    "confidence": 0.984
+  },
+  {
+    "text": " תחשבו",
+    "startMs": 27040,
+    "endMs": 27520,
+    "timestampMs": 27280,
+    "confidence": 0.9995
+  },
+  {
+    "text": " על",
+    "startMs": 27520,
+    "endMs": 27580,
+    "timestampMs": 27550,
+    "confidence": 0.9997
+  },
+  {
+    "text": " תעלומת",
+    "startMs": 27580,
+    "endMs": 28000,
+    "timestampMs": 27790,
+    "confidence": 0.9922
+  },
+  {
+    "text": " הליבה",
+    "startMs": 28000,
+    "endMs": 28360,
+    "timestampMs": 28180,
+    "confidence": 0.9997
+  },
+  {
+    "text": " הזו",
+    "startMs": 28360,
+    "endMs": 28540,
+    "timestampMs": 28450,
+    "confidence": 0.9993
+  },
+  {
+    "text": " רגע.",
+    "startMs": 28540,
+    "endMs": 28780,
+    "timestampMs": 28660,
+    "confidence": 0.9992
+  },
+  {
+    "text": " אם",
+    "startMs": 29000,
+    "endMs": 29560,
+    "timestampMs": 29280,
+    "confidence": 0.9987
+  },
+  {
+    "text": " אתם",
+    "startMs": 29560,
+    "endMs": 29760,
+    "timestampMs": 29660,
+    "confidence": 1
+  },
+  {
+    "text": " מעמיסים",
+    "startMs": 29760,
+    "endMs": 30240,
+    "timestampMs": 30000,
+    "confidence": 0.9973
+  },
+  {
+    "text": " על",
+    "startMs": 30240,
+    "endMs": 30340,
+    "timestampMs": 30290,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הזיכרון",
+    "startMs": 30340,
+    "endMs": 30780,
+    "timestampMs": 30560,
+    "confidence": 0.9996
+  },
+  {
+    "text": " המילולי",
+    "startMs": 30780,
+    "endMs": 31280,
+    "timestampMs": 31030,
+    "confidence": 0.9997
+  },
+  {
+    "text": " שלכם",
+    "startMs": 31280,
+    "endMs": 31720,
+    "timestampMs": 31500,
+    "confidence": 1
+  },
+  {
+    "text": " עד",
+    "startMs": 31720,
+    "endMs": 32020,
+    "timestampMs": 31870,
+    "confidence": 0.9386
+  },
+  {
+    "text": " הקצה",
+    "startMs": 32020,
+    "endMs": 32300,
+    "timestampMs": 32160,
+    "confidence": 0.9996
+  },
+  {
+    "text": " העליון",
+    "startMs": 32300,
+    "endMs": 32660,
+    "timestampMs": 32480,
+    "confidence": 0.9996
+  },
+  {
+    "text": " שלו,",
+    "startMs": 32660,
+    "endMs": 32920,
+    "timestampMs": 32790,
+    "confidence": 0.9999
+  },
+  {
+    "text": " האם",
+    "startMs": 33180,
+    "endMs": 33680,
+    "timestampMs": 33430,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הזיכרון",
+    "startMs": 33680,
+    "endMs": 34040,
+    "timestampMs": 33860,
+    "confidence": 0.9998
+  },
+  {
+    "text": " החזותי",
+    "startMs": 34040,
+    "endMs": 34560,
+    "timestampMs": 34300,
+    "confidence": 0.9825
+  },
+  {
+    "text": " שלכם",
+    "startMs": 34560,
+    "endMs": 34880,
+    "timestampMs": 34720,
+    "confidence": 1
+  },
+  {
+    "text": " יקרוס",
+    "startMs": 34880,
+    "endMs": 35240,
+    "timestampMs": 35060,
+    "confidence": 0.9998
+  },
+  {
+    "text": " יחד",
+    "startMs": 35240,
+    "endMs": 35520,
+    "timestampMs": 35380,
+    "confidence": 0.9999
+  },
+  {
+    "text": " איתו,",
+    "startMs": 35520,
+    "endMs": 35760,
+    "timestampMs": 35640,
+    "confidence": 0.997
+  },
+  {
+    "text": " או",
+    "startMs": 35950,
+    "endMs": 36430,
+    "timestampMs": 36190,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שאולי",
+    "startMs": 36430,
+    "endMs": 36890,
+    "timestampMs": 36660,
+    "confidence": 1
+  },
+  {
+    "text": " למוח",
+    "startMs": 36890,
+    "endMs": 37610,
+    "timestampMs": 37250,
+    "confidence": 0.9969
+  },
+  {
+    "text": " שלנו",
+    "startMs": 37610,
+    "endMs": 37870,
+    "timestampMs": 37740,
+    "confidence": 0.9999
+  },
+  {
+    "text": " יש",
+    "startMs": 37870,
+    "endMs": 38050,
+    "timestampMs": 37960,
+    "confidence": 0.9998
+  },
+  {
+    "text": " בעצם",
+    "startMs": 38050,
+    "endMs": 38450,
+    "timestampMs": 38250,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מכלים",
+    "startMs": 38450,
+    "endMs": 39370,
+    "timestampMs": 38910,
+    "confidence": 0.956
+  },
+  {
+    "text": " נפרדים",
+    "startMs": 39370,
+    "endMs": 39850,
+    "timestampMs": 39610,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לחלוטין",
+    "startMs": 39850,
+    "endMs": 40270,
+    "timestampMs": 40060,
+    "confidence": 1
+  },
+  {
+    "text": " לכל",
+    "startMs": 40270,
+    "endMs": 40550,
+    "timestampMs": 40410,
+    "confidence": 0.9992
+  },
+  {
+    "text": " חוש,",
+    "startMs": 40550,
+    "endMs": 40870,
+    "timestampMs": 40710,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כך",
+    "startMs": 41010,
+    "endMs": 41410,
+    "timestampMs": 41210,
+    "confidence": 0.9996
+  },
+  {
+    "text": " שאחד",
+    "startMs": 41410,
+    "endMs": 41670,
+    "timestampMs": 41540,
+    "confidence": 0.9997
+  },
+  {
+    "text": " לא",
+    "startMs": 41670,
+    "endMs": 41770,
+    "timestampMs": 41720,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מפריע",
+    "startMs": 41770,
+    "endMs": 42030,
+    "timestampMs": 41900,
+    "confidence": 0.9997
+  },
+  {
+    "text": " לשני?",
+    "startMs": 42030,
+    "endMs": 42350,
+    "timestampMs": 42190,
+    "confidence": 0.9998
+  },
+  {
+    "text": " זו",
+    "startMs": 42910,
+    "endMs": 43310,
+    "timestampMs": 43110,
+    "confidence": 0.9975
+  },
+  {
+    "text": " בדיוק",
+    "startMs": 43310,
+    "endMs": 43590,
+    "timestampMs": 43450,
+    "confidence": 1
+  },
+  {
+    "text": " השאלה",
+    "startMs": 43590,
+    "endMs": 43930,
+    "timestampMs": 43760,
+    "confidence": 0.9993
+  },
+  {
+    "text": " המרתקת",
+    "startMs": 43930,
+    "endMs": 44370,
+    "timestampMs": 44150,
+    "confidence": 0.9996
+  },
+  {
+    "text": " שעומדת",
+    "startMs": 44370,
+    "endMs": 44750,
+    "timestampMs": 44560,
+    "confidence": 0.9998
+  },
+  {
+    "text": " בלב",
+    "startMs": 44750,
+    "endMs": 45090,
+    "timestampMs": 44920,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המחקר",
+    "startMs": 45090,
+    "endMs": 45410,
+    "timestampMs": 45250,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שאנחנו",
+    "startMs": 45410,
+    "endMs": 45650,
+    "timestampMs": 45530,
+    "confidence": 0.998
+  },
+  {
+    "text": " בוחנים",
+    "startMs": 45650,
+    "endMs": 45910,
+    "timestampMs": 45780,
+    "confidence": 0.999
+  },
+  {
+    "text": " היום.",
+    "startMs": 45910,
+    "endMs": 46150,
+    "timestampMs": 46030,
+    "confidence": 0.9995
+  },
+  {
+    "text": " כדי",
+    "startMs": 46960,
+    "endMs": 47340,
+    "timestampMs": 47150,
+    "confidence": 0.9994
+  },
+  {
+    "text": " לעשות",
+    "startMs": 47340,
+    "endMs": 47580,
+    "timestampMs": 47460,
+    "confidence": 1
+  },
+  {
+    "text": " את",
+    "startMs": 47580,
+    "endMs": 47700,
+    "timestampMs": 47640,
+    "confidence": 0.9999
+  },
+  {
+    "text": " זה",
+    "startMs": 47700,
+    "endMs": 47740,
+    "timestampMs": 47720,
+    "confidence": 1
+  },
+  {
+    "text": " מסודר,",
+    "startMs": 47740,
+    "endMs": 48360,
+    "timestampMs": 48050,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אנחנו",
+    "startMs": 48440,
+    "endMs": 48640,
+    "timestampMs": 48540,
+    "confidence": 0.9995
+  },
+  {
+    "text": " נעבור",
+    "startMs": 48640,
+    "endMs": 48860,
+    "timestampMs": 48750,
+    "confidence": 1
+  },
+  {
+    "text": " על",
+    "startMs": 48860,
+    "endMs": 48980,
+    "timestampMs": 48920,
+    "confidence": 0.9994
+  },
+  {
+    "text": " מפת",
+    "startMs": 48980,
+    "endMs": 49220,
+    "timestampMs": 49100,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הדרכים",
+    "startMs": 49220,
+    "endMs": 49600,
+    "timestampMs": 49410,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הזו.",
+    "startMs": 49600,
+    "endMs": 49820,
+    "timestampMs": 49710,
+    "confidence": 0.999
+  },
+  {
+    "text": " נתחיל",
+    "startMs": 50240,
+    "endMs": 50560,
+    "timestampMs": 50400,
+    "confidence": 0.9974
+  },
+  {
+    "text": " מהרקע",
+    "startMs": 50560,
+    "endMs": 51080,
+    "timestampMs": 50820,
+    "confidence": 0.994
+  },
+  {
+    "text": " והמוטיבציה",
+    "startMs": 51080,
+    "endMs": 51840,
+    "timestampMs": 51460,
+    "confidence": 0.9992
+  },
+  {
+    "text": " למחקר,",
+    "startMs": 51840,
+    "endMs": 52300,
+    "timestampMs": 52070,
+    "confidence": 0.9996
+  },
+  {
+    "text": " נבין",
+    "startMs": 52460,
+    "endMs": 53040,
+    "timestampMs": 52750,
+    "confidence": 0.9995
+  },
+  {
+    "text": " איך",
+    "startMs": 53040,
+    "endMs": 53240,
+    "timestampMs": 53140,
+    "confidence": 0.9997
+  },
+  {
+    "text": " בדיוק",
+    "startMs": 53240,
+    "endMs": 53480,
+    "timestampMs": 53360,
+    "confidence": 1
+  },
+  {
+    "text": " הם",
+    "startMs": 53480,
+    "endMs": 53600,
+    "timestampMs": 53540,
+    "confidence": 0.9985
+  },
+  {
+    "text": " בדקו",
+    "startMs": 53600,
+    "endMs": 53920,
+    "timestampMs": 53760,
+    "confidence": 0.9999
+  },
+  {
+    "text": " את",
+    "startMs": 53920,
+    "endMs": 54020,
+    "timestampMs": 53970,
+    "confidence": 1
+  },
+  {
+    "text": " זה,",
+    "startMs": 54020,
+    "endMs": 54160,
+    "timestampMs": 54090,
+    "confidence": 1
+  },
+  {
+    "text": " ננתח",
+    "startMs": 54360,
+    "endMs": 55040,
+    "timestampMs": 54700,
+    "confidence": 0.9996
+  },
+  {
+    "text": " את",
+    "startMs": 55040,
+    "endMs": 55220,
+    "timestampMs": 55130,
+    "confidence": 1
+  },
+  {
+    "text": " התוצאות,",
+    "startMs": 55220,
+    "endMs": 55800,
+    "timestampMs": 55510,
+    "confidence": 0.9999
+  },
+  {
+    "text": " נקדיש",
+    "startMs": 56220,
+    "endMs": 56640,
+    "timestampMs": 56430,
+    "confidence": 0.9994
+  },
+  {
+    "text": " זמן",
+    "startMs": 56640,
+    "endMs": 56840,
+    "timestampMs": 56740,
+    "confidence": 1
+  },
+  {
+    "text": " משמעותי",
+    "startMs": 56840,
+    "endMs": 57260,
+    "timestampMs": 57050,
+    "confidence": 1
+  },
+  {
+    "text": " לניתוח",
+    "startMs": 57260,
+    "endMs": 57620,
+    "timestampMs": 57440,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ביקורתי,",
+    "startMs": 57620,
+    "endMs": 58060,
+    "timestampMs": 57840,
+    "confidence": 0.9995
+  },
+  {
+    "text": " שזה",
+    "startMs": 58180,
+    "endMs": 58420,
+    "timestampMs": 58300,
+    "confidence": 0.9998
+  },
+  {
+    "text": " החלק",
+    "startMs": 58420,
+    "endMs": 58620,
+    "timestampMs": 58520,
+    "confidence": 0.9963
+  },
+  {
+    "text": " הכי",
+    "startMs": 58620,
+    "endMs": 58880,
+    "timestampMs": 58750,
+    "confidence": 0.9999
+  },
+  {
+    "text": " חשוב",
+    "startMs": 58880,
+    "endMs": 59120,
+    "timestampMs": 59000,
+    "confidence": 1
+  },
+  {
+    "text": " שלכם,",
+    "startMs": 59120,
+    "endMs": 59420,
+    "timestampMs": 59270,
+    "confidence": 0.9989
+  },
+  {
+    "text": " ונסיים",
+    "startMs": 59600,
+    "endMs": 60220,
+    "timestampMs": 59910,
+    "confidence": 0.9966
+  },
+  {
+    "text": " בסיכום",
+    "startMs": 60220,
+    "endMs": 60660,
+    "timestampMs": 60440,
+    "confidence": 0.9994
+  },
+  {
+    "text": " ממוקד",
+    "startMs": 60660,
+    "endMs": 61160,
+    "timestampMs": 60910,
+    "confidence": 0.9988
+  },
+  {
+    "text": " למטלה.",
+    "startMs": 61160,
+    "endMs": 61500,
+    "timestampMs": 61330,
+    "confidence": 0.9829
+  },
+  {
+    "text": " אוקיי,",
+    "startMs": 62150,
+    "endMs": 62650,
+    "timestampMs": 62400,
+    "confidence": 0.9964
+  },
+  {
+    "text": " אז",
+    "startMs": 62810,
+    "endMs": 63030,
+    "timestampMs": 62920,
+    "confidence": 0.9998
+  },
+  {
+    "text": " מתחילים",
+    "startMs": 63030,
+    "endMs": 63430,
+    "timestampMs": 63230,
+    "confidence": 0.9998
+  },
+  {
+    "text": " עם",
+    "startMs": 63430,
+    "endMs": 63550,
+    "timestampMs": 63490,
+    "confidence": 0.9993
+  },
+  {
+    "text": " הרקע",
+    "startMs": 63550,
+    "endMs": 64070,
+    "timestampMs": 63810,
+    "confidence": 0.9948
+  },
+  {
+    "text": " והמוטיבציה.",
+    "startMs": 64070,
+    "endMs": 64950,
+    "timestampMs": 64510,
+    "confidence": 0.9993
+  },
+  {
+    "text": " מה",
+    "startMs": 64950,
+    "endMs": 65430,
+    "timestampMs": 65190,
+    "confidence": 0.9989
+  },
+  {
+    "text": " בעצם",
+    "startMs": 65430,
+    "endMs": 65710,
+    "timestampMs": 65570,
+    "confidence": 0.9999
+  },
+  {
+    "text": " גרם",
+    "startMs": 65710,
+    "endMs": 66090,
+    "timestampMs": 65900,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לחוקרים",
+    "startMs": 66090,
+    "endMs": 66490,
+    "timestampMs": 66290,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לצאת",
+    "startMs": 66490,
+    "endMs": 66790,
+    "timestampMs": 66640,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לדרך",
+    "startMs": 66790,
+    "endMs": 67130,
+    "timestampMs": 66960,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הזו?",
+    "startMs": 67130,
+    "endMs": 67390,
+    "timestampMs": 67260,
+    "confidence": 0.9959
+  },
+  {
+    "text": " אז",
+    "startMs": 67920,
+    "endMs": 68380,
+    "timestampMs": 68150,
+    "confidence": 0.9983
+  },
+  {
+    "text": " ככה,",
+    "startMs": 68380,
+    "endMs": 68640,
+    "timestampMs": 68510,
+    "confidence": 0.9998
+  },
+  {
+    "text": " באותה",
+    "startMs": 68840,
+    "endMs": 69440,
+    "timestampMs": 69140,
+    "confidence": 0.9995
+  },
+  {
+    "text": " תקופה",
+    "startMs": 69440,
+    "endMs": 69820,
+    "timestampMs": 69630,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הייתה",
+    "startMs": 69820,
+    "endMs": 70100,
+    "timestampMs": 69960,
+    "confidence": 0.9981
+  },
+  {
+    "text": " הפרדיגמה",
+    "startMs": 70100,
+    "endMs": 70720,
+    "timestampMs": 70410,
+    "confidence": 0.995
+  },
+  {
+    "text": " שולטת",
+    "startMs": 70720,
+    "endMs": 71240,
+    "timestampMs": 70980,
+    "confidence": 0.9996
+  },
+  {
+    "text": " בתחום.",
+    "startMs": 71240,
+    "endMs": 71560,
+    "timestampMs": 71400,
+    "confidence": 0.9996
+  },
+  {
+    "text": " חוקרים",
+    "startMs": 71980,
+    "endMs": 72320,
+    "timestampMs": 72150,
+    "confidence": 0.9979
+  },
+  {
+    "text": " כמו",
+    "startMs": 72320,
+    "endMs": 72640,
+    "timestampMs": 72480,
+    "confidence": 0.9998
+  },
+  {
+    "text": " לאק",
+    "startMs": 72640,
+    "endMs": 72980,
+    "timestampMs": 72810,
+    "confidence": 0.7547
+  },
+  {
+    "text": " ופוגל",
+    "startMs": 72980,
+    "endMs": 73480,
+    "timestampMs": 73230,
+    "confidence": 0.9995
+  },
+  {
+    "text": " טענו",
+    "startMs": 73480,
+    "endMs": 73960,
+    "timestampMs": 73720,
+    "confidence": 0.9894
+  },
+  {
+    "text": " שזיכרון",
+    "startMs": 73960,
+    "endMs": 74560,
+    "timestampMs": 74260,
+    "confidence": 0.9968
+  },
+  {
+    "text": " עבודה",
+    "startMs": 74560,
+    "endMs": 74820,
+    "timestampMs": 74690,
+    "confidence": 0.9999
+  },
+  {
+    "text": " חזותי",
+    "startMs": 74820,
+    "endMs": 75320,
+    "timestampMs": 75070,
+    "confidence": 0.9998
+  },
+  {
+    "text": " וזיכרון",
+    "startMs": 75320,
+    "endMs": 75900,
+    "timestampMs": 75610,
+    "confidence": 0.994
+  },
+  {
+    "text": " עבודה",
+    "startMs": 75900,
+    "endMs": 76120,
+    "timestampMs": 76010,
+    "confidence": 1
+  },
+  {
+    "text": " מילולי",
+    "startMs": 76120,
+    "endMs": 76540,
+    "timestampMs": 76330,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הן",
+    "startMs": 76540,
+    "endMs": 76960,
+    "timestampMs": 76750,
+    "confidence": 0.9383
+  },
+  {
+    "text": " מערכות",
+    "startMs": 76960,
+    "endMs": 77420,
+    "timestampMs": 77190,
+    "confidence": 0.9997
+  },
+  {
+    "text": " בלתי",
+    "startMs": 77420,
+    "endMs": 77880,
+    "timestampMs": 77650,
+    "confidence": 0.9999
+  },
+  {
+    "text": " תלויות",
+    "startMs": 77880,
+    "endMs": 78280,
+    "timestampMs": 78080,
+    "confidence": 0.9997
+  },
+  {
+    "text": " לחלוטין.",
+    "startMs": 78280,
+    "endMs": 78840,
+    "timestampMs": 78560,
+    "confidence": 1
+  },
+  {
+    "text": " כלומר,",
+    "startMs": 79040,
+    "endMs": 79340,
+    "timestampMs": 79190,
+    "confidence": 0.9989
+  },
+  {
+    "text": " עומס",
+    "startMs": 79480,
+    "endMs": 80000,
+    "timestampMs": 79740,
+    "confidence": 0.9993
+  },
+  {
+    "text": " בתחום",
+    "startMs": 80000,
+    "endMs": 80280,
+    "timestampMs": 80140,
+    "confidence": 0.9998
+  },
+  {
+    "text": " אחד",
+    "startMs": 80280,
+    "endMs": 80500,
+    "timestampMs": 80390,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לא",
+    "startMs": 80500,
+    "endMs": 81000,
+    "timestampMs": 80750,
+    "confidence": 0.9969
+  },
+  {
+    "text": " מפריע",
+    "startMs": 81000,
+    "endMs": 81320,
+    "timestampMs": 81160,
+    "confidence": 0.9998
+  },
+  {
+    "text": " בכלל",
+    "startMs": 81320,
+    "endMs": 81780,
+    "timestampMs": 81550,
+    "confidence": 0.9998
+  },
+  {
+    "text": " לתחום",
+    "startMs": 81780,
+    "endMs": 82060,
+    "timestampMs": 81920,
+    "confidence": 0.9995
+  },
+  {
+    "text": " השני.",
+    "startMs": 82060,
+    "endMs": 82320,
+    "timestampMs": 82190,
+    "confidence": 0.9995
+  },
+  {
+    "text": " הגישה",
+    "startMs": 82580,
+    "endMs": 83200,
+    "timestampMs": 82890,
+    "confidence": 0.995
+  },
+  {
+    "text": " הזו",
+    "startMs": 83200,
+    "endMs": 83360,
+    "timestampMs": 83280,
+    "confidence": 0.993
+  },
+  {
+    "text": " נקראת",
+    "startMs": 83360,
+    "endMs": 83660,
+    "timestampMs": 83510,
+    "confidence": 0.9997
+  },
+  {
+    "text": " תיאוריית",
+    "startMs": 83660,
+    "endMs": 84320,
+    "timestampMs": 83990,
+    "confidence": 0.8994
+  },
+  {
+    "text": " התחומים",
+    "startMs": 84320,
+    "endMs": 84680,
+    "timestampMs": 84500,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הספציפיים,",
+    "startMs": 84680,
+    "endMs": 85280,
+    "timestampMs": 84980,
+    "confidence": 0.9993
+  },
+  {
+    "text": " או",
+    "startMs": 85360,
+    "endMs": 85540,
+    "timestampMs": 85450,
+    "confidence": 0.9979
+  },
+  {
+    "text": " באנגלית",
+    "startMs": 85540,
+    "endMs": 85960,
+    "timestampMs": 85750,
+    "confidence": 0.9998
+  },
+  {
+    "text": " Domain",
+    "startMs": 85960,
+    "endMs": 86700,
+    "timestampMs": 86330,
+    "confidence": 0.9268
+  },
+  {
+    "text": " Specific",
+    "startMs": 86700,
+    "endMs": 87180,
+    "timestampMs": 86940,
+    "confidence": 0.8652
+  },
+  {
+    "text": " Theory.",
+    "startMs": 87180,
+    "endMs": 87380,
+    "timestampMs": 87280,
+    "confidence": 0.996
+  },
+  {
+    "text": " אבל",
+    "startMs": 87850,
+    "endMs": 88270,
+    "timestampMs": 88060,
+    "confidence": 0.9989
+  },
+  {
+    "text": " נלסון",
+    "startMs": 88270,
+    "endMs": 88650,
+    "timestampMs": 88460,
+    "confidence": 0.9985
+  },
+  {
+    "text": " קוואן,",
+    "startMs": 88650,
+    "endMs": 88990,
+    "timestampMs": 88820,
+    "confidence": 0.9961
+  },
+  {
+    "text": " אחד",
+    "startMs": 89090,
+    "endMs": 89330,
+    "timestampMs": 89210,
+    "confidence": 0.9992
+  },
+  {
+    "text": " החוקרים",
+    "startMs": 89330,
+    "endMs": 89690,
+    "timestampMs": 89510,
+    "confidence": 0.995
+  },
+  {
+    "text": " במאמר",
+    "startMs": 89690,
+    "endMs": 90090,
+    "timestampMs": 89890,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שלנו,",
+    "startMs": 90090,
+    "endMs": 90390,
+    "timestampMs": 90240,
+    "confidence": 1
+  },
+  {
+    "text": " ממש",
+    "startMs": 90530,
+    "endMs": 91270,
+    "timestampMs": 90900,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לא",
+    "startMs": 91270,
+    "endMs": 91390,
+    "timestampMs": 91330,
+    "confidence": 1
+  },
+  {
+    "text": " קנה",
+    "startMs": 91390,
+    "endMs": 91590,
+    "timestampMs": 91490,
+    "confidence": 0.9999
+  },
+  {
+    "text": " את",
+    "startMs": 91590,
+    "endMs": 91730,
+    "timestampMs": 91660,
+    "confidence": 0.9999
+  },
+  {
+    "text": " זה.",
+    "startMs": 91730,
+    "endMs": 91850,
+    "timestampMs": 91790,
+    "confidence": 1
+  },
+  {
+    "text": " הוא",
+    "startMs": 92090,
+    "endMs": 92310,
+    "timestampMs": 92200,
+    "confidence": 0.9994
+  },
+  {
+    "text": " חשד",
+    "startMs": 92310,
+    "endMs": 92530,
+    "timestampMs": 92420,
+    "confidence": 0.9797
+  },
+  {
+    "text": " שיש",
+    "startMs": 92530,
+    "endMs": 92730,
+    "timestampMs": 92630,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שם",
+    "startMs": 92730,
+    "endMs": 92890,
+    "timestampMs": 92810,
+    "confidence": 1
+  },
+  {
+    "text": " גבול",
+    "startMs": 92890,
+    "endMs": 93470,
+    "timestampMs": 93180,
+    "confidence": 0.9992
+  },
+  {
+    "text": " מרכזי",
+    "startMs": 93470,
+    "endMs": 93930,
+    "timestampMs": 93700,
+    "confidence": 1
+  },
+  {
+    "text": " משותף.",
+    "startMs": 93930,
+    "endMs": 94350,
+    "timestampMs": 94140,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הטיעון",
+    "startMs": 94940,
+    "endMs": 95460,
+    "timestampMs": 95200,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שלו",
+    "startMs": 95460,
+    "endMs": 95660,
+    "timestampMs": 95560,
+    "confidence": 1
+  },
+  {
+    "text": " היה",
+    "startMs": 95660,
+    "endMs": 95840,
+    "timestampMs": 95750,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שמאחורי",
+    "startMs": 95840,
+    "endMs": 96560,
+    "timestampMs": 96200,
+    "confidence": 0.993
+  },
+  {
+    "text": " הקלעים",
+    "startMs": 96560,
+    "endMs": 96900,
+    "timestampMs": 96730,
+    "confidence": 0.9993
+  },
+  {
+    "text": " פועל",
+    "startMs": 96900,
+    "endMs": 97440,
+    "timestampMs": 97170,
+    "confidence": 0.9951
+  },
+  {
+    "text": " משאב",
+    "startMs": 97440,
+    "endMs": 97880,
+    "timestampMs": 97660,
+    "confidence": 0.9996
+  },
+  {
+    "text": " קשבי",
+    "startMs": 97880,
+    "endMs": 98280,
+    "timestampMs": 98080,
+    "confidence": 0.902
+  },
+  {
+    "text": " מוגבל,",
+    "startMs": 98280,
+    "endMs": 98740,
+    "timestampMs": 98510,
+    "confidence": 0.9998
+  },
+  {
+    "text": " מעין",
+    "startMs": 98740,
+    "endMs": 99280,
+    "timestampMs": 99010,
+    "confidence": 0.955
+  },
+  {
+    "text": " מנהל",
+    "startMs": 99280,
+    "endMs": 99880,
+    "timestampMs": 99580,
+    "confidence": 0.9936
+  },
+  {
+    "text": " מרכזי,",
+    "startMs": 99880,
+    "endMs": 100440,
+    "timestampMs": 100160,
+    "confidence": 0.9998
+  },
+  {
+    "text": " ושני",
+    "startMs": 100580,
+    "endMs": 101140,
+    "timestampMs": 100860,
+    "confidence": 0.9994
+  },
+  {
+    "text": " התחומים",
+    "startMs": 101140,
+    "endMs": 101560,
+    "timestampMs": 101350,
+    "confidence": 0.9999
+  },
+  {
+    "text": " נאבקים",
+    "startMs": 101560,
+    "endMs": 102280,
+    "timestampMs": 101920,
+    "confidence": 0.9991
+  },
+  {
+    "text": " עליו.",
+    "startMs": 102280,
+    "endMs": 102540,
+    "timestampMs": 102410,
+    "confidence": 0.9999
+  },
+  {
+    "text": " עכשיו,",
+    "startMs": 103190,
+    "endMs": 103650,
+    "timestampMs": 103420,
+    "confidence": 0.9988
+  },
+  {
+    "text": " פה",
+    "startMs": 103710,
+    "endMs": 103950,
+    "timestampMs": 103830,
+    "confidence": 0.9998
+  },
+  {
+    "text": " מגיעה",
+    "startMs": 103950,
+    "endMs": 104390,
+    "timestampMs": 104170,
+    "confidence": 0.9926
+  },
+  {
+    "text": " הנקודה",
+    "startMs": 104390,
+    "endMs": 104730,
+    "timestampMs": 104560,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הקריטית.",
+    "startMs": 104730,
+    "endMs": 105150,
+    "timestampMs": 104940,
+    "confidence": 0.9999
+  },
+  {
+    "text": " חוקרים",
+    "startMs": 105410,
+    "endMs": 105990,
+    "timestampMs": 105700,
+    "confidence": 0.9989
+  },
+  {
+    "text": " קודמים",
+    "startMs": 105990,
+    "endMs": 106330,
+    "timestampMs": 106160,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כבר",
+    "startMs": 106330,
+    "endMs": 106590,
+    "timestampMs": 106460,
+    "confidence": 0.9987
+  },
+  {
+    "text": " ניסו",
+    "startMs": 106590,
+    "endMs": 106790,
+    "timestampMs": 106690,
+    "confidence": 0.9993
+  },
+  {
+    "text": " לבדוק",
+    "startMs": 106790,
+    "endMs": 107090,
+    "timestampMs": 106940,
+    "confidence": 0.9999
+  },
+  {
+    "text": " את",
+    "startMs": 107090,
+    "endMs": 107190,
+    "timestampMs": 107140,
+    "confidence": 0.9999
+  },
+  {
+    "text": " זה",
+    "startMs": 107190,
+    "endMs": 107230,
+    "timestampMs": 107210,
+    "confidence": 0.9999
+  },
+  {
+    "text": " עם",
+    "startMs": 107230,
+    "endMs": 107330,
+    "timestampMs": 107280,
+    "confidence": 0.9963
+  },
+  {
+    "text": " מטלה",
+    "startMs": 107330,
+    "endMs": 107550,
+    "timestampMs": 107440,
+    "confidence": 0.8935
+  },
+  {
+    "text": " כפולה,",
+    "startMs": 107550,
+    "endMs": 107930,
+    "timestampMs": 107740,
+    "confidence": 0.9993
+  },
+  {
+    "text": " אבל",
+    "startMs": 108010,
+    "endMs": 108410,
+    "timestampMs": 108210,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הם",
+    "startMs": 108410,
+    "endMs": 108510,
+    "timestampMs": 108460,
+    "confidence": 0.9995
+  },
+  {
+    "text": " השתמשו",
+    "startMs": 108510,
+    "endMs": 108870,
+    "timestampMs": 108690,
+    "confidence": 0.9991
+  },
+  {
+    "text": " בעומס",
+    "startMs": 108870,
+    "endMs": 109330,
+    "timestampMs": 109100,
+    "confidence": 0.9964
+  },
+  {
+    "text": " של",
+    "startMs": 109330,
+    "endMs": 109670,
+    "timestampMs": 109500,
+    "confidence": 0.9996
+  },
+  {
+    "text": " שתי",
+    "startMs": 109670,
+    "endMs": 110030,
+    "timestampMs": 109850,
+    "confidence": 0.9973
+  },
+  {
+    "text": " ספרות",
+    "startMs": 110030,
+    "endMs": 110450,
+    "timestampMs": 110240,
+    "confidence": 0.9991
+  },
+  {
+    "text": " בלבד.",
+    "startMs": 110450,
+    "endMs": 110790,
+    "timestampMs": 110620,
+    "confidence": 1
+  },
+  {
+    "text": " מורי",
+    "startMs": 111160,
+    "endMs": 111680,
+    "timestampMs": 111420,
+    "confidence": 0.9996
+  },
+  {
+    "text": " וקוואן",
+    "startMs": 111680,
+    "endMs": 112000,
+    "timestampMs": 111840,
+    "confidence": 0.9554
+  },
+  {
+    "text": " באו",
+    "startMs": 112000,
+    "endMs": 112180,
+    "timestampMs": 112090,
+    "confidence": 0.9974
+  },
+  {
+    "text": " ואמרו,",
+    "startMs": 112180,
+    "endMs": 112500,
+    "timestampMs": 112340,
+    "confidence": 0.9999
+  },
+  {
+    "text": " חברים,",
+    "startMs": 112620,
+    "endMs": 112940,
+    "timestampMs": 112780,
+    "confidence": 0.9884
+  },
+  {
+    "text": " זה",
+    "startMs": 113060,
+    "endMs": 113340,
+    "timestampMs": 113200,
+    "confidence": 0.9995
+  },
+  {
+    "text": " פשוט",
+    "startMs": 113340,
+    "endMs": 113600,
+    "timestampMs": 113470,
+    "confidence": 1
+  },
+  {
+    "text": " פגם",
+    "startMs": 113600,
+    "endMs": 113900,
+    "timestampMs": 113750,
+    "confidence": 0.9686
+  },
+  {
+    "text": " מתודולוגי.",
+    "startMs": 113900,
+    "endMs": 114560,
+    "timestampMs": 114230,
+    "confidence": 0.9951
+  },
+  {
+    "text": " למה?",
+    "startMs": 114700,
+    "endMs": 115340,
+    "timestampMs": 115020,
+    "confidence": 0.9996
+  },
+  {
+    "text": " כי",
+    "startMs": 115760,
+    "endMs": 116040,
+    "timestampMs": 115900,
+    "confidence": 0.9994
+  },
+  {
+    "text": " שתי",
+    "startMs": 116040,
+    "endMs": 116220,
+    "timestampMs": 116130,
+    "confidence": 0.999
+  },
+  {
+    "text": " ספרות",
+    "startMs": 116220,
+    "endMs": 116580,
+    "timestampMs": 116400,
+    "confidence": 0.9999
+  },
+  {
+    "text": " זה",
+    "startMs": 116580,
+    "endMs": 116700,
+    "timestampMs": 116640,
+    "confidence": 0.9995
+  },
+  {
+    "text": " לא",
+    "startMs": 116700,
+    "endMs": 116820,
+    "timestampMs": 116760,
+    "confidence": 1
+  },
+  {
+    "text": " עומס",
+    "startMs": 116820,
+    "endMs": 117120,
+    "timestampMs": 116970,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מספיק",
+    "startMs": 117120,
+    "endMs": 117460,
+    "timestampMs": 117290,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כבד",
+    "startMs": 117460,
+    "endMs": 117800,
+    "timestampMs": 117630,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כדי",
+    "startMs": 117800,
+    "endMs": 118080,
+    "timestampMs": 117940,
+    "confidence": 0.9945
+  },
+  {
+    "text": " לאלץ",
+    "startMs": 118080,
+    "endMs": 118440,
+    "timestampMs": 118260,
+    "confidence": 0.9992
+  },
+  {
+    "text": " את",
+    "startMs": 118440,
+    "endMs": 118540,
+    "timestampMs": 118490,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המוח",
+    "startMs": 118540,
+    "endMs": 118800,
+    "timestampMs": 118670,
+    "confidence": 0.9999
+  },
+  {
+    "text": " למצות",
+    "startMs": 118800,
+    "endMs": 119340,
+    "timestampMs": 119070,
+    "confidence": 0.9994
+  },
+  {
+    "text": " את",
+    "startMs": 119340,
+    "endMs": 119440,
+    "timestampMs": 119390,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הקיבולת",
+    "startMs": 119440,
+    "endMs": 119840,
+    "timestampMs": 119640,
+    "confidence": 0.9982
+  },
+  {
+    "text": " המקומית,",
+    "startMs": 119840,
+    "endMs": 120280,
+    "timestampMs": 120060,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ולשאוב",
+    "startMs": 120400,
+    "endMs": 121080,
+    "timestampMs": 120740,
+    "confidence": 0.9978
+  },
+  {
+    "text": " משאבים",
+    "startMs": 121080,
+    "endMs": 121500,
+    "timestampMs": 121290,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מהמאגר",
+    "startMs": 121500,
+    "endMs": 122020,
+    "timestampMs": 121760,
+    "confidence": 0.9995
+  },
+  {
+    "text": " המרכזי",
+    "startMs": 122020,
+    "endMs": 122380,
+    "timestampMs": 122200,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המשותף.",
+    "startMs": 122380,
+    "endMs": 122780,
+    "timestampMs": 122580,
+    "confidence": 1
+  },
+  {
+    "text": " הרי",
+    "startMs": 123020,
+    "endMs": 123480,
+    "timestampMs": 123250,
+    "confidence": 0.9994
+  },
+  {
+    "text": " כבר",
+    "startMs": 123480,
+    "endMs": 123680,
+    "timestampMs": 123580,
+    "confidence": 0.9981
+  },
+  {
+    "text": " בשנות",
+    "startMs": 123680,
+    "endMs": 123940,
+    "timestampMs": 123810,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ה-70,",
+    "startMs": 123940,
+    "endMs": 124280,
+    "timestampMs": 124110,
+    "confidence": 0.9311
+  },
+  {
+    "text": " בדלי",
+    "startMs": 124280,
+    "endMs": 124760,
+    "timestampMs": 124520,
+    "confidence": 0.8729
+  },
+  {
+    "text": " והיץ'",
+    "startMs": 124760,
+    "endMs": 125120,
+    "timestampMs": 124940,
+    "confidence": 0.8192
+  },
+  {
+    "text": " הראו",
+    "startMs": 125180,
+    "endMs": 125440,
+    "timestampMs": 125310,
+    "confidence": 0.9174
+  },
+  {
+    "text": " לנו",
+    "startMs": 125440,
+    "endMs": 125580,
+    "timestampMs": 125510,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שכדי",
+    "startMs": 125580,
+    "endMs": 126160,
+    "timestampMs": 125870,
+    "confidence": 0.9958
+  },
+  {
+    "text": " באמת",
+    "startMs": 126160,
+    "endMs": 126680,
+    "timestampMs": 126420,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לייצר",
+    "startMs": 126680,
+    "endMs": 127040,
+    "timestampMs": 126860,
+    "confidence": 0.9977
+  },
+  {
+    "text": " התנגשות",
+    "startMs": 127040,
+    "endMs": 127480,
+    "timestampMs": 127260,
+    "confidence": 0.9995
+  },
+  {
+    "text": " במערכת",
+    "startMs": 127480,
+    "endMs": 127960,
+    "timestampMs": 127720,
+    "confidence": 0.9998
+  },
+  {
+    "text": " המרכזית,",
+    "startMs": 127960,
+    "endMs": 128440,
+    "timestampMs": 128200,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אתם",
+    "startMs": 128580,
+    "endMs": 128980,
+    "timestampMs": 128780,
+    "confidence": 0.9996
+  },
+  {
+    "text": " חייבים",
+    "startMs": 128980,
+    "endMs": 129320,
+    "timestampMs": 129150,
+    "confidence": 0.9999
+  },
+  {
+    "text": " להעמיס",
+    "startMs": 129320,
+    "endMs": 129660,
+    "timestampMs": 129490,
+    "confidence": 0.9993
+  },
+  {
+    "text": " עליה",
+    "startMs": 129660,
+    "endMs": 129860,
+    "timestampMs": 129760,
+    "confidence": 0.9995
+  },
+  {
+    "text": " לפחות",
+    "startMs": 129860,
+    "endMs": 130480,
+    "timestampMs": 130170,
+    "confidence": 0.9999
+  },
+  {
+    "text": " 6",
+    "startMs": 130480,
+    "endMs": 130760,
+    "timestampMs": 130620,
+    "confidence": 0.651
+  },
+  {
+    "text": " או",
+    "startMs": 130760,
+    "endMs": 130940,
+    "timestampMs": 130850,
+    "confidence": 0.9963
+  },
+  {
+    "text": " 7",
+    "startMs": 130940,
+    "endMs": 131100,
+    "timestampMs": 131020,
+    "confidence": 0.9986
+  },
+  {
+    "text": " ספרות.",
+    "startMs": 131100,
+    "endMs": 131500,
+    "timestampMs": 131300,
+    "confidence": 0.9801
+  },
+  {
+    "text": " אז",
+    "startMs": 132340,
+    "endMs": 132680,
+    "timestampMs": 132510,
+    "confidence": 0.9941
+  },
+  {
+    "text": " איך",
+    "startMs": 132680,
+    "endMs": 132920,
+    "timestampMs": 132800,
+    "confidence": 0.9981
+  },
+  {
+    "text": " באמת",
+    "startMs": 132920,
+    "endMs": 133240,
+    "timestampMs": 133080,
+    "confidence": 1
+  },
+  {
+    "text": " בודקים",
+    "startMs": 133240,
+    "endMs": 133580,
+    "timestampMs": 133410,
+    "confidence": 0.9998
+  },
+  {
+    "text": " טענה",
+    "startMs": 133580,
+    "endMs": 133840,
+    "timestampMs": 133710,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כזו?",
+    "startMs": 133840,
+    "endMs": 134100,
+    "timestampMs": 133970,
+    "confidence": 0.991
+  },
+  {
+    "text": " בואו",
+    "startMs": 134200,
+    "endMs": 134760,
+    "timestampMs": 134480,
+    "confidence": 0.998
+  },
+  {
+    "text": " נעבור",
+    "startMs": 134760,
+    "endMs": 134960,
+    "timestampMs": 134860,
+    "confidence": 0.9999
+  },
+  {
+    "text": " למתודולוגיה",
+    "startMs": 134960,
+    "endMs": 135700,
+    "timestampMs": 135330,
+    "confidence": 0.9991
+  },
+  {
+    "text": " ונראה",
+    "startMs": 135700,
+    "endMs": 136260,
+    "timestampMs": 135980,
+    "confidence": 0.8705
+  },
+  {
+    "text": " את",
+    "startMs": 136260,
+    "endMs": 136340,
+    "timestampMs": 136300,
+    "confidence": 0.9996
+  },
+  {
+    "text": " מסלול",
+    "startMs": 136340,
+    "endMs": 136660,
+    "timestampMs": 136500,
+    "confidence": 0.9998
+  },
+  {
+    "text": " המכשולים",
+    "startMs": 136660,
+    "endMs": 137080,
+    "timestampMs": 136870,
+    "confidence": 0.9997
+  },
+  {
+    "text": " הקוגניטיבי",
+    "startMs": 137080,
+    "endMs": 137640,
+    "timestampMs": 137360,
+    "confidence": 0.9995
+  },
+  {
+    "text": " שהם",
+    "startMs": 137640,
+    "endMs": 137820,
+    "timestampMs": 137730,
+    "confidence": 0.9995
+  },
+  {
+    "text": " בנו.",
+    "startMs": 137820,
+    "endMs": 138020,
+    "timestampMs": 137920,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כדי",
+    "startMs": 138680,
+    "endMs": 139140,
+    "timestampMs": 138910,
+    "confidence": 0.9986
+  },
+  {
+    "text": " לבחון",
+    "startMs": 139140,
+    "endMs": 139420,
+    "timestampMs": 139280,
+    "confidence": 0.9999
+  },
+  {
+    "text": " את",
+    "startMs": 139420,
+    "endMs": 139520,
+    "timestampMs": 139470,
+    "confidence": 1
+  },
+  {
+    "text": " המערכת",
+    "startMs": 139520,
+    "endMs": 139980,
+    "timestampMs": 139750,
+    "confidence": 0.9999
+  },
+  {
+    "text": " תחת",
+    "startMs": 139980,
+    "endMs": 140240,
+    "timestampMs": 140110,
+    "confidence": 0.9996
+  },
+  {
+    "text": " עומס",
+    "startMs": 140240,
+    "endMs": 140460,
+    "timestampMs": 140350,
+    "confidence": 0.9994
+  },
+  {
+    "text": " קיצוני,",
+    "startMs": 140460,
+    "endMs": 140960,
+    "timestampMs": 140710,
+    "confidence": 0.9999
+  },
+  {
+    "text": " החוקרים",
+    "startMs": 141140,
+    "endMs": 141640,
+    "timestampMs": 141390,
+    "confidence": 0.9997
+  },
+  {
+    "text": " העבירו",
+    "startMs": 141640,
+    "endMs": 142060,
+    "timestampMs": 141850,
+    "confidence": 0.9998
+  },
+  {
+    "text": " את",
+    "startMs": 142060,
+    "endMs": 142160,
+    "timestampMs": 142110,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המשתתפים",
+    "startMs": 142160,
+    "endMs": 142640,
+    "timestampMs": 142400,
+    "confidence": 0.9998
+  },
+  {
+    "text": " ניסוי",
+    "startMs": 142640,
+    "endMs": 143020,
+    "timestampMs": 142830,
+    "confidence": 0.9997
+  },
+  {
+    "text": " של",
+    "startMs": 143020,
+    "endMs": 143200,
+    "timestampMs": 143110,
+    "confidence": 0.9998
+  },
+  {
+    "text": " מטלה",
+    "startMs": 143200,
+    "endMs": 143500,
+    "timestampMs": 143350,
+    "confidence": 0.9988
+  },
+  {
+    "text": " כפולה",
+    "startMs": 143500,
+    "endMs": 143860,
+    "timestampMs": 143680,
+    "confidence": 0.9991
+  },
+  {
+    "text": " קלאסית,",
+    "startMs": 143860,
+    "endMs": 144300,
+    "timestampMs": 144080,
+    "confidence": 0.9993
+  },
+  {
+    "text": " Dual",
+    "startMs": 144600,
+    "endMs": 144820,
+    "timestampMs": 144710,
+    "confidence": 0.5996
+  },
+  {
+    "text": " Task.",
+    "startMs": 144820,
+    "endMs": 145100,
+    "timestampMs": 144960,
+    "confidence": 0.8077
+  },
+  {
+    "text": " הרעיון",
+    "startMs": 145440,
+    "endMs": 146120,
+    "timestampMs": 145780,
+    "confidence": 0.9993
+  },
+  {
+    "text": " הוא",
+    "startMs": 146120,
+    "endMs": 146200,
+    "timestampMs": 146160,
+    "confidence": 0.9995
+  },
+  {
+    "text": " פשוט",
+    "startMs": 146200,
+    "endMs": 146440,
+    "timestampMs": 146320,
+    "confidence": 1
+  },
+  {
+    "text": " לאלץ",
+    "startMs": 146440,
+    "endMs": 147100,
+    "timestampMs": 146770,
+    "confidence": 0.9971
+  },
+  {
+    "text": " את",
+    "startMs": 147100,
+    "endMs": 147180,
+    "timestampMs": 147140,
+    "confidence": 0.9991
+  },
+  {
+    "text": " הזיכרון",
+    "startMs": 147180,
+    "endMs": 147580,
+    "timestampMs": 147380,
+    "confidence": 0.9988
+  },
+  {
+    "text": " החזותי",
+    "startMs": 147580,
+    "endMs": 148080,
+    "timestampMs": 147830,
+    "confidence": 0.9998
+  },
+  {
+    "text": " והמילולי",
+    "startMs": 148080,
+    "endMs": 148760,
+    "timestampMs": 148420,
+    "confidence": 0.9991
+  },
+  {
+    "text": " להתחרות",
+    "startMs": 148760,
+    "endMs": 149440,
+    "timestampMs": 149100,
+    "confidence": 0.9961
+  },
+  {
+    "text": " באותו",
+    "startMs": 149440,
+    "endMs": 149820,
+    "timestampMs": 149630,
+    "confidence": 0.9997
+  },
+  {
+    "text": " זמן",
+    "startMs": 149820,
+    "endMs": 150000,
+    "timestampMs": 149910,
+    "confidence": 0.999
+  },
+  {
+    "text": " בדיוק.",
+    "startMs": 150000,
+    "endMs": 150340,
+    "timestampMs": 150170,
+    "confidence": 1
+  },
+  {
+    "text": " המשתתף",
+    "startMs": 150940,
+    "endMs": 151240,
+    "timestampMs": 151090,
+    "confidence": 0.9972
+  },
+  {
+    "text": " שומע",
+    "startMs": 151240,
+    "endMs": 151500,
+    "timestampMs": 151370,
+    "confidence": 0.9998
+  },
+  {
+    "text": " רצף",
+    "startMs": 151500,
+    "endMs": 151880,
+    "timestampMs": 151690,
+    "confidence": 0.8564
+  },
+  {
+    "text": " של",
+    "startMs": 151880,
+    "endMs": 152000,
+    "timestampMs": 151940,
+    "confidence": 0.9995
+  },
+  {
+    "text": " ספרות,",
+    "startMs": 152000,
+    "endMs": 152480,
+    "timestampMs": 152240,
+    "confidence": 0.9997
+  },
+  {
+    "text": " ותוך",
+    "startMs": 152640,
+    "endMs": 153080,
+    "timestampMs": 152860,
+    "confidence": 0.999
+  },
+  {
+    "text": " כדי",
+    "startMs": 153080,
+    "endMs": 153260,
+    "timestampMs": 153170,
+    "confidence": 0.9995
+  },
+  {
+    "text": " שהוא",
+    "startMs": 153260,
+    "endMs": 153380,
+    "timestampMs": 153320,
+    "confidence": 0.9998
+  },
+  {
+    "text": " מנסה",
+    "startMs": 153380,
+    "endMs": 153680,
+    "timestampMs": 153530,
+    "confidence": 1
+  },
+  {
+    "text": " להחזיק",
+    "startMs": 153680,
+    "endMs": 154060,
+    "timestampMs": 153870,
+    "confidence": 0.9997
+  },
+  {
+    "text": " אותן",
+    "startMs": 154060,
+    "endMs": 154240,
+    "timestampMs": 154150,
+    "confidence": 0.9973
+  },
+  {
+    "text": " בראש,",
+    "startMs": 154240,
+    "endMs": 154600,
+    "timestampMs": 154420,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הוא",
+    "startMs": 154640,
+    "endMs": 154820,
+    "timestampMs": 154730,
+    "confidence": 0.9995
+  },
+  {
+    "text": " פתאום",
+    "startMs": 154820,
+    "endMs": 155080,
+    "timestampMs": 154950,
+    "confidence": 0.9999
+  },
+  {
+    "text": " צריך",
+    "startMs": 155080,
+    "endMs": 155340,
+    "timestampMs": 155210,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לפתור",
+    "startMs": 155340,
+    "endMs": 155640,
+    "timestampMs": 155490,
+    "confidence": 0.9988
+  },
+  {
+    "text": " מטלה",
+    "startMs": 155640,
+    "endMs": 155920,
+    "timestampMs": 155780,
+    "confidence": 0.998
+  },
+  {
+    "text": " חזותית",
+    "startMs": 155920,
+    "endMs": 156340,
+    "timestampMs": 156130,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מהירה",
+    "startMs": 156340,
+    "endMs": 156780,
+    "timestampMs": 156560,
+    "confidence": 0.9996
+  },
+  {
+    "text": " של",
+    "startMs": 156780,
+    "endMs": 157020,
+    "timestampMs": 156900,
+    "confidence": 0.9836
+  },
+  {
+    "text": " זיהוי",
+    "startMs": 157020,
+    "endMs": 157480,
+    "timestampMs": 157250,
+    "confidence": 0.9961
+  },
+  {
+    "text": " שינויים",
+    "startMs": 157480,
+    "endMs": 157840,
+    "timestampMs": 157660,
+    "confidence": 0.9994
+  },
+  {
+    "text": " בריבועים",
+    "startMs": 157840,
+    "endMs": 158260,
+    "timestampMs": 158050,
+    "confidence": 0.997
+  },
+  {
+    "text": " צבעוניים.",
+    "startMs": 158260,
+    "endMs": 158700,
+    "timestampMs": 158480,
+    "confidence": 0.9951
+  },
+  {
+    "text": " משימה",
+    "startMs": 159020,
+    "endMs": 159620,
+    "timestampMs": 159320,
+    "confidence": 0.9981
+  },
+  {
+    "text": " בכלל",
+    "startMs": 159620,
+    "endMs": 159940,
+    "timestampMs": 159780,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לא",
+    "startMs": 159940,
+    "endMs": 160040,
+    "timestampMs": 159990,
+    "confidence": 0.9989
+  },
+  {
+    "text": " פשוטה.",
+    "startMs": 160040,
+    "endMs": 160320,
+    "timestampMs": 160180,
+    "confidence": 1
+  },
+  {
+    "text": " תראו",
+    "startMs": 161110,
+    "endMs": 161670,
+    "timestampMs": 161390,
+    "confidence": 0.9969
+  },
+  {
+    "text": " רגע",
+    "startMs": 161670,
+    "endMs": 161850,
+    "timestampMs": 161760,
+    "confidence": 0.9999
+  },
+  {
+    "text": " את",
+    "startMs": 161850,
+    "endMs": 161990,
+    "timestampMs": 161920,
+    "confidence": 0.9999
+  },
+  {
+    "text": " השלבים",
+    "startMs": 161990,
+    "endMs": 162350,
+    "timestampMs": 162170,
+    "confidence": 0.9999
+  },
+  {
+    "text": " האלה.",
+    "startMs": 162350,
+    "endMs": 162630,
+    "timestampMs": 162490,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שימו",
+    "startMs": 163090,
+    "endMs": 163610,
+    "timestampMs": 163350,
+    "confidence": 0.9989
+  },
+  {
+    "text": " לב",
+    "startMs": 163610,
+    "endMs": 163710,
+    "timestampMs": 163660,
+    "confidence": 0.9996
+  },
+  {
+    "text": " לשלב",
+    "startMs": 163710,
+    "endMs": 163950,
+    "timestampMs": 163830,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מספר",
+    "startMs": 163950,
+    "endMs": 164250,
+    "timestampMs": 164100,
+    "confidence": 0.9838
+  },
+  {
+    "text": " 2.",
+    "startMs": 164250,
+    "endMs": 164450,
+    "timestampMs": 164350,
+    "confidence": 0.9577
+  },
+  {
+    "text": " למה",
+    "startMs": 165100,
+    "endMs": 165620,
+    "timestampMs": 165360,
+    "confidence": 0.9996
+  },
+  {
+    "text": " הם",
+    "startMs": 165620,
+    "endMs": 165700,
+    "timestampMs": 165660,
+    "confidence": 0.9989
+  },
+  {
+    "text": " הכריחו",
+    "startMs": 165700,
+    "endMs": 166100,
+    "timestampMs": 165900,
+    "confidence": 0.9944
+  },
+  {
+    "text": " את",
+    "startMs": 166100,
+    "endMs": 166180,
+    "timestampMs": 166140,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המשתתפים",
+    "startMs": 166180,
+    "endMs": 166620,
+    "timestampMs": 166400,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לחזור",
+    "startMs": 166620,
+    "endMs": 166980,
+    "timestampMs": 166800,
+    "confidence": 0.9998
+  },
+  {
+    "text": " על",
+    "startMs": 166980,
+    "endMs": 167060,
+    "timestampMs": 167020,
+    "confidence": 0.9696
+  },
+  {
+    "text": " הספרות",
+    "startMs": 167060,
+    "endMs": 167440,
+    "timestampMs": 167250,
+    "confidence": 0.999
+  },
+  {
+    "text": " בקול",
+    "startMs": 167440,
+    "endMs": 167740,
+    "timestampMs": 167590,
+    "confidence": 0.9949
+  },
+  {
+    "text": " רם",
+    "startMs": 167740,
+    "endMs": 167980,
+    "timestampMs": 167860,
+    "confidence": 0.9993
+  },
+  {
+    "text": " שוב",
+    "startMs": 167980,
+    "endMs": 168280,
+    "timestampMs": 168130,
+    "confidence": 0.9914
+  },
+  {
+    "text": " ושוב",
+    "startMs": 168280,
+    "endMs": 168540,
+    "timestampMs": 168410,
+    "confidence": 0.9984
+  },
+  {
+    "text": " בזמן",
+    "startMs": 168540,
+    "endMs": 168880,
+    "timestampMs": 168710,
+    "confidence": 0.9978
+  },
+  {
+    "text": " המטלה",
+    "startMs": 168880,
+    "endMs": 169200,
+    "timestampMs": 169040,
+    "confidence": 0.9996
+  },
+  {
+    "text": " החזותית?",
+    "startMs": 169200,
+    "endMs": 169660,
+    "timestampMs": 169430,
+    "confidence": 0.9998
+  },
+  {
+    "text": " זה",
+    "startMs": 169700,
+    "endMs": 170300,
+    "timestampMs": 170000,
+    "confidence": 0.9989
+  },
+  {
+    "text": " טריק",
+    "startMs": 170740,
+    "endMs": 171040,
+    "timestampMs": 170890,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מתודולוגי",
+    "startMs": 171040,
+    "endMs": 171640,
+    "timestampMs": 171340,
+    "confidence": 0.9973
+  },
+  {
+    "text": " חכם",
+    "startMs": 171640,
+    "endMs": 172100,
+    "timestampMs": 171870,
+    "confidence": 0.9995
+  },
+  {
+    "text": " מאוד",
+    "startMs": 172100,
+    "endMs": 172340,
+    "timestampMs": 172220,
+    "confidence": 0.9974
+  },
+  {
+    "text": " שנקרא",
+    "startMs": 172340,
+    "endMs": 172920,
+    "timestampMs": 172630,
+    "confidence": 0.8756
+  },
+  {
+    "text": " דיכוי",
+    "startMs": 172920,
+    "endMs": 173520,
+    "timestampMs": 173220,
+    "confidence": 0.9963
+  },
+  {
+    "text": " ארטיקולטורי,",
+    "startMs": 173520,
+    "endMs": 174400,
+    "timestampMs": 173960,
+    "confidence": 0.9901
+  },
+  {
+    "text": " או",
+    "startMs": 174520,
+    "endMs": 174760,
+    "timestampMs": 174640,
+    "confidence": 0.9994
+  },
+  {
+    "text": " Articulatory",
+    "startMs": 174760,
+    "endMs": 175660,
+    "timestampMs": 175210,
+    "confidence": 0.8508
+  },
+  {
+    "text": " Suppression.",
+    "startMs": 175660,
+    "endMs": 176100,
+    "timestampMs": 175880,
+    "confidence": 0.8621
+  },
+  {
+    "text": " המטרה",
+    "startMs": 177010,
+    "endMs": 177340,
+    "timestampMs": 177175,
+    "confidence": 0.9987
+  },
+  {
+    "text": " היא",
+    "startMs": 177340,
+    "endMs": 177440,
+    "timestampMs": 177390,
+    "confidence": 0.9998
+  },
+  {
+    "text": " למנוע",
+    "startMs": 177440,
+    "endMs": 177780,
+    "timestampMs": 177610,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מהמשתתף",
+    "startMs": 177780,
+    "endMs": 178380,
+    "timestampMs": 178080,
+    "confidence": 0.9997
+  },
+  {
+    "text": " לדבר",
+    "startMs": 178380,
+    "endMs": 178960,
+    "timestampMs": 178670,
+    "confidence": 0.9986
+  },
+  {
+    "text": " לעצמו",
+    "startMs": 178960,
+    "endMs": 179360,
+    "timestampMs": 179160,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בראש",
+    "startMs": 179360,
+    "endMs": 179700,
+    "timestampMs": 179530,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ולהגיד,",
+    "startMs": 179700,
+    "endMs": 180160,
+    "timestampMs": 179930,
+    "confidence": 0.9895
+  },
+  {
+    "text": " הריבוע",
+    "startMs": 180300,
+    "endMs": 180900,
+    "timestampMs": 180600,
+    "confidence": 0.9876
+  },
+  {
+    "text": " העליון",
+    "startMs": 180900,
+    "endMs": 181280,
+    "timestampMs": 181090,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הוא",
+    "startMs": 181280,
+    "endMs": 181400,
+    "timestampMs": 181340,
+    "confidence": 0.9995
+  },
+  {
+    "text": " אדום.",
+    "startMs": 181400,
+    "endMs": 181680,
+    "timestampMs": 181540,
+    "confidence": 0.9996
+  },
+  {
+    "text": " ברגע",
+    "startMs": 182340,
+    "endMs": 182740,
+    "timestampMs": 182540,
+    "confidence": 0.9926
+  },
+  {
+    "text": " שהפה",
+    "startMs": 182740,
+    "endMs": 183140,
+    "timestampMs": 182940,
+    "confidence": 0.999
+  },
+  {
+    "text": " והדיבור",
+    "startMs": 183140,
+    "endMs": 183680,
+    "timestampMs": 183410,
+    "confidence": 0.9996
+  },
+  {
+    "text": " הפנימי",
+    "startMs": 183680,
+    "endMs": 184060,
+    "timestampMs": 183870,
+    "confidence": 0.9996
+  },
+  {
+    "text": " תפוסים",
+    "startMs": 184060,
+    "endMs": 184460,
+    "timestampMs": 184260,
+    "confidence": 0.86
+  },
+  {
+    "text": " על",
+    "startMs": 184460,
+    "endMs": 184600,
+    "timestampMs": 184530,
+    "confidence": 0.9998
+  },
+  {
+    "text": " ידי",
+    "startMs": 184600,
+    "endMs": 184740,
+    "timestampMs": 184670,
+    "confidence": 0.9981
+  },
+  {
+    "text": " הספרות,",
+    "startMs": 184740,
+    "endMs": 185200,
+    "timestampMs": 184970,
+    "confidence": 0.9992
+  },
+  {
+    "text": " המשתתף",
+    "startMs": 185380,
+    "endMs": 186080,
+    "timestampMs": 185730,
+    "confidence": 0.9999
+  },
+  {
+    "text": " פשוט",
+    "startMs": 186080,
+    "endMs": 186340,
+    "timestampMs": 186210,
+    "confidence": 0.9999
+  },
+  {
+    "text": " חייב",
+    "startMs": 186340,
+    "endMs": 186800,
+    "timestampMs": 186570,
+    "confidence": 0.9999
+  },
+  {
+    "text": " להישען",
+    "startMs": 186800,
+    "endMs": 187220,
+    "timestampMs": 187010,
+    "confidence": 0.9989
+  },
+  {
+    "text": " על",
+    "startMs": 187220,
+    "endMs": 187340,
+    "timestampMs": 187280,
+    "confidence": 0.9996
+  },
+  {
+    "text": " משאבי",
+    "startMs": 187340,
+    "endMs": 187700,
+    "timestampMs": 187520,
+    "confidence": 0.9993
+  },
+  {
+    "text": " הקשב",
+    "startMs": 187700,
+    "endMs": 188100,
+    "timestampMs": 187900,
+    "confidence": 0.9996
+  },
+  {
+    "text": " המרכזיים",
+    "startMs": 188100,
+    "endMs": 188760,
+    "timestampMs": 188430,
+    "confidence": 0.9993
+  },
+  {
+    "text": " כדי",
+    "startMs": 188760,
+    "endMs": 189120,
+    "timestampMs": 188940,
+    "confidence": 0.9405
+  },
+  {
+    "text": " לשמור",
+    "startMs": 189120,
+    "endMs": 189460,
+    "timestampMs": 189290,
+    "confidence": 0.9997
+  },
+  {
+    "text": " את",
+    "startMs": 189460,
+    "endMs": 189540,
+    "timestampMs": 189500,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המידע",
+    "startMs": 189540,
+    "endMs": 189800,
+    "timestampMs": 189670,
+    "confidence": 0.9991
+  },
+  {
+    "text": " החזותי.",
+    "startMs": 189800,
+    "endMs": 190260,
+    "timestampMs": 190030,
+    "confidence": 0.998
+  },
+  {
+    "text": " עכשיו,",
+    "startMs": 190750,
+    "endMs": 191230,
+    "timestampMs": 190990,
+    "confidence": 0.9975
+  },
+  {
+    "text": " כדי",
+    "startMs": 191310,
+    "endMs": 191570,
+    "timestampMs": 191440,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לוודא",
+    "startMs": 191570,
+    "endMs": 191830,
+    "timestampMs": 191700,
+    "confidence": 0.9994
+  },
+  {
+    "text": " שזה",
+    "startMs": 191830,
+    "endMs": 192030,
+    "timestampMs": 191930,
+    "confidence": 0.9999
+  },
+  {
+    "text": " עובד,",
+    "startMs": 192030,
+    "endMs": 192450,
+    "timestampMs": 192240,
+    "confidence": 0.9997
+  },
+  {
+    "text": " החוקרים",
+    "startMs": 192570,
+    "endMs": 193130,
+    "timestampMs": 192850,
+    "confidence": 0.9997
+  },
+  {
+    "text": " גיוונו",
+    "startMs": 193130,
+    "endMs": 193490,
+    "timestampMs": 193310,
+    "confidence": 0.9817
+  },
+  {
+    "text": " את",
+    "startMs": 193490,
+    "endMs": 193590,
+    "timestampMs": 193540,
+    "confidence": 0.9997
+  },
+  {
+    "text": " רמות",
+    "startMs": 193590,
+    "endMs": 193830,
+    "timestampMs": 193710,
+    "confidence": 0.9996
+  },
+  {
+    "text": " הקושי.",
+    "startMs": 193830,
+    "endMs": 194230,
+    "timestampMs": 194030,
+    "confidence": 0.9998
+  },
+  {
+    "text": " אבל",
+    "startMs": 194410,
+    "endMs": 194910,
+    "timestampMs": 194660,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הדבר",
+    "startMs": 194910,
+    "endMs": 195230,
+    "timestampMs": 195070,
+    "confidence": 0.9966
+  },
+  {
+    "text": " הכי",
+    "startMs": 195230,
+    "endMs": 195570,
+    "timestampMs": 195400,
+    "confidence": 1
+  },
+  {
+    "text": " מבריק",
+    "startMs": 195570,
+    "endMs": 195890,
+    "timestampMs": 195730,
+    "confidence": 0.9979
+  },
+  {
+    "text": " פה",
+    "startMs": 195890,
+    "endMs": 196010,
+    "timestampMs": 195950,
+    "confidence": 0.9994
+  },
+  {
+    "text": " לדעתי",
+    "startMs": 196010,
+    "endMs": 196390,
+    "timestampMs": 196200,
+    "confidence": 0.9968
+  },
+  {
+    "text": " הוא",
+    "startMs": 196390,
+    "endMs": 196670,
+    "timestampMs": 196530,
+    "confidence": 0.6032
+  },
+  {
+    "text": " תנאי",
+    "startMs": 196670,
+    "endMs": 196970,
+    "timestampMs": 196820,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הביקורת.",
+    "startMs": 196970,
+    "endMs": 197510,
+    "timestampMs": 197240,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מספר",
+    "startMs": 197750,
+    "endMs": 198250,
+    "timestampMs": 198000,
+    "confidence": 0.9997
+  },
+  {
+    "text": " הטלפון",
+    "startMs": 198250,
+    "endMs": 198830,
+    "timestampMs": 198540,
+    "confidence": 0.9999
+  },
+  {
+    "text": " האישי",
+    "startMs": 198830,
+    "endMs": 199130,
+    "timestampMs": 198980,
+    "confidence": 0.9999
+  },
+  {
+    "text": " של",
+    "startMs": 199130,
+    "endMs": 199270,
+    "timestampMs": 199200,
+    "confidence": 0.9998
+  },
+  {
+    "text": " המשתתף.",
+    "startMs": 199270,
+    "endMs": 199690,
+    "timestampMs": 199480,
+    "confidence": 0.9999
+  },
+  {
+    "text": " תחשבו",
+    "startMs": 200220,
+    "endMs": 200760,
+    "timestampMs": 200490,
+    "confidence": 0.9995
+  },
+  {
+    "text": " על",
+    "startMs": 200760,
+    "endMs": 200820,
+    "timestampMs": 200790,
+    "confidence": 1
+  },
+  {
+    "text": " זה,",
+    "startMs": 200820,
+    "endMs": 200900,
+    "timestampMs": 200860,
+    "confidence": 1
+  },
+  {
+    "text": " זה",
+    "startMs": 201080,
+    "endMs": 201280,
+    "timestampMs": 201180,
+    "confidence": 0.9994
+  },
+  {
+    "text": " עומס",
+    "startMs": 201280,
+    "endMs": 201580,
+    "timestampMs": 201430,
+    "confidence": 0.9987
+  },
+  {
+    "text": " של",
+    "startMs": 201580,
+    "endMs": 201740,
+    "timestampMs": 201660,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שבע",
+    "startMs": 201740,
+    "endMs": 202060,
+    "timestampMs": 201900,
+    "confidence": 0.8377
+  },
+  {
+    "text": " ספרות",
+    "startMs": 202060,
+    "endMs": 202500,
+    "timestampMs": 202280,
+    "confidence": 0.9992
+  },
+  {
+    "text": " שצריך",
+    "startMs": 202500,
+    "endMs": 202940,
+    "timestampMs": 202720,
+    "confidence": 0.9071
+  },
+  {
+    "text": " להגיד",
+    "startMs": 202940,
+    "endMs": 203180,
+    "timestampMs": 203060,
+    "confidence": 0.9997
+  },
+  {
+    "text": " בקול",
+    "startMs": 203180,
+    "endMs": 203540,
+    "timestampMs": 203360,
+    "confidence": 0.9919
+  },
+  {
+    "text": " רם,",
+    "startMs": 203540,
+    "endMs": 203780,
+    "timestampMs": 203660,
+    "confidence": 0.9977
+  },
+  {
+    "text": " בדיוק",
+    "startMs": 203780,
+    "endMs": 204300,
+    "timestampMs": 204040,
+    "confidence": 0.9928
+  },
+  {
+    "text": " כמו",
+    "startMs": 204300,
+    "endMs": 204500,
+    "timestampMs": 204400,
+    "confidence": 0.9999
+  },
+  {
+    "text": " התנאי",
+    "startMs": 204500,
+    "endMs": 204720,
+    "timestampMs": 204610,
+    "confidence": 0.9992
+  },
+  {
+    "text": " הקשה,",
+    "startMs": 204720,
+    "endMs": 205000,
+    "timestampMs": 204860,
+    "confidence": 0.999
+  },
+  {
+    "text": " אבל",
+    "startMs": 205600,
+    "endMs": 205920,
+    "timestampMs": 205760,
+    "confidence": 0.9994
+  },
+  {
+    "text": " זה",
+    "startMs": 205920,
+    "endMs": 206480,
+    "timestampMs": 206200,
+    "confidence": 0.9803
+  },
+  {
+    "text": " מידע",
+    "startMs": 206480,
+    "endMs": 206780,
+    "timestampMs": 206630,
+    "confidence": 0.9996
+  },
+  {
+    "text": " שכבר",
+    "startMs": 206780,
+    "endMs": 207080,
+    "timestampMs": 206930,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שמור",
+    "startMs": 207080,
+    "endMs": 207420,
+    "timestampMs": 207250,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בזיכרון",
+    "startMs": 207420,
+    "endMs": 207840,
+    "timestampMs": 207630,
+    "confidence": 0.9986
+  },
+  {
+    "text": " לטווח",
+    "startMs": 207840,
+    "endMs": 208140,
+    "timestampMs": 207990,
+    "confidence": 0.9996
+  },
+  {
+    "text": " ארוך.",
+    "startMs": 208140,
+    "endMs": 208400,
+    "timestampMs": 208270,
+    "confidence": 0.9983
+  },
+  {
+    "text": " הוא",
+    "startMs": 208540,
+    "endMs": 209000,
+    "timestampMs": 208770,
+    "confidence": 0.9983
+  },
+  {
+    "text": " לא",
+    "startMs": 209000,
+    "endMs": 209120,
+    "timestampMs": 209060,
+    "confidence": 1
+  },
+  {
+    "text": " גוזל",
+    "startMs": 209120,
+    "endMs": 209320,
+    "timestampMs": 209220,
+    "confidence": 0.9995
+  },
+  {
+    "text": " משאבים",
+    "startMs": 209320,
+    "endMs": 209780,
+    "timestampMs": 209550,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מזיכרון",
+    "startMs": 209780,
+    "endMs": 210220,
+    "timestampMs": 210000,
+    "confidence": 0.9987
+  },
+  {
+    "text": " העבודה.",
+    "startMs": 210220,
+    "endMs": 210540,
+    "timestampMs": 210380,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ככה",
+    "startMs": 211190,
+    "endMs": 211570,
+    "timestampMs": 211380,
+    "confidence": 0.9989
+  },
+  {
+    "text": " הם",
+    "startMs": 211570,
+    "endMs": 211770,
+    "timestampMs": 211670,
+    "confidence": 0.9988
+  },
+  {
+    "text": " בודדו",
+    "startMs": 211770,
+    "endMs": 212350,
+    "timestampMs": 212060,
+    "confidence": 0.9827
+  },
+  {
+    "text": " את",
+    "startMs": 212350,
+    "endMs": 212470,
+    "timestampMs": 212410,
+    "confidence": 0.9999
+  },
+  {
+    "text": " העומס",
+    "startMs": 212470,
+    "endMs": 212750,
+    "timestampMs": 212610,
+    "confidence": 0.9994
+  },
+  {
+    "text": " הקוגניטיבי",
+    "startMs": 212750,
+    "endMs": 213330,
+    "timestampMs": 213040,
+    "confidence": 0.9994
+  },
+  {
+    "text": " נטו,",
+    "startMs": 213330,
+    "endMs": 213830,
+    "timestampMs": 213580,
+    "confidence": 0.999
+  },
+  {
+    "text": " בלי",
+    "startMs": 214130,
+    "endMs": 214390,
+    "timestampMs": 214260,
+    "confidence": 0.9995
+  },
+  {
+    "text": " קשר",
+    "startMs": 214390,
+    "endMs": 214650,
+    "timestampMs": 214520,
+    "confidence": 1
+  },
+  {
+    "text": " לעצם",
+    "startMs": 214650,
+    "endMs": 214990,
+    "timestampMs": 214820,
+    "confidence": 0.9997
+  },
+  {
+    "text": " פעולת",
+    "startMs": 214990,
+    "endMs": 215290,
+    "timestampMs": 215140,
+    "confidence": 0.9994
+  },
+  {
+    "text": " הדיבור.",
+    "startMs": 215290,
+    "endMs": 215610,
+    "timestampMs": 215450,
+    "confidence": 0.9998
+  },
+  {
+    "text": " אם",
+    "startMs": 216010,
+    "endMs": 216490,
+    "timestampMs": 216250,
+    "confidence": 0.8695
+  },
+  {
+    "text": " התאוריה",
+    "startMs": 216490,
+    "endMs": 216810,
+    "timestampMs": 216650,
+    "confidence": 0.8723
+  },
+  {
+    "text": " של",
+    "startMs": 216810,
+    "endMs": 216930,
+    "timestampMs": 216870,
+    "confidence": 1
+  },
+  {
+    "text": " קוואן",
+    "startMs": 216930,
+    "endMs": 217170,
+    "timestampMs": 217050,
+    "confidence": 0.8964
+  },
+  {
+    "text": " נכונה,",
+    "startMs": 217170,
+    "endMs": 217550,
+    "timestampMs": 217360,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הביצועים",
+    "startMs": 217710,
+    "endMs": 218310,
+    "timestampMs": 218010,
+    "confidence": 0.9993
+  },
+  {
+    "text": " ירדו",
+    "startMs": 218310,
+    "endMs": 218610,
+    "timestampMs": 218460,
+    "confidence": 0.9995
+  },
+  {
+    "text": " רק",
+    "startMs": 218610,
+    "endMs": 218910,
+    "timestampMs": 218760,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בתנאי",
+    "startMs": 218910,
+    "endMs": 219230,
+    "timestampMs": 219070,
+    "confidence": 0.9999
+  },
+  {
+    "text": " של",
+    "startMs": 219230,
+    "endMs": 219390,
+    "timestampMs": 219310,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שבע",
+    "startMs": 219390,
+    "endMs": 219670,
+    "timestampMs": 219530,
+    "confidence": 0.8541
+  },
+  {
+    "text": " ספרות",
+    "startMs": 219670,
+    "endMs": 219970,
+    "timestampMs": 219820,
+    "confidence": 0.9955
+  },
+  {
+    "text": " אקראיות",
+    "startMs": 219970,
+    "endMs": 220430,
+    "timestampMs": 220200,
+    "confidence": 0.9992
+  },
+  {
+    "text": " וקשות,",
+    "startMs": 220430,
+    "endMs": 220810,
+    "timestampMs": 220620,
+    "confidence": 0.9997
+  },
+  {
+    "text": " ולא",
+    "startMs": 221150,
+    "endMs": 221530,
+    "timestampMs": 221340,
+    "confidence": 0.9953
+  },
+  {
+    "text": " כשמדקלמים",
+    "startMs": 221530,
+    "endMs": 222090,
+    "timestampMs": 221810,
+    "confidence": 0.9994
+  },
+  {
+    "text": " את",
+    "startMs": 222090,
+    "endMs": 222210,
+    "timestampMs": 222150,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מספר",
+    "startMs": 222210,
+    "endMs": 222470,
+    "timestampMs": 222340,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הטלפון.",
+    "startMs": 222470,
+    "endMs": 222850,
+    "timestampMs": 222660,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אז",
+    "startMs": 223600,
+    "endMs": 224040,
+    "timestampMs": 223820,
+    "confidence": 0.9926
+  },
+  {
+    "text": " הגענו",
+    "startMs": 224040,
+    "endMs": 224420,
+    "timestampMs": 224230,
+    "confidence": 0.9944
+  },
+  {
+    "text": " לרגע",
+    "startMs": 224420,
+    "endMs": 224740,
+    "timestampMs": 224580,
+    "confidence": 0.9996
+  },
+  {
+    "text": " האמת",
+    "startMs": 224740,
+    "endMs": 225020,
+    "timestampMs": 224880,
+    "confidence": 0.9995
+  },
+  {
+    "text": " בתוצאות.",
+    "startMs": 225020,
+    "endMs": 225480,
+    "timestampMs": 225250,
+    "confidence": 0.9989
+  },
+  {
+    "text": " מה",
+    "startMs": 225640,
+    "endMs": 226100,
+    "timestampMs": 225870,
+    "confidence": 0.9994
+  },
+  {
+    "text": " קרה",
+    "startMs": 226100,
+    "endMs": 226340,
+    "timestampMs": 226220,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כשהמוח",
+    "startMs": 226340,
+    "endMs": 226880,
+    "timestampMs": 226610,
+    "confidence": 0.9993
+  },
+  {
+    "text": " של",
+    "startMs": 226880,
+    "endMs": 227020,
+    "timestampMs": 226950,
+    "confidence": 1
+  },
+  {
+    "text": " המשתתפים",
+    "startMs": 227020,
+    "endMs": 227500,
+    "timestampMs": 227260,
+    "confidence": 0.9997
+  },
+  {
+    "text": " נדחק",
+    "startMs": 227500,
+    "endMs": 227980,
+    "timestampMs": 227740,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לקצה?",
+    "startMs": 227980,
+    "endMs": 228360,
+    "timestampMs": 228170,
+    "confidence": 0.9996
+  },
+  {
+    "text": " מה",
+    "startMs": 228890,
+    "endMs": 229450,
+    "timestampMs": 229170,
+    "confidence": 0.9869
+  },
+  {
+    "text": " שבאמת",
+    "startMs": 229450,
+    "endMs": 229950,
+    "timestampMs": 229700,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מרתק",
+    "startMs": 229950,
+    "endMs": 230310,
+    "timestampMs": 230130,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בתוצאות",
+    "startMs": 230310,
+    "endMs": 230950,
+    "timestampMs": 230630,
+    "confidence": 0.9994
+  },
+  {
+    "text": " הוא",
+    "startMs": 230950,
+    "endMs": 231330,
+    "timestampMs": 231140,
+    "confidence": 0.8263
+  },
+  {
+    "text": " לא",
+    "startMs": 231330,
+    "endMs": 231570,
+    "timestampMs": 231450,
+    "confidence": 0.9991
+  },
+  {
+    "text": " רק",
+    "startMs": 231570,
+    "endMs": 231710,
+    "timestampMs": 231640,
+    "confidence": 1
+  },
+  {
+    "text": " לראות",
+    "startMs": 231710,
+    "endMs": 231930,
+    "timestampMs": 231820,
+    "confidence": 0.9995
+  },
+  {
+    "text": " שקשה",
+    "startMs": 231930,
+    "endMs": 232390,
+    "timestampMs": 232160,
+    "confidence": 0.9994
+  },
+  {
+    "text": " יותר",
+    "startMs": 232390,
+    "endMs": 232570,
+    "timestampMs": 232480,
+    "confidence": 0.9999
+  },
+  {
+    "text": " עם",
+    "startMs": 232570,
+    "endMs": 232810,
+    "timestampMs": 232690,
+    "confidence": 0.999
+  },
+  {
+    "text": " שבע",
+    "startMs": 232810,
+    "endMs": 233070,
+    "timestampMs": 232940,
+    "confidence": 0.8392
+  },
+  {
+    "text": " ספרות,",
+    "startMs": 233070,
+    "endMs": 233530,
+    "timestampMs": 233300,
+    "confidence": 0.9951
+  },
+  {
+    "text": " אלא",
+    "startMs": 233850,
+    "endMs": 234270,
+    "timestampMs": 234060,
+    "confidence": 0.9993
+  },
+  {
+    "text": " ההבחנה",
+    "startMs": 234270,
+    "endMs": 234810,
+    "timestampMs": 234540,
+    "confidence": 0.8914
+  },
+  {
+    "text": " הדקה",
+    "startMs": 234810,
+    "endMs": 235210,
+    "timestampMs": 235010,
+    "confidence": 0.9839
+  },
+  {
+    "text": " שהחוקרים",
+    "startMs": 235210,
+    "endMs": 235710,
+    "timestampMs": 235460,
+    "confidence": 0.9997
+  },
+  {
+    "text": " עשו.",
+    "startMs": 235710,
+    "endMs": 235970,
+    "timestampMs": 235840,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הביצועים",
+    "startMs": 236560,
+    "endMs": 237100,
+    "timestampMs": 236830,
+    "confidence": 0.9995
+  },
+  {
+    "text": " במטלה",
+    "startMs": 237100,
+    "endMs": 237460,
+    "timestampMs": 237280,
+    "confidence": 0.9996
+  },
+  {
+    "text": " החזותית",
+    "startMs": 237460,
+    "endMs": 237920,
+    "timestampMs": 237690,
+    "confidence": 0.9995
+  },
+  {
+    "text": " כמעט",
+    "startMs": 237920,
+    "endMs": 238540,
+    "timestampMs": 238230,
+    "confidence": 0.9991
+  },
+  {
+    "text": " ולא",
+    "startMs": 238540,
+    "endMs": 238740,
+    "timestampMs": 238640,
+    "confidence": 0.9917
+  },
+  {
+    "text": " נפגעו",
+    "startMs": 238740,
+    "endMs": 239160,
+    "timestampMs": 238950,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כששיננו",
+    "startMs": 239160,
+    "endMs": 239740,
+    "timestampMs": 239450,
+    "confidence": 0.9967
+  },
+  {
+    "text": " שתי",
+    "startMs": 239740,
+    "endMs": 240020,
+    "timestampMs": 239880,
+    "confidence": 0.9973
+  },
+  {
+    "text": " ספרות",
+    "startMs": 240020,
+    "endMs": 240480,
+    "timestampMs": 240250,
+    "confidence": 0.9995
+  },
+  {
+    "text": " או",
+    "startMs": 240480,
+    "endMs": 240640,
+    "timestampMs": 240560,
+    "confidence": 0.9912
+  },
+  {
+    "text": " את",
+    "startMs": 240640,
+    "endMs": 240780,
+    "timestampMs": 240710,
+    "confidence": 0.9997
+  },
+  {
+    "text": " מספר",
+    "startMs": 240780,
+    "endMs": 241020,
+    "timestampMs": 240900,
+    "confidence": 0.9822
+  },
+  {
+    "text": " הטלפון.",
+    "startMs": 241020,
+    "endMs": 241480,
+    "timestampMs": 241250,
+    "confidence": 0.9995
+  },
+  {
+    "text": " אבל",
+    "startMs": 241780,
+    "endMs": 242380,
+    "timestampMs": 242080,
+    "confidence": 0.9984
+  },
+  {
+    "text": " תסתכלו",
+    "startMs": 242380,
+    "endMs": 243040,
+    "timestampMs": 242710,
+    "confidence": 0.9894
+  },
+  {
+    "text": " על",
+    "startMs": 243040,
+    "endMs": 243120,
+    "timestampMs": 243080,
+    "confidence": 0.9999
+  },
+  {
+    "text": " התחתית.",
+    "startMs": 243120,
+    "endMs": 243440,
+    "timestampMs": 243280,
+    "confidence": 0.9997
+  },
+  {
+    "text": " הזיכרון",
+    "startMs": 244030,
+    "endMs": 244730,
+    "timestampMs": 244380,
+    "confidence": 0.9996
+  },
+  {
+    "text": " החזותי",
+    "startMs": 244730,
+    "endMs": 245210,
+    "timestampMs": 244970,
+    "confidence": 0.9994
+  },
+  {
+    "text": " קרס",
+    "startMs": 245210,
+    "endMs": 245810,
+    "timestampMs": 245510,
+    "confidence": 0.9998
+  },
+  {
+    "text": " בצורה",
+    "startMs": 245810,
+    "endMs": 246170,
+    "timestampMs": 245990,
+    "confidence": 0.9999
+  },
+  {
+    "text": " חמורה",
+    "startMs": 246170,
+    "endMs": 246630,
+    "timestampMs": 246400,
+    "confidence": 0.9999
+  },
+  {
+    "text": " באמת",
+    "startMs": 246630,
+    "endMs": 247010,
+    "timestampMs": 246820,
+    "confidence": 0.9998
+  },
+  {
+    "text": " רק",
+    "startMs": 247010,
+    "endMs": 247370,
+    "timestampMs": 247190,
+    "confidence": 0.9701
+  },
+  {
+    "text": " במקרה",
+    "startMs": 247370,
+    "endMs": 247870,
+    "timestampMs": 247620,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אחד",
+    "startMs": 247870,
+    "endMs": 248190,
+    "timestampMs": 248030,
+    "confidence": 0.9998
+  },
+  {
+    "text": " ספציפי,",
+    "startMs": 248190,
+    "endMs": 248750,
+    "timestampMs": 248470,
+    "confidence": 0.9998
+  },
+  {
+    "text": " כשהמשתתף",
+    "startMs": 249210,
+    "endMs": 249790,
+    "timestampMs": 249500,
+    "confidence": 0.9992
+  },
+  {
+    "text": " לא",
+    "startMs": 249790,
+    "endMs": 250150,
+    "timestampMs": 249970,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הצליח",
+    "startMs": 250150,
+    "endMs": 250470,
+    "timestampMs": 250310,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לזכור",
+    "startMs": 250470,
+    "endMs": 250790,
+    "timestampMs": 250630,
+    "confidence": 0.9999
+  },
+  {
+    "text": " נכונה",
+    "startMs": 250790,
+    "endMs": 251130,
+    "timestampMs": 250960,
+    "confidence": 0.9999
+  },
+  {
+    "text": " את",
+    "startMs": 251130,
+    "endMs": 251250,
+    "timestampMs": 251190,
+    "confidence": 1
+  },
+  {
+    "text": " שבע",
+    "startMs": 251250,
+    "endMs": 251450,
+    "timestampMs": 251350,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הספרות.",
+    "startMs": 251450,
+    "endMs": 251890,
+    "timestampMs": 251670,
+    "confidence": 0.9981
+  },
+  {
+    "text": " כלומר,",
+    "startMs": 252290,
+    "endMs": 252830,
+    "timestampMs": 252560,
+    "confidence": 0.9996
+  },
+  {
+    "text": " רק",
+    "startMs": 252990,
+    "endMs": 253370,
+    "timestampMs": 253180,
+    "confidence": 0.9998
+  },
+  {
+    "text": " כשהעומס",
+    "startMs": 253370,
+    "endMs": 253790,
+    "timestampMs": 253580,
+    "confidence": 0.9079
+  },
+  {
+    "text": " המילולי",
+    "startMs": 253790,
+    "endMs": 254230,
+    "timestampMs": 254010,
+    "confidence": 0.9998
+  },
+  {
+    "text": " בפועל",
+    "startMs": 254230,
+    "endMs": 254770,
+    "timestampMs": 254500,
+    "confidence": 0.9996
+  },
+  {
+    "text": " הכריע",
+    "startMs": 254770,
+    "endMs": 255270,
+    "timestampMs": 255020,
+    "confidence": 0.9961
+  },
+  {
+    "text": " את",
+    "startMs": 255270,
+    "endMs": 255390,
+    "timestampMs": 255330,
+    "confidence": 0.9324
+  },
+  {
+    "text": " המערכת.",
+    "startMs": 255390,
+    "endMs": 255870,
+    "timestampMs": 255630,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הפער",
+    "startMs": 256550,
+    "endMs": 257050,
+    "timestampMs": 256800,
+    "confidence": 0.9993
+  },
+  {
+    "text": " הזה",
+    "startMs": 257050,
+    "endMs": 257210,
+    "timestampMs": 257130,
+    "confidence": 0.9995
+  },
+  {
+    "text": " הוא",
+    "startMs": 257210,
+    "endMs": 257330,
+    "timestampMs": 257270,
+    "confidence": 0.9997
+  },
+  {
+    "text": " קריטי.",
+    "startMs": 257330,
+    "endMs": 257650,
+    "timestampMs": 257490,
+    "confidence": 1
+  },
+  {
+    "text": " מורי",
+    "startMs": 258070,
+    "endMs": 258390,
+    "timestampMs": 258230,
+    "confidence": 0.97
+  },
+  {
+    "text": " וקוואן",
+    "startMs": 258390,
+    "endMs": 258770,
+    "timestampMs": 258580,
+    "confidence": 0.9994
+  },
+  {
+    "text": " מראים",
+    "startMs": 258770,
+    "endMs": 259030,
+    "timestampMs": 258900,
+    "confidence": 0.9997
+  },
+  {
+    "text": " לנו",
+    "startMs": 259030,
+    "endMs": 259190,
+    "timestampMs": 259110,
+    "confidence": 1
+  },
+  {
+    "text": " פה",
+    "startMs": 259190,
+    "endMs": 259330,
+    "timestampMs": 259260,
+    "confidence": 0.9998
+  },
+  {
+    "text": " בעצם",
+    "startMs": 259330,
+    "endMs": 259690,
+    "timestampMs": 259510,
+    "confidence": 0.999
+  },
+  {
+    "text": " קו-וריאציה,",
+    "startMs": 259690,
+    "endMs": 260550,
+    "timestampMs": 260120,
+    "confidence": 0.9354
+  },
+  {
+    "text": " השתנות",
+    "startMs": 260650,
+    "endMs": 261090,
+    "timestampMs": 260870,
+    "confidence": 0.9992
+  },
+  {
+    "text": " משותפת.",
+    "startMs": 261090,
+    "endMs": 261650,
+    "timestampMs": 261370,
+    "confidence": 0.9999
+  },
+  {
+    "text": " זה",
+    "startMs": 261830,
+    "endMs": 262270,
+    "timestampMs": 262050,
+    "confidence": 0.9989
+  },
+  {
+    "text": " מוכיח",
+    "startMs": 262270,
+    "endMs": 262530,
+    "timestampMs": 262400,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שלא",
+    "startMs": 262530,
+    "endMs": 262790,
+    "timestampMs": 262660,
+    "confidence": 0.9997
+  },
+  {
+    "text": " מדובר",
+    "startMs": 262790,
+    "endMs": 263090,
+    "timestampMs": 262940,
+    "confidence": 1
+  },
+  {
+    "text": " סתם",
+    "startMs": 263090,
+    "endMs": 263310,
+    "timestampMs": 263200,
+    "confidence": 0.9997
+  },
+  {
+    "text": " באיזה",
+    "startMs": 263310,
+    "endMs": 263630,
+    "timestampMs": 263470,
+    "confidence": 0.9998
+  },
+  {
+    "text": " trade-off",
+    "startMs": 263630,
+    "endMs": 264170,
+    "timestampMs": 263900,
+    "confidence": 0.7767
+  },
+  {
+    "text": " פשוט,",
+    "startMs": 264170,
+    "endMs": 264530,
+    "timestampMs": 264350,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שבו",
+    "startMs": 264550,
+    "endMs": 264990,
+    "timestampMs": 264770,
+    "confidence": 0.9999
+  },
+  {
+    "text": " משתתף",
+    "startMs": 264990,
+    "endMs": 265430,
+    "timestampMs": 265210,
+    "confidence": 0.9888
+  },
+  {
+    "text": " אומר,",
+    "startMs": 265430,
+    "endMs": 265630,
+    "timestampMs": 265530,
+    "confidence": 0.9884
+  },
+  {
+    "text": " טוב,",
+    "startMs": 265870,
+    "endMs": 266150,
+    "timestampMs": 266010,
+    "confidence": 0.8011
+  },
+  {
+    "text": " אני",
+    "startMs": 266230,
+    "endMs": 266330,
+    "timestampMs": 266280,
+    "confidence": 0.9995
+  },
+  {
+    "text": " אזרוק",
+    "startMs": 266330,
+    "endMs": 266650,
+    "timestampMs": 266490,
+    "confidence": 0.9988
+  },
+  {
+    "text": " את",
+    "startMs": 266650,
+    "endMs": 266750,
+    "timestampMs": 266700,
+    "confidence": 1
+  },
+  {
+    "text": " המטלה",
+    "startMs": 266750,
+    "endMs": 267050,
+    "timestampMs": 266900,
+    "confidence": 0.9995
+  },
+  {
+    "text": " המילולית",
+    "startMs": 267050,
+    "endMs": 267510,
+    "timestampMs": 267280,
+    "confidence": 0.9997
+  },
+  {
+    "text": " ואתרכז",
+    "startMs": 267510,
+    "endMs": 268030,
+    "timestampMs": 267770,
+    "confidence": 0.9752
+  },
+  {
+    "text": " בה",
+    "startMs": 268030,
+    "endMs": 268150,
+    "timestampMs": 268090,
+    "confidence": 0.6516
+  },
+  {
+    "text": " חזותית.",
+    "startMs": 268150,
+    "endMs": 268550,
+    "timestampMs": 268350,
+    "confidence": 0.9995
+  },
+  {
+    "text": " ממש",
+    "startMs": 268690,
+    "endMs": 269290,
+    "timestampMs": 268990,
+    "confidence": 0.9988
+  },
+  {
+    "text": " לא.",
+    "startMs": 269290,
+    "endMs": 269410,
+    "timestampMs": 269350,
+    "confidence": 0.9999
+  },
+  {
+    "text": " טעויות",
+    "startMs": 269590,
+    "endMs": 270210,
+    "timestampMs": 269900,
+    "confidence": 0.9996
+  },
+  {
+    "text": " בשתי",
+    "startMs": 270210,
+    "endMs": 270530,
+    "timestampMs": 270370,
+    "confidence": 0.9998
+  },
+  {
+    "text": " המטלות",
+    "startMs": 270530,
+    "endMs": 270930,
+    "timestampMs": 270730,
+    "confidence": 0.9999
+  },
+  {
+    "text": " נטו",
+    "startMs": 270930,
+    "endMs": 271290,
+    "timestampMs": 271110,
+    "confidence": 0.9888
+  },
+  {
+    "text": " להתרחש",
+    "startMs": 271290,
+    "endMs": 271810,
+    "timestampMs": 271550,
+    "confidence": 0.9986
+  },
+  {
+    "text": " יחד.",
+    "startMs": 271810,
+    "endMs": 272290,
+    "timestampMs": 272050,
+    "confidence": 0.9996
+  },
+  {
+    "text": " עבור",
+    "startMs": 272530,
+    "endMs": 273130,
+    "timestampMs": 272830,
+    "confidence": 0.9996
+  },
+  {
+    "text": " החוקרים,",
+    "startMs": 273130,
+    "endMs": 273550,
+    "timestampMs": 273340,
+    "confidence": 0.9998
+  },
+  {
+    "text": " זו",
+    "startMs": 273590,
+    "endMs": 274050,
+    "timestampMs": 273820,
+    "confidence": 0.9488
+  },
+  {
+    "text": " האקדח",
+    "startMs": 274050,
+    "endMs": 274430,
+    "timestampMs": 274240,
+    "confidence": 0.9909
+  },
+  {
+    "text": " המעשן.",
+    "startMs": 274430,
+    "endMs": 274850,
+    "timestampMs": 274640,
+    "confidence": 0.9986
+  },
+  {
+    "text": " הוכחה",
+    "startMs": 275230,
+    "endMs": 275750,
+    "timestampMs": 275490,
+    "confidence": 0.9994
+  },
+  {
+    "text": " חותכת",
+    "startMs": 275750,
+    "endMs": 276210,
+    "timestampMs": 275980,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שיש",
+    "startMs": 276210,
+    "endMs": 276510,
+    "timestampMs": 276360,
+    "confidence": 0.998
+  },
+  {
+    "text": " פה",
+    "startMs": 276510,
+    "endMs": 276630,
+    "timestampMs": 276570,
+    "confidence": 0.9997
+  },
+  {
+    "text": " מגבלת",
+    "startMs": 276630,
+    "endMs": 277030,
+    "timestampMs": 276830,
+    "confidence": 0.9999
+  },
+  {
+    "text": " משאב",
+    "startMs": 277030,
+    "endMs": 277370,
+    "timestampMs": 277200,
+    "confidence": 0.9994
+  },
+  {
+    "text": " מרכזי",
+    "startMs": 277370,
+    "endMs": 277790,
+    "timestampMs": 277580,
+    "confidence": 0.9994
+  },
+  {
+    "text": " משותף.",
+    "startMs": 277790,
+    "endMs": 278230,
+    "timestampMs": 278010,
+    "confidence": 0.9998
+  },
+  {
+    "text": " כשהוא",
+    "startMs": 278490,
+    "endMs": 278970,
+    "timestampMs": 278730,
+    "confidence": 0.9999
+  },
+  {
+    "text": " קורס,",
+    "startMs": 278970,
+    "endMs": 279330,
+    "timestampMs": 279150,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הוא",
+    "startMs": 279470,
+    "endMs": 279570,
+    "timestampMs": 279520,
+    "confidence": 0.9999
+  },
+  {
+    "text": " פשוט",
+    "startMs": 279570,
+    "endMs": 279750,
+    "timestampMs": 279660,
+    "confidence": 1
+  },
+  {
+    "text": " מושך",
+    "startMs": 279750,
+    "endMs": 280130,
+    "timestampMs": 279940,
+    "confidence": 0.9998
+  },
+  {
+    "text": " למטה",
+    "startMs": 280130,
+    "endMs": 280530,
+    "timestampMs": 280330,
+    "confidence": 0.9999
+  },
+  {
+    "text": " גם",
+    "startMs": 280530,
+    "endMs": 280810,
+    "timestampMs": 280670,
+    "confidence": 0.965
+  },
+  {
+    "text": " את",
+    "startMs": 280810,
+    "endMs": 280950,
+    "timestampMs": 280880,
+    "confidence": 1
+  },
+  {
+    "text": " השמיעה",
+    "startMs": 280950,
+    "endMs": 281350,
+    "timestampMs": 281150,
+    "confidence": 0.9999
+  },
+  {
+    "text": " וגם",
+    "startMs": 281350,
+    "endMs": 281910,
+    "timestampMs": 281630,
+    "confidence": 0.9895
+  },
+  {
+    "text": " את",
+    "startMs": 281910,
+    "endMs": 282030,
+    "timestampMs": 281970,
+    "confidence": 1
+  },
+  {
+    "text": " הראייה.",
+    "startMs": 282030,
+    "endMs": 282350,
+    "timestampMs": 282190,
+    "confidence": 0.9953
+  },
+  {
+    "text": " אוקיי,",
+    "startMs": 283090,
+    "endMs": 283550,
+    "timestampMs": 283320,
+    "confidence": 0.9956
+  },
+  {
+    "text": " הכל",
+    "startMs": 283550,
+    "endMs": 283970,
+    "timestampMs": 283760,
+    "confidence": 0.8729
+  },
+  {
+    "text": " נשמע",
+    "startMs": 283970,
+    "endMs": 284230,
+    "timestampMs": 284100,
+    "confidence": 0.9997
+  },
+  {
+    "text": " מאוד",
+    "startMs": 284230,
+    "endMs": 284430,
+    "timestampMs": 284330,
+    "confidence": 0.9988
+  },
+  {
+    "text": " הגיוני",
+    "startMs": 284430,
+    "endMs": 284850,
+    "timestampMs": 284640,
+    "confidence": 0.9997
+  },
+  {
+    "text": " ומשכנע,",
+    "startMs": 284850,
+    "endMs": 285550,
+    "timestampMs": 285200,
+    "confidence": 0.9957
+  },
+  {
+    "text": " נכון?",
+    "startMs": 285630,
+    "endMs": 285850,
+    "timestampMs": 285740,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אבל",
+    "startMs": 286230,
+    "endMs": 286650,
+    "timestampMs": 286440,
+    "confidence": 0.9992
+  },
+  {
+    "text": " אנחנו,",
+    "startMs": 286650,
+    "endMs": 287010,
+    "timestampMs": 286830,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כסטודנטים",
+    "startMs": 287090,
+    "endMs": 287670,
+    "timestampMs": 287380,
+    "confidence": 0.9998
+  },
+  {
+    "text": " לתואר",
+    "startMs": 287670,
+    "endMs": 287950,
+    "timestampMs": 287810,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שני,",
+    "startMs": 287950,
+    "endMs": 288170,
+    "timestampMs": 288060,
+    "confidence": 0.9994
+  },
+  {
+    "text": " לא",
+    "startMs": 288370,
+    "endMs": 288590,
+    "timestampMs": 288480,
+    "confidence": 0.9995
+  },
+  {
+    "text": " עוצרים",
+    "startMs": 288590,
+    "endMs": 288830,
+    "timestampMs": 288710,
+    "confidence": 0.9965
+  },
+  {
+    "text": " כאן.",
+    "startMs": 288830,
+    "endMs": 289030,
+    "timestampMs": 288930,
+    "confidence": 0.9997
+  },
+  {
+    "text": " הגיע",
+    "startMs": 289270,
+    "endMs": 289630,
+    "timestampMs": 289450,
+    "confidence": 0.9979
+  },
+  {
+    "text": " הזמן",
+    "startMs": 289630,
+    "endMs": 289870,
+    "timestampMs": 289750,
+    "confidence": 0.9992
+  },
+  {
+    "text": " לניתוח",
+    "startMs": 289870,
+    "endMs": 290310,
+    "timestampMs": 290090,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ביקורתי.",
+    "startMs": 290310,
+    "endMs": 290750,
+    "timestampMs": 290530,
+    "confidence": 0.9998
+  },
+  {
+    "text": " האם",
+    "startMs": 291010,
+    "endMs": 291490,
+    "timestampMs": 291250,
+    "confidence": 0.9998
+  },
+  {
+    "text": " האופרציונליזציה",
+    "startMs": 291490,
+    "endMs": 292470,
+    "timestampMs": 291980,
+    "confidence": 0.9993
+  },
+  {
+    "text": " והראיות",
+    "startMs": 292470,
+    "endMs": 293070,
+    "timestampMs": 292770,
+    "confidence": 0.9969
+  },
+  {
+    "text": " באמת,",
+    "startMs": 293070,
+    "endMs": 293690,
+    "timestampMs": 293380,
+    "confidence": 0.9957
+  },
+  {
+    "text": " אבל",
+    "startMs": 293690,
+    "endMs": 294070,
+    "timestampMs": 293880,
+    "confidence": 0.9994
+  },
+  {
+    "text": " באמת,",
+    "startMs": 294070,
+    "endMs": 294690,
+    "timestampMs": 294380,
+    "confidence": 0.9989
+  },
+  {
+    "text": " מצדיקות",
+    "startMs": 294830,
+    "endMs": 295270,
+    "timestampMs": 295050,
+    "confidence": 0.999
+  },
+  {
+    "text": " מסקנה",
+    "startMs": 295270,
+    "endMs": 295650,
+    "timestampMs": 295460,
+    "confidence": 0.9998
+  },
+  {
+    "text": " כל",
+    "startMs": 295650,
+    "endMs": 295890,
+    "timestampMs": 295770,
+    "confidence": 0.9998
+  },
+  {
+    "text": " כך",
+    "startMs": 295890,
+    "endMs": 296130,
+    "timestampMs": 296010,
+    "confidence": 0.9963
+  },
+  {
+    "text": " חד",
+    "startMs": 296130,
+    "endMs": 296290,
+    "timestampMs": 296210,
+    "confidence": 0.9996
+  },
+  {
+    "text": " משמעית?",
+    "startMs": 296290,
+    "endMs": 296670,
+    "timestampMs": 296480,
+    "confidence": 0.9433
+  },
+  {
+    "text": " בואו",
+    "startMs": 297300,
+    "endMs": 297880,
+    "timestampMs": 297590,
+    "confidence": 0.9983
+  },
+  {
+    "text": " נשתמש",
+    "startMs": 297880,
+    "endMs": 298240,
+    "timestampMs": 298060,
+    "confidence": 0.9997
+  },
+  {
+    "text": " בנשק",
+    "startMs": 298240,
+    "endMs": 298720,
+    "timestampMs": 298480,
+    "confidence": 0.9999
+  },
+  {
+    "text": " של",
+    "startMs": 298720,
+    "endMs": 298880,
+    "timestampMs": 298800,
+    "confidence": 0.9997
+  },
+  {
+    "text": " החוקרים",
+    "startMs": 298880,
+    "endMs": 299260,
+    "timestampMs": 299070,
+    "confidence": 0.9998
+  },
+  {
+    "text": " נגדם.",
+    "startMs": 299260,
+    "endMs": 299640,
+    "timestampMs": 299450,
+    "confidence": 0.9942
+  },
+  {
+    "text": " נלסון",
+    "startMs": 300050,
+    "endMs": 300610,
+    "timestampMs": 300330,
+    "confidence": 0.9994
+  },
+  {
+    "text": " קוואן",
+    "startMs": 300610,
+    "endMs": 300930,
+    "timestampMs": 300770,
+    "confidence": 0.9728
+  },
+  {
+    "text": " פיתח",
+    "startMs": 300930,
+    "endMs": 301330,
+    "timestampMs": 301130,
+    "confidence": 0.9968
+  },
+  {
+    "text": " בעברו",
+    "startMs": 301330,
+    "endMs": 301710,
+    "timestampMs": 301520,
+    "confidence": 0.9919
+  },
+  {
+    "text": " נוסחה",
+    "startMs": 301710,
+    "endMs": 301990,
+    "timestampMs": 301850,
+    "confidence": 0.9996
+  },
+  {
+    "text": " מתמטית",
+    "startMs": 301990,
+    "endMs": 302490,
+    "timestampMs": 302240,
+    "confidence": 0.9991
+  },
+  {
+    "text": " סופר",
+    "startMs": 302490,
+    "endMs": 302950,
+    "timestampMs": 302720,
+    "confidence": 0.9945
+  },
+  {
+    "text": " מוכרת",
+    "startMs": 302950,
+    "endMs": 303310,
+    "timestampMs": 303130,
+    "confidence": 0.9934
+  },
+  {
+    "text": " שנקראת",
+    "startMs": 303310,
+    "endMs": 303750,
+    "timestampMs": 303530,
+    "confidence": 0.977
+  },
+  {
+    "text": " Cowan's",
+    "startMs": 303750,
+    "endMs": 304210,
+    "timestampMs": 303980,
+    "confidence": 0.4341
+  },
+  {
+    "text": " K.",
+    "startMs": 304210,
+    "endMs": 304330,
+    "timestampMs": 304270,
+    "confidence": 0.969
+  },
+  {
+    "text": " זו",
+    "startMs": 304800,
+    "endMs": 305100,
+    "timestampMs": 304950,
+    "confidence": 0.9975
+  },
+  {
+    "text": " נוסחה",
+    "startMs": 305100,
+    "endMs": 305440,
+    "timestampMs": 305270,
+    "confidence": 0.9991
+  },
+  {
+    "text": " שמעריכה",
+    "startMs": 305440,
+    "endMs": 305960,
+    "timestampMs": 305700,
+    "confidence": 0.9449
+  },
+  {
+    "text": " כמה",
+    "startMs": 305960,
+    "endMs": 306360,
+    "timestampMs": 306160,
+    "confidence": 0.9999
+  },
+  {
+    "text": " פריטים",
+    "startMs": 306360,
+    "endMs": 306680,
+    "timestampMs": 306520,
+    "confidence": 0.9878
+  },
+  {
+    "text": " בדיוק",
+    "startMs": 306680,
+    "endMs": 307120,
+    "timestampMs": 306900,
+    "confidence": 0.9999
+  },
+  {
+    "text": " נשמרו",
+    "startMs": 307120,
+    "endMs": 307660,
+    "timestampMs": 307390,
+    "confidence": 0.9995
+  },
+  {
+    "text": " בזיכרון",
+    "startMs": 307660,
+    "endMs": 308020,
+    "timestampMs": 307840,
+    "confidence": 0.9993
+  },
+  {
+    "text": " החזותי.",
+    "startMs": 308020,
+    "endMs": 308400,
+    "timestampMs": 308210,
+    "confidence": 0.9985
+  },
+  {
+    "text": " ממש",
+    "startMs": 308540,
+    "endMs": 309040,
+    "timestampMs": 308790,
+    "confidence": 0.9998
+  },
+  {
+    "text": " ברמת",
+    "startMs": 309040,
+    "endMs": 309440,
+    "timestampMs": 309240,
+    "confidence": 0.9997
+  },
+  {
+    "text": " המספר.",
+    "startMs": 309440,
+    "endMs": 309800,
+    "timestampMs": 309620,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אם",
+    "startMs": 310320,
+    "endMs": 310680,
+    "timestampMs": 310500,
+    "confidence": 0.9787
+  },
+  {
+    "text": " ניקח",
+    "startMs": 310680,
+    "endMs": 310920,
+    "timestampMs": 310800,
+    "confidence": 0.9998
+  },
+  {
+    "text": " את",
+    "startMs": 310920,
+    "endMs": 311020,
+    "timestampMs": 310970,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הנוסחה",
+    "startMs": 311020,
+    "endMs": 311380,
+    "timestampMs": 311200,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הזו",
+    "startMs": 311380,
+    "endMs": 311600,
+    "timestampMs": 311490,
+    "confidence": 0.9972
+  },
+  {
+    "text": " ונפעיל",
+    "startMs": 311600,
+    "endMs": 312100,
+    "timestampMs": 311850,
+    "confidence": 0.9777
+  },
+  {
+    "text": " אותה",
+    "startMs": 312100,
+    "endMs": 312340,
+    "timestampMs": 312220,
+    "confidence": 0.9999
+  },
+  {
+    "text": " על",
+    "startMs": 312340,
+    "endMs": 312520,
+    "timestampMs": 312430,
+    "confidence": 0.9982
+  },
+  {
+    "text": " התוצאות",
+    "startMs": 312520,
+    "endMs": 312880,
+    "timestampMs": 312700,
+    "confidence": 0.9998
+  },
+  {
+    "text": " של",
+    "startMs": 312880,
+    "endMs": 312980,
+    "timestampMs": 312930,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הניסוי",
+    "startMs": 312980,
+    "endMs": 313340,
+    "timestampMs": 313160,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הזה",
+    "startMs": 313340,
+    "endMs": 313460,
+    "timestampMs": 313400,
+    "confidence": 0.9997
+  },
+  {
+    "text": " עצמו,",
+    "startMs": 313460,
+    "endMs": 313820,
+    "timestampMs": 313640,
+    "confidence": 0.9999
+  },
+  {
+    "text": " נוכל",
+    "startMs": 313960,
+    "endMs": 314480,
+    "timestampMs": 314220,
+    "confidence": 0.9998
+  },
+  {
+    "text": " לחשב",
+    "startMs": 314480,
+    "endMs": 314800,
+    "timestampMs": 314640,
+    "confidence": 0.9998
+  },
+  {
+    "text": " בדיוק",
+    "startMs": 314800,
+    "endMs": 315200,
+    "timestampMs": 315000,
+    "confidence": 1
+  },
+  {
+    "text": " מה",
+    "startMs": 315200,
+    "endMs": 315580,
+    "timestampMs": 315390,
+    "confidence": 0.9991
+  },
+  {
+    "text": " היה",
+    "startMs": 315580,
+    "endMs": 315740,
+    "timestampMs": 315660,
+    "confidence": 0.8028
+  },
+  {
+    "text": " המחיר",
+    "startMs": 315740,
+    "endMs": 316700,
+    "timestampMs": 316220,
+    "confidence": 0.8902
+  },
+  {
+    "text": " שהזיכרון",
+    "startMs": 316700,
+    "endMs": 317400,
+    "timestampMs": 317050,
+    "confidence": 0.9986
+  },
+  {
+    "text": " החזותי",
+    "startMs": 317400,
+    "endMs": 317780,
+    "timestampMs": 317590,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שילם",
+    "startMs": 317780,
+    "endMs": 318120,
+    "timestampMs": 317950,
+    "confidence": 0.9997
+  },
+  {
+    "text": " בגלל",
+    "startMs": 318120,
+    "endMs": 318460,
+    "timestampMs": 318290,
+    "confidence": 0.9989
+  },
+  {
+    "text": " העומס",
+    "startMs": 318460,
+    "endMs": 318800,
+    "timestampMs": 318630,
+    "confidence": 0.9987
+  },
+  {
+    "text": " של",
+    "startMs": 318800,
+    "endMs": 318940,
+    "timestampMs": 318870,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שבע",
+    "startMs": 318940,
+    "endMs": 319140,
+    "timestampMs": 319040,
+    "confidence": 0.7202
+  },
+  {
+    "text": " הספרות.",
+    "startMs": 319140,
+    "endMs": 319500,
+    "timestampMs": 319320,
+    "confidence": 0.9126
+  },
+  {
+    "text": " והנה",
+    "startMs": 320170,
+    "endMs": 320590,
+    "timestampMs": 320380,
+    "confidence": 0.9979
+  },
+  {
+    "text": " המספר",
+    "startMs": 320590,
+    "endMs": 320930,
+    "timestampMs": 320760,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שמתקבל,",
+    "startMs": 320930,
+    "endMs": 321490,
+    "timestampMs": 321210,
+    "confidence": 0.9997
+  },
+  {
+    "text": " 0.8.",
+    "startMs": 321970,
+    "endMs": 323290,
+    "timestampMs": 322630,
+    "confidence": 0.9978
+  },
+  {
+    "text": " כן,",
+    "startMs": 324030,
+    "endMs": 324270,
+    "timestampMs": 324150,
+    "confidence": 0.9982
+  },
+  {
+    "text": " שמעתם",
+    "startMs": 324510,
+    "endMs": 324930,
+    "timestampMs": 324720,
+    "confidence": 0.9997
+  },
+  {
+    "text": " נכון.",
+    "startMs": 324930,
+    "endMs": 325110,
+    "timestampMs": 325020,
+    "confidence": 1
+  },
+  {
+    "text": " העומס",
+    "startMs": 325410,
+    "endMs": 326050,
+    "timestampMs": 325730,
+    "confidence": 0.9995
+  },
+  {
+    "text": " המטורף",
+    "startMs": 326050,
+    "endMs": 326570,
+    "timestampMs": 326310,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הזה",
+    "startMs": 326570,
+    "endMs": 326730,
+    "timestampMs": 326650,
+    "confidence": 1
+  },
+  {
+    "text": " של",
+    "startMs": 326730,
+    "endMs": 326970,
+    "timestampMs": 326850,
+    "confidence": 0.9991
+  },
+  {
+    "text": " שבע",
+    "startMs": 326970,
+    "endMs": 327250,
+    "timestampMs": 327110,
+    "confidence": 0.9981
+  },
+  {
+    "text": " ספרות",
+    "startMs": 327250,
+    "endMs": 327690,
+    "timestampMs": 327470,
+    "confidence": 0.9827
+  },
+  {
+    "text": " שגרם",
+    "startMs": 327690,
+    "endMs": 328230,
+    "timestampMs": 327960,
+    "confidence": 0.9249
+  },
+  {
+    "text": " למערכת",
+    "startMs": 328230,
+    "endMs": 328690,
+    "timestampMs": 328460,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לקרוס,",
+    "startMs": 328690,
+    "endMs": 329110,
+    "timestampMs": 328900,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הוביל",
+    "startMs": 329230,
+    "endMs": 329770,
+    "timestampMs": 329500,
+    "confidence": 0.9998
+  },
+  {
+    "text": " לאובדן",
+    "startMs": 329770,
+    "endMs": 330150,
+    "timestampMs": 329960,
+    "confidence": 0.9998
+  },
+  {
+    "text": " קיבולת",
+    "startMs": 330150,
+    "endMs": 330570,
+    "timestampMs": 330360,
+    "confidence": 0.9988
+  },
+  {
+    "text": " של",
+    "startMs": 330570,
+    "endMs": 330750,
+    "timestampMs": 330660,
+    "confidence": 0.9999
+  },
+  {
+    "text": " פחות",
+    "startMs": 330750,
+    "endMs": 331190,
+    "timestampMs": 330970,
+    "confidence": 1
+  },
+  {
+    "text": " מריבוע",
+    "startMs": 331190,
+    "endMs": 331770,
+    "timestampMs": 331480,
+    "confidence": 0.9994
+  },
+  {
+    "text": " חזותי",
+    "startMs": 331770,
+    "endMs": 332210,
+    "timestampMs": 331990,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אחד.",
+    "startMs": 332210,
+    "endMs": 332430,
+    "timestampMs": 332320,
+    "confidence": 0.9753
+  },
+  {
+    "text": " המערכת",
+    "startMs": 332830,
+    "endMs": 333410,
+    "timestampMs": 333120,
+    "confidence": 0.9999
+  },
+  {
+    "text": " איבדה",
+    "startMs": 333410,
+    "endMs": 333690,
+    "timestampMs": 333550,
+    "confidence": 0.9996
+  },
+  {
+    "text": " רק",
+    "startMs": 333690,
+    "endMs": 333950,
+    "timestampMs": 333820,
+    "confidence": 1
+  },
+  {
+    "text": " 0.8",
+    "startMs": 333950,
+    "endMs": 334930,
+    "timestampMs": 334440,
+    "confidence": 0.9987
+  },
+  {
+    "text": " ריבועים.",
+    "startMs": 334930,
+    "endMs": 335350,
+    "timestampMs": 335140,
+    "confidence": 0.9993
+  },
+  {
+    "text": " המציאות",
+    "startMs": 336240,
+    "endMs": 336780,
+    "timestampMs": 336510,
+    "confidence": 0.9965
+  },
+  {
+    "text": " המתמטית",
+    "startMs": 336780,
+    "endMs": 337340,
+    "timestampMs": 337060,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הזו",
+    "startMs": 337340,
+    "endMs": 337540,
+    "timestampMs": 337440,
+    "confidence": 0.9978
+  },
+  {
+    "text": " חושפת",
+    "startMs": 337540,
+    "endMs": 337980,
+    "timestampMs": 337760,
+    "confidence": 0.9993
+  },
+  {
+    "text": " פער",
+    "startMs": 337980,
+    "endMs": 338320,
+    "timestampMs": 338150,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לוגי",
+    "startMs": 338320,
+    "endMs": 338600,
+    "timestampMs": 338460,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ענק",
+    "startMs": 338600,
+    "endMs": 339060,
+    "timestampMs": 338830,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בטיעון",
+    "startMs": 339060,
+    "endMs": 339440,
+    "timestampMs": 339250,
+    "confidence": 0.9987
+  },
+  {
+    "text": " המרכזי",
+    "startMs": 339440,
+    "endMs": 339820,
+    "timestampMs": 339630,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שלהם,",
+    "startMs": 339820,
+    "endMs": 340080,
+    "timestampMs": 339950,
+    "confidence": 0.9966
+  },
+  {
+    "text": " וזו",
+    "startMs": 340420,
+    "endMs": 340760,
+    "timestampMs": 340590,
+    "confidence": 0.9976
+  },
+  {
+    "text": " בדיוק",
+    "startMs": 340760,
+    "endMs": 341080,
+    "timestampMs": 340920,
+    "confidence": 1
+  },
+  {
+    "text": " הביקורת",
+    "startMs": 341080,
+    "endMs": 341460,
+    "timestampMs": 341270,
+    "confidence": 0.9996
+  },
+  {
+    "text": " שאתם",
+    "startMs": 341460,
+    "endMs": 341740,
+    "timestampMs": 341600,
+    "confidence": 0.9999
+  },
+  {
+    "text": " צריכים",
+    "startMs": 341740,
+    "endMs": 342020,
+    "timestampMs": 341880,
+    "confidence": 0.9999
+  },
+  {
+    "text": " להביא",
+    "startMs": 342020,
+    "endMs": 342200,
+    "timestampMs": 342110,
+    "confidence": 0.9998
+  },
+  {
+    "text": " למטלה",
+    "startMs": 342200,
+    "endMs": 342600,
+    "timestampMs": 342400,
+    "confidence": 0.999
+  },
+  {
+    "text": " שלכם.",
+    "startMs": 342600,
+    "endMs": 342960,
+    "timestampMs": 342780,
+    "confidence": 0.9998
+  },
+  {
+    "text": " תחשבו",
+    "startMs": 343300,
+    "endMs": 343900,
+    "timestampMs": 343600,
+    "confidence": 0.9995
+  },
+  {
+    "text": " על",
+    "startMs": 343900,
+    "endMs": 343960,
+    "timestampMs": 343930,
+    "confidence": 1
+  },
+  {
+    "text": " זה.",
+    "startMs": 343960,
+    "endMs": 344080,
+    "timestampMs": 344020,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אם",
+    "startMs": 344590,
+    "endMs": 344930,
+    "timestampMs": 344760,
+    "confidence": 0.9957
+  },
+  {
+    "text": " הזיכרון",
+    "startMs": 344930,
+    "endMs": 345310,
+    "timestampMs": 345120,
+    "confidence": 0.9998
+  },
+  {
+    "text": " המילולי",
+    "startMs": 345310,
+    "endMs": 345750,
+    "timestampMs": 345530,
+    "confidence": 0.9999
+  },
+  {
+    "text": " והחזותי",
+    "startMs": 345750,
+    "endMs": 346350,
+    "timestampMs": 346050,
+    "confidence": 0.9992
+  },
+  {
+    "text": " חולקים",
+    "startMs": 346350,
+    "endMs": 346730,
+    "timestampMs": 346540,
+    "confidence": 0.9995
+  },
+  {
+    "text": " את",
+    "startMs": 346730,
+    "endMs": 346830,
+    "timestampMs": 346780,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אותו",
+    "startMs": 346830,
+    "endMs": 347090,
+    "timestampMs": 346960,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מכל",
+    "startMs": 347090,
+    "endMs": 347590,
+    "timestampMs": 347340,
+    "confidence": 0.9239
+  },
+  {
+    "text": " אחסון,",
+    "startMs": 347590,
+    "endMs": 348050,
+    "timestampMs": 347820,
+    "confidence": 0.8835
+  },
+  {
+    "text": " כמו",
+    "startMs": 348110,
+    "endMs": 348310,
+    "timestampMs": 348210,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שהם",
+    "startMs": 348310,
+    "endMs": 348590,
+    "timestampMs": 348450,
+    "confidence": 0.9998
+  },
+  {
+    "text": " טוענים,",
+    "startMs": 348590,
+    "endMs": 348890,
+    "timestampMs": 348740,
+    "confidence": 1
+  },
+  {
+    "text": " עומס",
+    "startMs": 349090,
+    "endMs": 349730,
+    "timestampMs": 349410,
+    "confidence": 0.9991
+  },
+  {
+    "text": " פליש",
+    "startMs": 349730,
+    "endMs": 350070,
+    "timestampMs": 349900,
+    "confidence": 0.7947
+  },
+  {
+    "text": " של",
+    "startMs": 350070,
+    "endMs": 350230,
+    "timestampMs": 350150,
+    "confidence": 0.9995
+  },
+  {
+    "text": " שבע",
+    "startMs": 350230,
+    "endMs": 350490,
+    "timestampMs": 350360,
+    "confidence": 0.8496
+  },
+  {
+    "text": " ספרות",
+    "startMs": 350490,
+    "endMs": 350830,
+    "timestampMs": 350660,
+    "confidence": 0.992
+  },
+  {
+    "text": " היה",
+    "startMs": 350830,
+    "endMs": 350990,
+    "timestampMs": 350910,
+    "confidence": 0.9935
+  },
+  {
+    "text": " צריך",
+    "startMs": 350990,
+    "endMs": 351150,
+    "timestampMs": 351070,
+    "confidence": 0.9998
+  },
+  {
+    "text": " לדחוק",
+    "startMs": 351150,
+    "endMs": 351410,
+    "timestampMs": 351280,
+    "confidence": 0.9991
+  },
+  {
+    "text": " החוצה",
+    "startMs": 351410,
+    "endMs": 351830,
+    "timestampMs": 351620,
+    "confidence": 0.9985
+  },
+  {
+    "text": " הרבה",
+    "startMs": 351830,
+    "endMs": 352290,
+    "timestampMs": 352060,
+    "confidence": 0.9993
+  },
+  {
+    "text": " הרבה",
+    "startMs": 352290,
+    "endMs": 352870,
+    "timestampMs": 352580,
+    "confidence": 0.8323
+  },
+  {
+    "text": " יותר",
+    "startMs": 352870,
+    "endMs": 353090,
+    "timestampMs": 352980,
+    "confidence": 0.9996
+  },
+  {
+    "text": " ריבועים.",
+    "startMs": 353090,
+    "endMs": 353470,
+    "timestampMs": 353280,
+    "confidence": 0.9982
+  },
+  {
+    "text": " הרי",
+    "startMs": 353710,
+    "endMs": 354330,
+    "timestampMs": 354020,
+    "confidence": 0.9996
+  },
+  {
+    "text": " אם",
+    "startMs": 354330,
+    "endMs": 354670,
+    "timestampMs": 354500,
+    "confidence": 0.8066
+  },
+  {
+    "text": " יש",
+    "startMs": 354670,
+    "endMs": 354790,
+    "timestampMs": 354730,
+    "confidence": 0.9995
+  },
+  {
+    "text": " לי",
+    "startMs": 354790,
+    "endMs": 354870,
+    "timestampMs": 354830,
+    "confidence": 0.9992
+  },
+  {
+    "text": " במשאב",
+    "startMs": 354870,
+    "endMs": 355250,
+    "timestampMs": 355060,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המרכזי",
+    "startMs": 355250,
+    "endMs": 355670,
+    "timestampMs": 355460,
+    "confidence": 0.9997
+  },
+  {
+    "text": " מקום",
+    "startMs": 355670,
+    "endMs": 356010,
+    "timestampMs": 355840,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לכמה",
+    "startMs": 356010,
+    "endMs": 356390,
+    "timestampMs": 356200,
+    "confidence": 0.9998
+  },
+  {
+    "text": " פריטים",
+    "startMs": 356390,
+    "endMs": 356710,
+    "timestampMs": 356550,
+    "confidence": 0.9993
+  },
+  {
+    "text": " בודדים,",
+    "startMs": 356710,
+    "endMs": 357070,
+    "timestampMs": 356890,
+    "confidence": 0.9997
+  },
+  {
+    "text": " איך",
+    "startMs": 357250,
+    "endMs": 357750,
+    "timestampMs": 357500,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בדיוק",
+    "startMs": 357750,
+    "endMs": 358090,
+    "timestampMs": 357920,
+    "confidence": 1
+  },
+  {
+    "text": " נכנסו",
+    "startMs": 358090,
+    "endMs": 358510,
+    "timestampMs": 358300,
+    "confidence": 1
+  },
+  {
+    "text": " לשם",
+    "startMs": 358510,
+    "endMs": 358770,
+    "timestampMs": 358640,
+    "confidence": 0.9998
+  },
+  {
+    "text": " גם",
+    "startMs": 358770,
+    "endMs": 359030,
+    "timestampMs": 358900,
+    "confidence": 0.9997
+  },
+  {
+    "text": " שבע",
+    "startMs": 359030,
+    "endMs": 359350,
+    "timestampMs": 359190,
+    "confidence": 0.9998
+  },
+  {
+    "text": " ספרות",
+    "startMs": 359350,
+    "endMs": 359770,
+    "timestampMs": 359560,
+    "confidence": 0.9997
+  },
+  {
+    "text": " וגם",
+    "startMs": 359770,
+    "endMs": 360210,
+    "timestampMs": 359990,
+    "confidence": 0.9858
+  },
+  {
+    "text": " כמעט",
+    "startMs": 360210,
+    "endMs": 360510,
+    "timestampMs": 360360,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כל",
+    "startMs": 360510,
+    "endMs": 360710,
+    "timestampMs": 360610,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הריבועים",
+    "startMs": 360710,
+    "endMs": 361070,
+    "timestampMs": 360890,
+    "confidence": 0.9998
+  },
+  {
+    "text": " החזותיים?",
+    "startMs": 361070,
+    "endMs": 361510,
+    "timestampMs": 361290,
+    "confidence": 0.9994
+  },
+  {
+    "text": " הממצא",
+    "startMs": 361850,
+    "endMs": 362450,
+    "timestampMs": 362150,
+    "confidence": 0.9994
+  },
+  {
+    "text": " הזה",
+    "startMs": 362450,
+    "endMs": 362570,
+    "timestampMs": 362510,
+    "confidence": 0.9989
+  },
+  {
+    "text": " פשוט",
+    "startMs": 362570,
+    "endMs": 362870,
+    "timestampMs": 362720,
+    "confidence": 1
+  },
+  {
+    "text": " מפרק",
+    "startMs": 362870,
+    "endMs": 363450,
+    "timestampMs": 363160,
+    "confidence": 0.9996
+  },
+  {
+    "text": " את",
+    "startMs": 363450,
+    "endMs": 363550,
+    "timestampMs": 363500,
+    "confidence": 0.9996
+  },
+  {
+    "text": " ההנחה",
+    "startMs": 363550,
+    "endMs": 363930,
+    "timestampMs": 363740,
+    "confidence": 0.9997
+  },
+  {
+    "text": " של",
+    "startMs": 363930,
+    "endMs": 364050,
+    "timestampMs": 363990,
+    "confidence": 0.9996
+  },
+  {
+    "text": " מאגר",
+    "startMs": 364050,
+    "endMs": 364410,
+    "timestampMs": 364230,
+    "confidence": 0.9994
+  },
+  {
+    "text": " אחסון",
+    "startMs": 364410,
+    "endMs": 364710,
+    "timestampMs": 364560,
+    "confidence": 0.9983
+  },
+  {
+    "text": " משותף",
+    "startMs": 364710,
+    "endMs": 365110,
+    "timestampMs": 364910,
+    "confidence": 0.9998
+  },
+  {
+    "text": " וצר.",
+    "startMs": 365110,
+    "endMs": 365490,
+    "timestampMs": 365300,
+    "confidence": 0.9943
+  },
+  {
+    "text": " וזה",
+    "startMs": 366200,
+    "endMs": 366510,
+    "timestampMs": 366355,
+    "confidence": 0.997
+  },
+  {
+    "text": " מוביל",
+    "startMs": 366510,
+    "endMs": 366750,
+    "timestampMs": 366630,
+    "confidence": 0.9994
+  },
+  {
+    "text": " אותנו",
+    "startMs": 366750,
+    "endMs": 367030,
+    "timestampMs": 366890,
+    "confidence": 1
+  },
+  {
+    "text": " להסבר",
+    "startMs": 367030,
+    "endMs": 367350,
+    "timestampMs": 367190,
+    "confidence": 0.9988
+  },
+  {
+    "text": " חלופי",
+    "startMs": 367350,
+    "endMs": 367770,
+    "timestampMs": 367560,
+    "confidence": 0.9992
+  },
+  {
+    "text": " וסביר",
+    "startMs": 367770,
+    "endMs": 368230,
+    "timestampMs": 368000,
+    "confidence": 0.9995
+  },
+  {
+    "text": " שהמחקר",
+    "startMs": 368230,
+    "endMs": 368750,
+    "timestampMs": 368490,
+    "confidence": 0.9842
+  },
+  {
+    "text": " הזה",
+    "startMs": 368750,
+    "endMs": 368910,
+    "timestampMs": 368830,
+    "confidence": 0.9989
+  },
+  {
+    "text": " לא",
+    "startMs": 368910,
+    "endMs": 369170,
+    "timestampMs": 369040,
+    "confidence": 0.9998
+  },
+  {
+    "text": " באמת",
+    "startMs": 369170,
+    "endMs": 369690,
+    "timestampMs": 369430,
+    "confidence": 1
+  },
+  {
+    "text": " מצליח",
+    "startMs": 369690,
+    "endMs": 370070,
+    "timestampMs": 369880,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לשלול.",
+    "startMs": 370070,
+    "endMs": 370390,
+    "timestampMs": 370230,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מה",
+    "startMs": 370960,
+    "endMs": 371270,
+    "timestampMs": 371115,
+    "confidence": 0.9931
+  },
+  {
+    "text": " עם",
+    "startMs": 371270,
+    "endMs": 371370,
+    "timestampMs": 371320,
+    "confidence": 0.8257
+  },
+  {
+    "text": " האחסון",
+    "startMs": 371370,
+    "endMs": 371790,
+    "timestampMs": 371580,
+    "confidence": 0.9004
+  },
+  {
+    "text": " עצמו,",
+    "startMs": 371790,
+    "endMs": 372290,
+    "timestampMs": 372040,
+    "confidence": 0.9999
+  },
+  {
+    "text": " המיכל,",
+    "startMs": 372410,
+    "endMs": 373250,
+    "timestampMs": 372830,
+    "confidence": 0.8079
+  },
+  {
+    "text": " הוא",
+    "startMs": 373410,
+    "endMs": 373710,
+    "timestampMs": 373560,
+    "confidence": 0.958
+  },
+  {
+    "text": " בכלל",
+    "startMs": 373710,
+    "endMs": 373930,
+    "timestampMs": 373820,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לא",
+    "startMs": 373930,
+    "endMs": 374010,
+    "timestampMs": 373970,
+    "confidence": 0.998
+  },
+  {
+    "text": " הבעיה.",
+    "startMs": 374010,
+    "endMs": 374350,
+    "timestampMs": 374180,
+    "confidence": 0.998
+  },
+  {
+    "text": " אולי",
+    "startMs": 374590,
+    "endMs": 375110,
+    "timestampMs": 374850,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הוא",
+    "startMs": 375110,
+    "endMs": 375210,
+    "timestampMs": 375160,
+    "confidence": 1
+  },
+  {
+    "text": " גדול",
+    "startMs": 375210,
+    "endMs": 375490,
+    "timestampMs": 375350,
+    "confidence": 1
+  },
+  {
+    "text": " מספיק,",
+    "startMs": 375490,
+    "endMs": 375830,
+    "timestampMs": 375660,
+    "confidence": 0.9999
+  },
+  {
+    "text": " כמו",
+    "startMs": 375850,
+    "endMs": 376310,
+    "timestampMs": 376080,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מושג",
+    "startMs": 376310,
+    "endMs": 376630,
+    "timestampMs": 376470,
+    "confidence": 0.9994
+  },
+  {
+    "text": " האפיסודיק",
+    "startMs": 376630,
+    "endMs": 377150,
+    "timestampMs": 376890,
+    "confidence": 0.9841
+  },
+  {
+    "text": " באפר",
+    "startMs": 377150,
+    "endMs": 377450,
+    "timestampMs": 377300,
+    "confidence": 0.9275
+  },
+  {
+    "text": " של",
+    "startMs": 377450,
+    "endMs": 377630,
+    "timestampMs": 377540,
+    "confidence": 0.998
+  },
+  {
+    "text": " בדלי.",
+    "startMs": 377630,
+    "endMs": 377910,
+    "timestampMs": 377770,
+    "confidence": 0.8918
+  },
+  {
+    "text": " אולי",
+    "startMs": 378240,
+    "endMs": 378660,
+    "timestampMs": 378450,
+    "confidence": 0.9996
+  },
+  {
+    "text": " ההפרעה",
+    "startMs": 378660,
+    "endMs": 379080,
+    "timestampMs": 378870,
+    "confidence": 0.9997
+  },
+  {
+    "text": " הזעירה",
+    "startMs": 379080,
+    "endMs": 379480,
+    "timestampMs": 379280,
+    "confidence": 0.9691
+  },
+  {
+    "text": " שראינו,",
+    "startMs": 379480,
+    "endMs": 379900,
+    "timestampMs": 379690,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אותם",
+    "startMs": 380000,
+    "endMs": 380300,
+    "timestampMs": 380150,
+    "confidence": 0.9996
+  },
+  {
+    "text": " 0.8",
+    "startMs": 380300,
+    "endMs": 381040,
+    "timestampMs": 380670,
+    "confidence": 0.9955
+  },
+  {
+    "text": " ריבועים,",
+    "startMs": 381040,
+    "endMs": 381640,
+    "timestampMs": 381340,
+    "confidence": 0.9976
+  },
+  {
+    "text": " היא",
+    "startMs": 381720,
+    "endMs": 382060,
+    "timestampMs": 381890,
+    "confidence": 0.9994
+  },
+  {
+    "text": " בסך",
+    "startMs": 382060,
+    "endMs": 382340,
+    "timestampMs": 382200,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הכל",
+    "startMs": 382340,
+    "endMs": 382540,
+    "timestampMs": 382440,
+    "confidence": 0.9837
+  },
+  {
+    "text": " צוואר",
+    "startMs": 382540,
+    "endMs": 382900,
+    "timestampMs": 382720,
+    "confidence": 0.9983
+  },
+  {
+    "text": " בקבוק",
+    "startMs": 382900,
+    "endMs": 383200,
+    "timestampMs": 383050,
+    "confidence": 0.999
+  },
+  {
+    "text": " של",
+    "startMs": 383200,
+    "endMs": 383360,
+    "timestampMs": 383280,
+    "confidence": 0.9999
+  },
+  {
+    "text": " קשב,",
+    "startMs": 383360,
+    "endMs": 383860,
+    "timestampMs": 383610,
+    "confidence": 0.9988
+  },
+  {
+    "text": " attentional",
+    "startMs": 384040,
+    "endMs": 384560,
+    "timestampMs": 384300,
+    "confidence": 0.6485
+  },
+  {
+    "text": " transfer,",
+    "startMs": 384560,
+    "endMs": 384860,
+    "timestampMs": 384710,
+    "confidence": 0.9985
+  },
+  {
+    "text": " בזמן",
+    "startMs": 385100,
+    "endMs": 385400,
+    "timestampMs": 385250,
+    "confidence": 0.9997
+  },
+  {
+    "text": " הקידוד",
+    "startMs": 385400,
+    "endMs": 385760,
+    "timestampMs": 385580,
+    "confidence": 0.9982
+  },
+  {
+    "text": " המהיר.",
+    "startMs": 385760,
+    "endMs": 386040,
+    "timestampMs": 385900,
+    "confidence": 0.998
+  },
+  {
+    "text": " כלומר,",
+    "startMs": 386540,
+    "endMs": 386840,
+    "timestampMs": 386690,
+    "confidence": 0.9997
+  },
+  {
+    "text": " כשהקשב",
+    "startMs": 386920,
+    "endMs": 387440,
+    "timestampMs": 387180,
+    "confidence": 0.9997
+  },
+  {
+    "text": " שלך",
+    "startMs": 387440,
+    "endMs": 387680,
+    "timestampMs": 387560,
+    "confidence": 0.9999
+  },
+  {
+    "text": " עסוק",
+    "startMs": 387680,
+    "endMs": 388000,
+    "timestampMs": 387840,
+    "confidence": 0.9991
+  },
+  {
+    "text": " בלשנן",
+    "startMs": 388000,
+    "endMs": 388380,
+    "timestampMs": 388190,
+    "confidence": 0.9997
+  },
+  {
+    "text": " ספרות",
+    "startMs": 388380,
+    "endMs": 388820,
+    "timestampMs": 388600,
+    "confidence": 0.9369
+  },
+  {
+    "text": " בזמן",
+    "startMs": 388820,
+    "endMs": 389180,
+    "timestampMs": 389000,
+    "confidence": 0.9791
+  },
+  {
+    "text": " שהריבועים",
+    "startMs": 389180,
+    "endMs": 389620,
+    "timestampMs": 389400,
+    "confidence": 0.9996
+  },
+  {
+    "text": " מופיעים,",
+    "startMs": 389620,
+    "endMs": 390000,
+    "timestampMs": 389810,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אתה",
+    "startMs": 390140,
+    "endMs": 390600,
+    "timestampMs": 390370,
+    "confidence": 0.9989
+  },
+  {
+    "text": " פשוט",
+    "startMs": 390600,
+    "endMs": 390820,
+    "timestampMs": 390710,
+    "confidence": 1
+  },
+  {
+    "text": " מספיק",
+    "startMs": 390820,
+    "endMs": 391360,
+    "timestampMs": 391090,
+    "confidence": 0.9997
+  },
+  {
+    "text": " לקודד",
+    "startMs": 391360,
+    "endMs": 391720,
+    "timestampMs": 391540,
+    "confidence": 0.9924
+  },
+  {
+    "text": " קצת",
+    "startMs": 391720,
+    "endMs": 391960,
+    "timestampMs": 391840,
+    "confidence": 0.9999
+  },
+  {
+    "text": " פחות.",
+    "startMs": 391960,
+    "endMs": 392260,
+    "timestampMs": 392110,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אבל",
+    "startMs": 392720,
+    "endMs": 393040,
+    "timestampMs": 392880,
+    "confidence": 0.9972
+  },
+  {
+    "text": " ברגע",
+    "startMs": 393040,
+    "endMs": 393280,
+    "timestampMs": 393160,
+    "confidence": 1
+  },
+  {
+    "text": " שהם",
+    "startMs": 393280,
+    "endMs": 393460,
+    "timestampMs": 393370,
+    "confidence": 0.9991
+  },
+  {
+    "text": " כבר",
+    "startMs": 393460,
+    "endMs": 393620,
+    "timestampMs": 393540,
+    "confidence": 0.9997
+  },
+  {
+    "text": " קודדו",
+    "startMs": 393620,
+    "endMs": 393940,
+    "timestampMs": 393780,
+    "confidence": 0.7495
+  },
+  {
+    "text": " פנימה,",
+    "startMs": 393940,
+    "endMs": 394300,
+    "timestampMs": 394120,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הם",
+    "startMs": 394340,
+    "endMs": 394780,
+    "timestampMs": 394560,
+    "confidence": 0.999
+  },
+  {
+    "text": " לא",
+    "startMs": 394780,
+    "endMs": 394860,
+    "timestampMs": 394820,
+    "confidence": 0.9999
+  },
+  {
+    "text": " באמת",
+    "startMs": 394860,
+    "endMs": 395220,
+    "timestampMs": 395040,
+    "confidence": 1
+  },
+  {
+    "text": " מתחרים",
+    "startMs": 395220,
+    "endMs": 395660,
+    "timestampMs": 395440,
+    "confidence": 0.9999
+  },
+  {
+    "text": " על",
+    "startMs": 395660,
+    "endMs": 395800,
+    "timestampMs": 395730,
+    "confidence": 0.9997
+  },
+  {
+    "text": " אותו",
+    "startMs": 395800,
+    "endMs": 396020,
+    "timestampMs": 395910,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שטח",
+    "startMs": 396020,
+    "endMs": 396340,
+    "timestampMs": 396180,
+    "confidence": 0.9998
+  },
+  {
+    "text": " אחסון.",
+    "startMs": 396340,
+    "endMs": 396680,
+    "timestampMs": 396510,
+    "confidence": 0.9136
+  },
+  {
+    "text": " החוקרים",
+    "startMs": 397260,
+    "endMs": 397760,
+    "timestampMs": 397510,
+    "confidence": 0.9994
+  },
+  {
+    "text": " מודים",
+    "startMs": 397760,
+    "endMs": 398040,
+    "timestampMs": 397900,
+    "confidence": 0.9438
+  },
+  {
+    "text": " בזה",
+    "startMs": 398040,
+    "endMs": 398240,
+    "timestampMs": 398140,
+    "confidence": 0.9985
+  },
+  {
+    "text": " בחצי",
+    "startMs": 398240,
+    "endMs": 398600,
+    "timestampMs": 398420,
+    "confidence": 0.9983
+  },
+  {
+    "text": " פה",
+    "startMs": 398600,
+    "endMs": 398700,
+    "timestampMs": 398650,
+    "confidence": 0.9878
+  },
+  {
+    "text": " בסוף,",
+    "startMs": 398700,
+    "endMs": 399020,
+    "timestampMs": 398860,
+    "confidence": 0.9997
+  },
+  {
+    "text": " אבל",
+    "startMs": 399080,
+    "endMs": 399220,
+    "timestampMs": 399150,
+    "confidence": 0.9998
+  },
+  {
+    "text": " חשוב",
+    "startMs": 399220,
+    "endMs": 399740,
+    "timestampMs": 399480,
+    "confidence": 0.9997
+  },
+  {
+    "text": " שתבינו,",
+    "startMs": 399740,
+    "endMs": 400120,
+    "timestampMs": 399930,
+    "confidence": 0.9997
+  },
+  {
+    "text": " זו",
+    "startMs": 400180,
+    "endMs": 400380,
+    "timestampMs": 400280,
+    "confidence": 0.9986
+  },
+  {
+    "text": " ביקורת",
+    "startMs": 400380,
+    "endMs": 400740,
+    "timestampMs": 400560,
+    "confidence": 1
+  },
+  {
+    "text": " מהותית",
+    "startMs": 400740,
+    "endMs": 401260,
+    "timestampMs": 401000,
+    "confidence": 0.9998
+  },
+  {
+    "text": " שמשנה",
+    "startMs": 401260,
+    "endMs": 401840,
+    "timestampMs": 401550,
+    "confidence": 0.9964
+  },
+  {
+    "text": " את",
+    "startMs": 401840,
+    "endMs": 401940,
+    "timestampMs": 401890,
+    "confidence": 1
+  },
+  {
+    "text": " כל",
+    "startMs": 401940,
+    "endMs": 402160,
+    "timestampMs": 402050,
+    "confidence": 0.9999
+  },
+  {
+    "text": " התמונה.",
+    "startMs": 402160,
+    "endMs": 402460,
+    "timestampMs": 402310,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הגענו",
+    "startMs": 403400,
+    "endMs": 403760,
+    "timestampMs": 403580,
+    "confidence": 0.9962
+  },
+  {
+    "text": " לחלק",
+    "startMs": 403760,
+    "endMs": 404040,
+    "timestampMs": 403900,
+    "confidence": 0.9999
+  },
+  {
+    "text": " האחרון.",
+    "startMs": 404040,
+    "endMs": 404520,
+    "timestampMs": 404280,
+    "confidence": 1
+  },
+  {
+    "text": " בואו",
+    "startMs": 404730,
+    "endMs": 405250,
+    "timestampMs": 404990,
+    "confidence": 0.9994
+  },
+  {
+    "text": " נזקק",
+    "startMs": 405250,
+    "endMs": 405630,
+    "timestampMs": 405440,
+    "confidence": 0.9656
+  },
+  {
+    "text": " את",
+    "startMs": 405630,
+    "endMs": 405750,
+    "timestampMs": 405690,
+    "confidence": 0.9997
+  },
+  {
+    "text": " כל",
+    "startMs": 405750,
+    "endMs": 405990,
+    "timestampMs": 405870,
+    "confidence": 0.9993
+  },
+  {
+    "text": " מה",
+    "startMs": 405990,
+    "endMs": 406090,
+    "timestampMs": 406040,
+    "confidence": 1
+  },
+  {
+    "text": " שדיברנו",
+    "startMs": 406090,
+    "endMs": 406550,
+    "timestampMs": 406320,
+    "confidence": 1
+  },
+  {
+    "text": " עליו",
+    "startMs": 406550,
+    "endMs": 406790,
+    "timestampMs": 406670,
+    "confidence": 0.9998
+  },
+  {
+    "text": " היום",
+    "startMs": 406790,
+    "endMs": 407070,
+    "timestampMs": 406930,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לסיכום",
+    "startMs": 407070,
+    "endMs": 407590,
+    "timestampMs": 407330,
+    "confidence": 0.8602
+  },
+  {
+    "text": " פרקטי",
+    "startMs": 407590,
+    "endMs": 408030,
+    "timestampMs": 407810,
+    "confidence": 0.9998
+  },
+  {
+    "text": " לקראת",
+    "startMs": 408030,
+    "endMs": 408390,
+    "timestampMs": 408210,
+    "confidence": 0.9962
+  },
+  {
+    "text": " המטלה",
+    "startMs": 408390,
+    "endMs": 408730,
+    "timestampMs": 408560,
+    "confidence": 0.9995
+  },
+  {
+    "text": " שלכם.",
+    "startMs": 408730,
+    "endMs": 409110,
+    "timestampMs": 408920,
+    "confidence": 0.9998
+  },
+  {
+    "text": " כדי",
+    "startMs": 409770,
+    "endMs": 410050,
+    "timestampMs": 409910,
+    "confidence": 0.9963
+  },
+  {
+    "text": " לכתוב",
+    "startMs": 410050,
+    "endMs": 410230,
+    "timestampMs": 410140,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מטלה",
+    "startMs": 410230,
+    "endMs": 410570,
+    "timestampMs": 410400,
+    "confidence": 0.9995
+  },
+  {
+    "text": " מבריקה,",
+    "startMs": 410570,
+    "endMs": 411050,
+    "timestampMs": 410810,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אתם",
+    "startMs": 411110,
+    "endMs": 411250,
+    "timestampMs": 411180,
+    "confidence": 0.9999
+  },
+  {
+    "text": " צריכים",
+    "startMs": 411250,
+    "endMs": 411530,
+    "timestampMs": 411390,
+    "confidence": 0.9999
+  },
+  {
+    "text": " לבנות",
+    "startMs": 411530,
+    "endMs": 411790,
+    "timestampMs": 411660,
+    "confidence": 0.9999
+  },
+  {
+    "text": " שלוש",
+    "startMs": 411790,
+    "endMs": 412150,
+    "timestampMs": 411970,
+    "confidence": 0.9447
+  },
+  {
+    "text": " פסקאות",
+    "startMs": 412150,
+    "endMs": 412590,
+    "timestampMs": 412370,
+    "confidence": 0.9988
+  },
+  {
+    "text": " שיענו",
+    "startMs": 412590,
+    "endMs": 412910,
+    "timestampMs": 412750,
+    "confidence": 0.9991
+  },
+  {
+    "text": " על",
+    "startMs": 412910,
+    "endMs": 413010,
+    "timestampMs": 412960,
+    "confidence": 0.9999
+  },
+  {
+    "text": " השאלות",
+    "startMs": 413010,
+    "endMs": 413350,
+    "timestampMs": 413180,
+    "confidence": 0.9998
+  },
+  {
+    "text": " האלו.",
+    "startMs": 413350,
+    "endMs": 413630,
+    "timestampMs": 413490,
+    "confidence": 0.9892
+  },
+  {
+    "text": " ראשית,",
+    "startMs": 413980,
+    "endMs": 414460,
+    "timestampMs": 414220,
+    "confidence": 0.9999
+  },
+  {
+    "text": " מה",
+    "startMs": 414560,
+    "endMs": 414940,
+    "timestampMs": 414750,
+    "confidence": 0.9992
+  },
+  {
+    "text": " היה",
+    "startMs": 414940,
+    "endMs": 415080,
+    "timestampMs": 415010,
+    "confidence": 0.9957
+  },
+  {
+    "text": " הטיעון",
+    "startMs": 415080,
+    "endMs": 415420,
+    "timestampMs": 415250,
+    "confidence": 0.9998
+  },
+  {
+    "text": " של",
+    "startMs": 415420,
+    "endMs": 415560,
+    "timestampMs": 415490,
+    "confidence": 0.9999
+  },
+  {
+    "text": " קוואן",
+    "startMs": 415560,
+    "endMs": 415980,
+    "timestampMs": 415770,
+    "confidence": 0.8806
+  },
+  {
+    "text": " נגד",
+    "startMs": 415980,
+    "endMs": 416380,
+    "timestampMs": 416180,
+    "confidence": 0.9993
+  },
+  {
+    "text": " תאוריית",
+    "startMs": 416380,
+    "endMs": 416720,
+    "timestampMs": 416550,
+    "confidence": 0.9701
+  },
+  {
+    "text": " התחומים",
+    "startMs": 416720,
+    "endMs": 417060,
+    "timestampMs": 416890,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הספציפיים,",
+    "startMs": 417060,
+    "endMs": 417660,
+    "timestampMs": 417360,
+    "confidence": 0.9991
+  },
+  {
+    "text": " ולמה",
+    "startMs": 417660,
+    "endMs": 418260,
+    "timestampMs": 417960,
+    "confidence": 0.9977
+  },
+  {
+    "text": " שתי",
+    "startMs": 418260,
+    "endMs": 418480,
+    "timestampMs": 418370,
+    "confidence": 0.9988
+  },
+  {
+    "text": " ספרות",
+    "startMs": 418480,
+    "endMs": 418860,
+    "timestampMs": 418670,
+    "confidence": 0.9995
+  },
+  {
+    "text": " זה",
+    "startMs": 418860,
+    "endMs": 418980,
+    "timestampMs": 418920,
+    "confidence": 0.9994
+  },
+  {
+    "text": " עומס",
+    "startMs": 418980,
+    "endMs": 419300,
+    "timestampMs": 419140,
+    "confidence": 0.9994
+  },
+  {
+    "text": " חלש",
+    "startMs": 419300,
+    "endMs": 419640,
+    "timestampMs": 419470,
+    "confidence": 0.9997
+  },
+  {
+    "text": " מדי.",
+    "startMs": 419640,
+    "endMs": 419880,
+    "timestampMs": 419760,
+    "confidence": 0.9987
+  },
+  {
+    "text": " שנית,",
+    "startMs": 420400,
+    "endMs": 420840,
+    "timestampMs": 420620,
+    "confidence": 0.9976
+  },
+  {
+    "text": " תסבירו",
+    "startMs": 420920,
+    "endMs": 421360,
+    "timestampMs": 421140,
+    "confidence": 0.9998
+  },
+  {
+    "text": " איך",
+    "startMs": 421360,
+    "endMs": 421560,
+    "timestampMs": 421460,
+    "confidence": 0.9988
+  },
+  {
+    "text": " הקו-וריאציה,",
+    "startMs": 421560,
+    "endMs": 422440,
+    "timestampMs": 422000,
+    "confidence": 0.7719
+  },
+  {
+    "text": " זה",
+    "startMs": 422440,
+    "endMs": 422780,
+    "timestampMs": 422610,
+    "confidence": 0.9992
+  },
+  {
+    "text": " שהכל",
+    "startMs": 422780,
+    "endMs": 423060,
+    "timestampMs": 422920,
+    "confidence": 0.9797
+  },
+  {
+    "text": " קרס",
+    "startMs": 423060,
+    "endMs": 423380,
+    "timestampMs": 423220,
+    "confidence": 0.9903
+  },
+  {
+    "text": " רק",
+    "startMs": 423380,
+    "endMs": 423600,
+    "timestampMs": 423490,
+    "confidence": 0.9992
+  },
+  {
+    "text": " כשהם",
+    "startMs": 423600,
+    "endMs": 423840,
+    "timestampMs": 423720,
+    "confidence": 0.9391
+  },
+  {
+    "text": " טעו",
+    "startMs": 423840,
+    "endMs": 424000,
+    "timestampMs": 423920,
+    "confidence": 0.995
+  },
+  {
+    "text": " בשבע",
+    "startMs": 424000,
+    "endMs": 424340,
+    "timestampMs": 424170,
+    "confidence": 0.9963
+  },
+  {
+    "text": " הספרות,",
+    "startMs": 424340,
+    "endMs": 424760,
+    "timestampMs": 424550,
+    "confidence": 0.9936
+  },
+  {
+    "text": " תומכת",
+    "startMs": 424880,
+    "endMs": 425500,
+    "timestampMs": 425190,
+    "confidence": 0.9996
+  },
+  {
+    "text": " ברעיון",
+    "startMs": 425500,
+    "endMs": 425840,
+    "timestampMs": 425670,
+    "confidence": 0.9853
+  },
+  {
+    "text": " המשאב",
+    "startMs": 425840,
+    "endMs": 426180,
+    "timestampMs": 426010,
+    "confidence": 0.9996
+  },
+  {
+    "text": " המשותף.",
+    "startMs": 426180,
+    "endMs": 426600,
+    "timestampMs": 426390,
+    "confidence": 0.9999
+  },
+  {
+    "text": " ושלישית,",
+    "startMs": 427460,
+    "endMs": 427940,
+    "timestampMs": 427700,
+    "confidence": 0.9993
+  },
+  {
+    "text": " ופה",
+    "startMs": 428040,
+    "endMs": 428360,
+    "timestampMs": 428200,
+    "confidence": 0.9994
+  },
+  {
+    "text": " תבריקו,",
+    "startMs": 428360,
+    "endMs": 428820,
+    "timestampMs": 428590,
+    "confidence": 0.9953
+  },
+  {
+    "text": " נתחו",
+    "startMs": 428940,
+    "endMs": 429420,
+    "timestampMs": 429180,
+    "confidence": 0.9697
+  },
+  {
+    "text": " את",
+    "startMs": 429420,
+    "endMs": 429520,
+    "timestampMs": 429470,
+    "confidence": 0.9999
+  },
+  {
+    "text": " בעיית",
+    "startMs": 429520,
+    "endMs": 429860,
+    "timestampMs": 429690,
+    "confidence": 0.9993
+  },
+  {
+    "text": " ה-0.8",
+    "startMs": 429860,
+    "endMs": 430820,
+    "timestampMs": 430340,
+    "confidence": 0.9703
+  },
+  {
+    "text": " ריבועים.",
+    "startMs": 430820,
+    "endMs": 431280,
+    "timestampMs": 431050,
+    "confidence": 0.9983
+  },
+  {
+    "text": " תסבירו",
+    "startMs": 431460,
+    "endMs": 432100,
+    "timestampMs": 431780,
+    "confidence": 0.9999
+  },
+  {
+    "text": " למה",
+    "startMs": 432100,
+    "endMs": 432280,
+    "timestampMs": 432190,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אובדן",
+    "startMs": 432280,
+    "endMs": 432660,
+    "timestampMs": 432470,
+    "confidence": 0.9994
+  },
+  {
+    "text": " כזה",
+    "startMs": 432660,
+    "endMs": 432960,
+    "timestampMs": 432810,
+    "confidence": 0.9999
+  },
+  {
+    "text": " קטן",
+    "startMs": 432960,
+    "endMs": 433360,
+    "timestampMs": 433160,
+    "confidence": 1
+  },
+  {
+    "text": " מערער",
+    "startMs": 433360,
+    "endMs": 433840,
+    "timestampMs": 433600,
+    "confidence": 0.9986
+  },
+  {
+    "text": " את",
+    "startMs": 433840,
+    "endMs": 433920,
+    "timestampMs": 433880,
+    "confidence": 0.9993
+  },
+  {
+    "text": " כל",
+    "startMs": 433920,
+    "endMs": 434140,
+    "timestampMs": 434030,
+    "confidence": 0.9999
+  },
+  {
+    "text": " רעיון",
+    "startMs": 434140,
+    "endMs": 434420,
+    "timestampMs": 434280,
+    "confidence": 0.9998
+  },
+  {
+    "text": " האחסון",
+    "startMs": 434420,
+    "endMs": 434720,
+    "timestampMs": 434570,
+    "confidence": 0.978
+  },
+  {
+    "text": " המשותף,",
+    "startMs": 434720,
+    "endMs": 435220,
+    "timestampMs": 434970,
+    "confidence": 1
+  },
+  {
+    "text": " ותציעו",
+    "startMs": 435300,
+    "endMs": 435920,
+    "timestampMs": 435610,
+    "confidence": 0.9965
+  },
+  {
+    "text": " את",
+    "startMs": 435920,
+    "endMs": 436000,
+    "timestampMs": 435960,
+    "confidence": 0.9999
+  },
+  {
+    "text": " הסבר",
+    "startMs": 436000,
+    "endMs": 436280,
+    "timestampMs": 436140,
+    "confidence": 0.9968
+  },
+  {
+    "text": " צוואר",
+    "startMs": 436280,
+    "endMs": 436620,
+    "timestampMs": 436450,
+    "confidence": 0.9952
+  },
+  {
+    "text": " הבקבוק",
+    "startMs": 436620,
+    "endMs": 436960,
+    "timestampMs": 436790,
+    "confidence": 0.9977
+  },
+  {
+    "text": " הקשבי.",
+    "startMs": 436960,
+    "endMs": 437380,
+    "timestampMs": 437170,
+    "confidence": 0.9722
+  },
+  {
+    "text": " אז,",
+    "startMs": 438020,
+    "endMs": 438500,
+    "timestampMs": 438260,
+    "confidence": 0.9978
+  },
+  {
+    "text": " מה",
+    "startMs": 438580,
+    "endMs": 438960,
+    "timestampMs": 438770,
+    "confidence": 0.9998
+  },
+  {
+    "text": " אתם",
+    "startMs": 438960,
+    "endMs": 439120,
+    "timestampMs": 439040,
+    "confidence": 0.9999
+  },
+  {
+    "text": " אומרים?",
+    "startMs": 439120,
+    "endMs": 439400,
+    "timestampMs": 439260,
+    "confidence": 0.9997
+  },
+  {
+    "text": " האם",
+    "startMs": 439520,
+    "endMs": 439940,
+    "timestampMs": 439730,
+    "confidence": 0.9998
+  },
+  {
+    "text": " החושים",
+    "startMs": 439940,
+    "endMs": 440280,
+    "timestampMs": 440110,
+    "confidence": 0.9994
+  },
+  {
+    "text": " שלנו",
+    "startMs": 440280,
+    "endMs": 440540,
+    "timestampMs": 440410,
+    "confidence": 0.9999
+  },
+  {
+    "text": " באמת",
+    "startMs": 440540,
+    "endMs": 440800,
+    "timestampMs": 440670,
+    "confidence": 0.9999
+  },
+  {
+    "text": " נאבקים",
+    "startMs": 440800,
+    "endMs": 441320,
+    "timestampMs": 441060,
+    "confidence": 0.9999
+  },
+  {
+    "text": " על",
+    "startMs": 441320,
+    "endMs": 441420,
+    "timestampMs": 441370,
+    "confidence": 0.9998
+  },
+  {
+    "text": " אותו",
+    "startMs": 441420,
+    "endMs": 441620,
+    "timestampMs": 441520,
+    "confidence": 0.9998
+  },
+  {
+    "text": " מכל",
+    "startMs": 441620,
+    "endMs": 442020,
+    "timestampMs": 441820,
+    "confidence": 0.7292
+  },
+  {
+    "text": " אחד,",
+    "startMs": 442020,
+    "endMs": 442240,
+    "timestampMs": 442130,
+    "confidence": 0.9995
+  },
+  {
+    "text": " או",
+    "startMs": 442540,
+    "endMs": 442840,
+    "timestampMs": 442690,
+    "confidence": 0.984
+  },
+  {
+    "text": " שהמוח",
+    "startMs": 442840,
+    "endMs": 443140,
+    "timestampMs": 442990,
+    "confidence": 0.9973
+  },
+  {
+    "text": " שלנו",
+    "startMs": 443140,
+    "endMs": 443400,
+    "timestampMs": 443270,
+    "confidence": 0.9998
+  },
+  {
+    "text": " הרבה",
+    "startMs": 443400,
+    "endMs": 443640,
+    "timestampMs": 443520,
+    "confidence": 0.9745
+  },
+  {
+    "text": " יותר",
+    "startMs": 443640,
+    "endMs": 443820,
+    "timestampMs": 443730,
+    "confidence": 1
+  },
+  {
+    "text": " מתוחכם",
+    "startMs": 443820,
+    "endMs": 444180,
+    "timestampMs": 444000,
+    "confidence": 0.9926
+  },
+  {
+    "text": " מזה.",
+    "startMs": 444180,
+    "endMs": 444360,
+    "timestampMs": 444270,
+    "confidence": 0.9997
+  },
+  {
+    "text": " קחו",
+    "startMs": 444720,
+    "endMs": 445100,
+    "timestampMs": 444910,
+    "confidence": 0.9992
+  },
+  {
+    "text": " את",
+    "startMs": 445100,
+    "endMs": 445160,
+    "timestampMs": 445130,
+    "confidence": 0.9994
+  },
+  {
+    "text": " זה",
+    "startMs": 445160,
+    "endMs": 445220,
+    "timestampMs": 445190,
+    "confidence": 1
+  },
+  {
+    "text": " למחשבה.",
+    "startMs": 445220,
+    "endMs": 445560,
+    "timestampMs": 445390,
+    "confidence": 0.9998
+  },
+  {
+    "text": " המון",
+    "startMs": 445720,
+    "endMs": 446320,
+    "timestampMs": 446020,
+    "confidence": 0.9996
+  },
+  {
+    "text": " בהצלחה",
+    "startMs": 446320,
+    "endMs": 446660,
+    "timestampMs": 446490,
+    "confidence": 0.9985
+  },
+  {
+    "text": " במטלה",
+    "startMs": 446660,
+    "endMs": 446980,
+    "timestampMs": 446820,
+    "confidence": 0.9777
+  },
+  {
+    "text": " שלכם.",
+    "startMs": 446980,
+    "endMs": 447280,
+    "timestampMs": 447130,
+    "confidence": 0.9998
+  }
+]

@@ -1,0 +1,146 @@
+[
+  {
+    "atMs": 25180,
+    "heard": "ההדכנה",
+    "text": "ההתקנה",
+    "note": "\"the installer file\""
+  },
+  {
+    "atMs": 51780,
+    "heard": "r.",
+    "text": "R.",
+    "note": "the R language"
+  },
+  {
+    "atMs": 68490,
+    "heard": "משתנה",
+    "text": "משתני",
+    "note": "\"environment variables window\""
+  },
+  {
+    "atMs": 72200,
+    "heard": "גיט-Bash",
+    "text": "Git Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 74940,
+    "heard": "Wich",
+    "text": "which",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 75480,
+    "heard": "Python.",
+    "text": "python.",
+    "note": "the command as typed"
+  },
+  {
+    "atMs": 110200,
+    "heard": "M.",
+    "text": "מ.",
+    "note": "\"greater-than signs\" (גדול מ)"
+  },
+  {
+    "atMs": 131660,
+    "heard": "בגיט-באש,",
+    "text": "ב-Git Bash,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 135340,
+    "heard": "הקף",
+    "text": "מקף",
+    "note": "\"hyphen\""
+  },
+  {
+    "atMs": 138220,
+    "heard": "winpt-pיתון.",
+    "text": "winpty python.",
+    "note": "the winpty command"
+  },
+  {
+    "atMs": 151680,
+    "heard": "מבאש,",
+    "text": "מ-Bash,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 169460,
+    "heard": "באש.",
+    "text": "Bash.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 178260,
+    "heard": "BAS,",
+    "text": "Bash,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 179860,
+    "heard": "M1",
+    "text": "מ אחד",
+    "note": "\"one greater-than sign\""
+  },
+  {
+    "atMs": 183160,
+    "heard": "M",
+    "text": "מ",
+    "note": "\"greater-than signs\""
+  },
+  {
+    "atMs": 209620,
+    "heard": "Script.",
+    "text": "סקריפט.",
+    "note": "the Hebrew form follows the English one"
+  },
+  {
+    "atMs": 213640,
+    "heard": "לגיט-באש",
+    "text": "ל-Git Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 220440,
+    "heard": "CD",
+    "text": "cd",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 223800,
+    "heard": "PWD",
+    "text": "pwd",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 228560,
+    "heard": "Touch,",
+    "text": "touch,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 230780,
+    "heard": "Experiment.py.",
+    "text": "experiment.py.",
+    "note": "file name as typed"
+  },
+  {
+    "atMs": 233800,
+    "heard": "Touch",
+    "text": "touch",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 242180,
+    "heard": "Notepad,",
+    "text": "notepad,",
+    "note": "the command as typed"
+  },
+  {
+    "atMs": 250940,
+    "heard": "A",
+    "text": "a",
+    "note": "variable name"
+  }
+]

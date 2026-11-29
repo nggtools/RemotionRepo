@@ -1,0 +1,1219 @@
+{
+  "version": 1,
+  "source": {
+    "audio": "cross-domain-limits.mp3",
+    "sha256": "64b7efb313ca153f98792b50813f2ec3c2ef436f533643de7c85fed1600f6140",
+    "durationMs": 451094
+  },
+  "language": "he",
+  "direction": "rtl",
+  "title": "מורי וקוואן (2004): גבולות חוצי-תחומים בזיכרון עבודה",
+  "audience": "Graduate students preparing a reading assignment on the paper. They know basic cognitive psychology and need the argument, the method and above all the critique.",
+  "goal": "Give the viewer a structured, critical understanding of the paper: the theoretical dispute, how the experiment tests it, what was found, why the conclusion can be challenged, and how to write the assignment. Figures on screen are the ones reported in the paper.",
+  "tone": "Academic but conversational: clear, energetic, a lecturer talking to students.",
+  "visualLanguage": {
+    "concept": "Memory as containers. Verbal memory is a tank of digits, visual memory a tank of coloured squares, and central attention a core between them. Every stage of the argument is told by what happens to these three objects.",
+    "palette": {
+      "background": "#0B1020",
+      "backgroundAlt": "#131C3A",
+      "text": "#F4F6FF",
+      "muted": "#9AA5C8",
+      "verbal": "#FFB547",
+      "visual": "#2DD4BF",
+      "central": "#8B93FF",
+      "critique": "#FF6B6B",
+      "surface": "rgba(255,255,255,0.06)"
+    },
+    "typography": "Rubik for headings, numbers and labels; Heebo for supporting text and captions. Right-to-left layouts; English terms set left-to-right.",
+    "motifs": [
+      "two tanks with a wall or a core between them",
+      "amber digit chips",
+      "coloured squares",
+      "a chapter strip at the top"
+    ],
+    "motion": "An object appears, fills, drains or breaks on the word that names it. Eased, no bounce except for stamps and key numbers."
+  },
+  "scenes": [
+    {
+      "id": "welcome",
+      "startMs": 0,
+      "endMs": 9950,
+      "title": "סקירה אקדמית",
+      "summary": "Welcome: a graduate-level breakdown of the classic 2004 paper by Morey and Cowan on working memory.",
+      "narration": "היי כולם, ברוכים הבאים לסקירה האקדמית שלנו. היום אנחנו הולכים לפרק לגורמים, ברמה של תואר שני, את המאמר הקלאסי של מורי וקוואן משנת 2004 על זיכרון עבודה.",
+      "visual": {
+        "type": "illustration",
+        "concept": "A journal page draws itself; the authors, year, topic and the full title of the paper appear as each is named.",
+        "elements": [
+          "paper sheet",
+          "author line",
+          "year tag",
+          "topic"
+        ]
+      },
+      "onScreenText": [
+        "מורי וקוואן",
+        "2004",
+        "זיכרון עבודה",
+        "When visual and verbal memories compete: Evidence of cross-domain limits in working memory"
+      ],
+      "cues": [
+        {
+          "id": "hello",
+          "atMs": 850,
+          "word": "ברוכים",
+          "action": "The review title appears"
+        },
+        {
+          "id": "level",
+          "atMs": 4790,
+          "word": "ברמה",
+          "action": "The graduate-level tag"
+        },
+        {
+          "id": "paper",
+          "atMs": 6170,
+          "word": "המאמר",
+          "action": "The paper sheet draws in"
+        },
+        {
+          "id": "authors",
+          "atMs": 7090,
+          "word": "מורי",
+          "action": "The authors are named"
+        },
+        {
+          "id": "year",
+          "atMs": 8230,
+          "word": "2004",
+          "action": "The year tag lands"
+        },
+        {
+          "id": "topic",
+          "atMs": 9090,
+          "word": "זיכרון",
+          "action": "The topic appears"
+        }
+      ]
+    },
+    {
+      "id": "goal",
+      "startMs": 9950,
+      "endMs": 26480,
+      "title": "מה המטרה",
+      "summary": "Not a read-out summary: the aim is deep understanding on three levels, theoretical, methodological and above all critical, so the students can write the assignment themselves.",
+      "narration": "המטרה שלי כאן היא לא סתם להקריא לכם סיכום של המאמר, ממש לא. אנחנו הולכים לבנות כאן הבנה עמוקה, תאורטית, מתודולוגית ובעיקר ביקורתית. הבנה כזו שתאפשר לכם לגשת למטלת הקריאה שלכם בשיא הביטחון ולכתוב אותה לגמרי בעצמכם. אז יאללה, בואו נצלול פנימה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A summary sheet is crossed out; three stacked layers of understanding build up, the critical one emphasised; a pen writes independently.",
+        "elements": [
+          "crossed-out summary",
+          "three layers",
+          "pen"
+        ]
+      },
+      "onScreenText": [
+        "לא סיכום",
+        "תאורטית",
+        "מתודולוגית",
+        "ביקורתית",
+        "בעצמכם"
+      ],
+      "cues": [
+        {
+          "id": "summary",
+          "atMs": 12060,
+          "word": "סיכום",
+          "action": "A summary sheet appears"
+        },
+        {
+          "id": "no",
+          "atMs": 13060,
+          "word": "ממש",
+          "action": "The summary is crossed out"
+        },
+        {
+          "id": "theory",
+          "atMs": 15860,
+          "word": "תאורטית,",
+          "action": "First layer"
+        },
+        {
+          "id": "method",
+          "atMs": 16860,
+          "word": "מתודולוגית",
+          "action": "Second layer"
+        },
+        {
+          "id": "critical",
+          "atMs": 18080,
+          "word": "ביקורתית.",
+          "action": "Third layer, emphasised"
+        },
+        {
+          "id": "write",
+          "atMs": 22340,
+          "word": "ולכתוב",
+          "action": "The writing goal appears"
+        }
+      ]
+    },
+    {
+      "id": "mystery",
+      "startMs": 26480,
+      "endMs": 46660,
+      "title": "תעלומת הליבה",
+      "summary": "The core question: if verbal memory is loaded to its limit, does visual memory collapse with it, or does the brain keep completely separate containers for each sense?",
+      "narration": "אז תחשבו על תעלומת הליבה הזו רגע. אם אתם מעמיסים על הזיכרון המילולי שלכם עד הקצה העליון שלו, האם הזיכרון החזותי שלכם יקרוס יחד איתו, או שאולי למוח שלנו יש בעצם מכלים נפרדים לחלוטין לכל חוש, כך שאחד לא מפריע לשני? זו בדיוק השאלה המרתקת שעומדת בלב המחקר שאנחנו בוחנים היום.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "Two memory tanks. Digits fill the verbal tank to the brim. First the visual tank drains with it; then a wall rises between the two and the visual tank is restored. A question mark stays between the two readings.",
+        "elements": [
+          "verbal tank",
+          "visual tank",
+          "wall",
+          "question mark"
+        ]
+      },
+      "onScreenText": [
+        "זיכרון מילולי",
+        "זיכרון חזותי"
+      ],
+      "cues": [
+        {
+          "id": "load",
+          "atMs": 29760,
+          "word": "מעמיסים",
+          "action": "Digits start filling the verbal tank"
+        },
+        {
+          "id": "limit",
+          "atMs": 32020,
+          "word": "הקצה",
+          "action": "The verbal tank reaches its brim"
+        },
+        {
+          "id": "collapse",
+          "atMs": 34880,
+          "word": "יקרוס",
+          "action": "The visual tank drains"
+        },
+        {
+          "id": "separate",
+          "atMs": 38450,
+          "word": "מכלים",
+          "action": "A wall rises and the visual tank is restored"
+        },
+        {
+          "id": "question",
+          "atMs": 43590,
+          "word": "השאלה",
+          "action": "The question mark lands"
+        }
+      ]
+    },
+    {
+      "id": "roadmap",
+      "startMs": 46660,
+      "endMs": 62000,
+      "title": "מפת הדרכים",
+      "summary": "The five parts of the review: background and motivation, method, results, critical analysis (the most important part), and a focused summary for the assignment.",
+      "narration": "כדי לעשות את זה מסודר, אנחנו נעבור על מפת הדרכים הזו. נתחיל מהרקע והמוטיבציה למחקר, נבין איך בדיוק הם בדקו את זה, ננתח את התוצאות, נקדיש זמן משמעותי לניתוח ביקורתי, שזה החלק הכי חשוב שלכם, ונסיים בסיכום ממוקד למטלה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A five-stop route that builds stop by stop; the critical-analysis stop is singled out.",
+        "elements": [
+          "five-step path"
+        ]
+      },
+      "onScreenText": [
+        "רקע ומוטיבציה",
+        "מתודולוגיה",
+        "תוצאות",
+        "ניתוח ביקורתי",
+        "סיכום למטלה"
+      ],
+      "cues": [
+        {
+          "id": "background",
+          "atMs": 50560,
+          "word": "מהרקע",
+          "action": "Stop 1"
+        },
+        {
+          "id": "method",
+          "atMs": 52460,
+          "word": "נבין",
+          "action": "Stop 2"
+        },
+        {
+          "id": "results",
+          "atMs": 54360,
+          "word": "ננתח",
+          "action": "Stop 3"
+        },
+        {
+          "id": "critique",
+          "atMs": 56220,
+          "word": "נקדיש",
+          "action": "Stop 4"
+        },
+        {
+          "id": "important",
+          "atMs": 58620,
+          "word": "הכי",
+          "action": "Stop 4 is emphasised"
+        },
+        {
+          "id": "summary",
+          "atMs": 59600,
+          "word": "ונסיים",
+          "action": "Stop 5"
+        }
+      ]
+    },
+    {
+      "id": "paradigm",
+      "startMs": 62000,
+      "endMs": 87780,
+      "title": "הפרדיגמה השלטת",
+      "summary": "Background: the dominant view, from researchers such as Luck and Vogel, held that visual and verbal working memory are fully independent systems. Load in one does not disturb the other. This is the domain-specific theory.",
+      "narration": "אוקיי, אז מתחילים עם הרקע והמוטיבציה. מה בעצם גרם לחוקרים לצאת לדרך הזו? אז ככה, באותה תקופה הייתה הפרדיגמה שולטת בתחום. חוקרים כמו לאק ופוגל טענו שזיכרון עבודה חזותי וזיכרון עבודה מילולי הן מערכות בלתי תלויות לחלוטין. כלומר, עומס בתחום אחד לא מפריע בכלל לתחום השני. הגישה הזו נקראת תיאוריית התחומים הספציפיים, או באנגלית Domain Specific Theory.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Two tanks separated by a solid wall. The verbal tank is loaded while the visual tank stays untouched. The theory is named in Hebrew and English.",
+        "elements": [
+          "two tanks",
+          "wall",
+          "theory label"
+        ]
+      },
+      "onScreenText": [
+        "לאק ופוגל",
+        "תיאוריית התחומים הספציפיים",
+        "Domain-Specific Theory"
+      ],
+      "cues": [
+        {
+          "id": "authors",
+          "atMs": 72640,
+          "word": "לאק",
+          "action": "Luck and Vogel are named"
+        },
+        {
+          "id": "visual",
+          "atMs": 74820,
+          "word": "חזותי",
+          "action": "The visual tank appears"
+        },
+        {
+          "id": "verbal",
+          "atMs": 76120,
+          "word": "מילולי",
+          "action": "The verbal tank appears"
+        },
+        {
+          "id": "wall",
+          "atMs": 77420,
+          "word": "בלתי",
+          "action": "The wall between them"
+        },
+        {
+          "id": "load",
+          "atMs": 79480,
+          "word": "עומס",
+          "action": "The verbal tank is loaded; the visual one is unaffected"
+        },
+        {
+          "id": "name",
+          "atMs": 83660,
+          "word": "תיאוריית",
+          "action": "The theory name"
+        },
+        {
+          "id": "english",
+          "atMs": 85960,
+          "word": "Domain",
+          "action": "The English name"
+        }
+      ]
+    },
+    {
+      "id": "cowan",
+      "startMs": 87780,
+      "endMs": 102980,
+      "title": "החשד של קוואן",
+      "summary": "Nelson Cowan did not accept it. He suspected a shared central limit: a limited attentional resource, a kind of central manager, that both domains compete for.",
+      "narration": "אבל נלסון קוואן, אחד החוקרים במאמר שלנו, ממש לא קנה את זה. הוא חשד שיש שם גבול מרכזי משותף. הטיעון שלו היה שמאחורי הקלעים פועל משאב קשבי מוגבל, מעין מנהל מרכזי, ושני התחומים נאבקים עליו.",
+      "visual": {
+        "type": "diagram",
+        "concept": "The wall cracks and fades; a central core rises between the tanks and both tanks are tied to it.",
+        "elements": [
+          "two tanks",
+          "fading wall",
+          "central core",
+          "two links"
+        ]
+      },
+      "onScreenText": [
+        "נלסון קוואן",
+        "משאב קשבי מוגבל",
+        "מנהל מרכזי"
+      ],
+      "cues": [
+        {
+          "id": "cowan",
+          "atMs": 88270,
+          "word": "נלסון",
+          "action": "Cowan is named"
+        },
+        {
+          "id": "doubt",
+          "atMs": 91390,
+          "word": "קנה",
+          "action": "The wall cracks"
+        },
+        {
+          "id": "limit",
+          "atMs": 92890,
+          "word": "גבול",
+          "action": "The wall fades"
+        },
+        {
+          "id": "resource",
+          "atMs": 97440,
+          "word": "משאב",
+          "action": "The central core rises"
+        },
+        {
+          "id": "manager",
+          "atMs": 99280,
+          "word": "מנהל",
+          "action": "It is labelled the central manager"
+        },
+        {
+          "id": "compete",
+          "atMs": 101560,
+          "word": "נאבקים",
+          "action": "Both tanks pull on it"
+        }
+      ]
+    },
+    {
+      "id": "flaw",
+      "startMs": 102980,
+      "endMs": 132040,
+      "title": "הפגם המתודולוגי",
+      "summary": "Earlier dual-task studies used a load of only two digits. Morey and Cowan call that a methodological flaw: two digits do not exhaust local capacity, so nothing is drawn from the shared central pool. Baddeley and Hitch showed in the 1970s that six or seven digits are needed.",
+      "narration": "עכשיו, פה מגיעה הנקודה הקריטית. חוקרים קודמים כבר ניסו לבדוק את זה עם מטלה כפולה, אבל הם השתמשו בעומס של שתי ספרות בלבד. מורי וקוואן באו ואמרו, חברים, זה פשוט פגם מתודולוגי. למה? כי שתי ספרות זה לא עומס מספיק כבד כדי לאלץ את המוח למצות את הקיבולת המקומית, ולשאוב משאבים מהמאגר המרכזי המשותף. הרי כבר בשנות ה-70, בדלי והיץ' הראו לנו שכדי באמת לייצר התנגשות במערכת המרכזית, אתם חייבים להעמיס עליה לפחות 6 או 7 ספרות.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A local verbal store above a central pool. Two digits sit comfortably in the local store and the pool stays idle; the flaw is stamped. Then seven digits overflow into the central pool.",
+        "elements": [
+          "local store",
+          "central pool",
+          "digit chips",
+          "stamp"
+        ]
+      },
+      "onScreenText": [
+        "2 ספרות",
+        "פגם מתודולוגי",
+        "בדלי והיץ'",
+        "6–7 ספרות"
+      ],
+      "cues": [
+        {
+          "id": "two",
+          "atMs": 109670,
+          "word": "שתי",
+          "action": "Two digits enter the local store"
+        },
+        {
+          "id": "flaw",
+          "atMs": 113600,
+          "word": "פגם",
+          "action": "The flaw stamp"
+        },
+        {
+          "id": "local",
+          "atMs": 119440,
+          "word": "הקיבולת",
+          "action": "The local store is shown with room to spare"
+        },
+        {
+          "id": "central",
+          "atMs": 121500,
+          "word": "מהמאגר",
+          "action": "The idle central pool is marked"
+        },
+        {
+          "id": "bh",
+          "atMs": 124280,
+          "word": "בדלי",
+          "action": "Baddeley and Hitch are named"
+        },
+        {
+          "id": "seven",
+          "atMs": 130480,
+          "word": "6",
+          "action": "Seven digits overflow into the central pool"
+        }
+      ]
+    },
+    {
+      "id": "dual-task",
+      "startMs": 132040,
+      "endMs": 160900,
+      "title": "מטלה כפולה",
+      "summary": "The method: a classic dual task that forces visual and verbal memory to compete at the same moment. The participant hears a series of digits, holds them, and then has to detect a change in an array of coloured squares.",
+      "narration": "אז איך באמת בודקים טענה כזו? בואו נעבור למתודולוגיה ונראה את מסלול המכשולים הקוגניטיבי שהם בנו. כדי לבחון את המערכת תחת עומס קיצוני, החוקרים העבירו את המשתתפים ניסוי של מטלה כפולה קלאסית, Dual Task. הרעיון הוא פשוט לאלץ את הזיכרון החזותי והמילולי להתחרות באותו זמן בדיוק. המשתתף שומע רצף של ספרות, ותוך כדי שהוא מנסה להחזיק אותן בראש, הוא פתאום צריך לפתור מטלה חזותית מהירה של זיהוי שינויים בריבועים צבעוניים. משימה בכלל לא פשוטה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "One trial drawn as the timeline of the experiment: digits are heard, recited aloud throughout, a sample array is shown for 500 ms, a 900 ms blank follows, then a test array with one square circled; finally the digits are typed.",
+        "elements": [
+          "trial timeline",
+          "recitation bar",
+          "sample and test arrays"
+        ]
+      },
+      "onScreenText": [
+        "Dual Task",
+        "500 מ״ש",
+        "900 מ״ש",
+        "אותו דבר או שונה?",
+        "24 משתתפים",
+        "4, 6 או 8 ריבועים"
+      ],
+      "cues": [
+        {
+          "id": "dual",
+          "atMs": 143200,
+          "word": "מטלה",
+          "action": "The dual-task title"
+        },
+        {
+          "id": "compete",
+          "atMs": 148760,
+          "word": "להתחרות",
+          "action": "The two tracks appear"
+        },
+        {
+          "id": "digits",
+          "atMs": 151500,
+          "word": "רצף",
+          "action": "Digits arrive"
+        },
+        {
+          "id": "hold",
+          "atMs": 153680,
+          "word": "להחזיק",
+          "action": "Digits are held"
+        },
+        {
+          "id": "visual",
+          "atMs": 155920,
+          "word": "חזותית",
+          "action": "The first array appears for 500 ms"
+        },
+        {
+          "id": "change",
+          "atMs": 157480,
+          "word": "שינויים",
+          "action": "The blank interval and the test array"
+        },
+        {
+          "id": "squares",
+          "atMs": 157840,
+          "word": "בריבועים",
+          "action": "The square array and the changed square"
+        }
+      ]
+    },
+    {
+      "id": "suppression",
+      "startMs": 160900,
+      "endMs": 190600,
+      "title": "דיכוי ארטיקולטורי",
+      "summary": "Stage two: participants repeat the digits aloud during the visual task. This articulatory suppression blocks inner speech such as \"the top square is red\", so visual information must lean on central attention.",
+      "narration": "תראו רגע את השלבים האלה. שימו לב לשלב מספר 2. למה הם הכריחו את המשתתפים לחזור על הספרות בקול רם שוב ושוב בזמן המטלה החזותית? זה טריק מתודולוגי חכם מאוד שנקרא דיכוי ארטיקולטורי, או Articulatory Suppression. המטרה היא למנוע מהמשתתף לדבר לעצמו בראש ולהגיד, הריבוע העליון הוא אדום. ברגע שהפה והדיבור הפנימי תפוסים על ידי הספרות, המשתתף פשוט חייב להישען על משאבי הקשב המרכזיים כדי לשמור את המידע החזותי.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A three-stage strip with stage two highlighted. A speech loop of digits occupies the mouth; an inner-speech bubble is struck out; an arrow leads from the squares to central attention.",
+        "elements": [
+          "stage strip",
+          "speech loop",
+          "struck-out bubble",
+          "attention core"
+        ]
+      },
+      "onScreenText": [
+        "שלב 2",
+        "דיכוי ארטיקולטורי",
+        "Articulatory Suppression",
+        "הריבוע העליון אדום",
+        "קשב מרכזי"
+      ],
+      "cues": [
+        {
+          "id": "steps",
+          "atMs": 161990,
+          "word": "השלבים",
+          "action": "The three stages"
+        },
+        {
+          "id": "two",
+          "atMs": 164250,
+          "word": "2.",
+          "action": "Stage two is highlighted"
+        },
+        {
+          "id": "aloud",
+          "atMs": 167440,
+          "word": "בקול",
+          "action": "The speech loop starts"
+        },
+        {
+          "id": "term",
+          "atMs": 172920,
+          "word": "דיכוי",
+          "action": "The Hebrew term"
+        },
+        {
+          "id": "english",
+          "atMs": 174760,
+          "word": "Articulatory",
+          "action": "The English term"
+        },
+        {
+          "id": "inner",
+          "atMs": 180300,
+          "word": "הריבוע",
+          "action": "The inner-speech bubble"
+        },
+        {
+          "id": "blocked",
+          "atMs": 184060,
+          "word": "תפוסים",
+          "action": "The bubble is struck out"
+        },
+        {
+          "id": "central",
+          "atMs": 187700,
+          "word": "הקשב",
+          "action": "The arrow to central attention"
+        }
+      ]
+    },
+    {
+      "id": "conditions",
+      "startMs": 190600,
+      "endMs": 223380,
+      "title": "תנאי הביקורת",
+      "summary": "Difficulty was varied, and the cleverest part is the control: the participant's own phone number. Seven digits spoken aloud like the hard condition, but stored in long-term memory, so no working-memory load. This isolates cognitive load from the act of speaking. Prediction: performance drops only with seven random digits.",
+      "narration": "עכשיו, כדי לוודא שזה עובד, החוקרים גיוונו את רמות הקושי. אבל הדבר הכי מבריק פה לדעתי הוא תנאי הביקורת. מספר הטלפון האישי של המשתתף. תחשבו על זה, זה עומס של שבע ספרות שצריך להגיד בקול רם, בדיוק כמו התנאי הקשה, אבל זה מידע שכבר שמור בזיכרון לטווח ארוך. הוא לא גוזל משאבים מזיכרון העבודה. ככה הם בודדו את העומס הקוגניטיבי נטו, בלי קשר לעצם פעולת הדיבור. אם התאוריה של קוואן נכונה, הביצועים ירדו רק בתנאי של שבע ספרות אקראיות וקשות, ולא כשמדקלמים את מספר הטלפון.",
+      "visual": {
+        "type": "data",
+        "concept": "The four conditions of the experiment compared on speaking aloud and working-memory load. The phone number is the control. The predicted drop is marked on the seven-random-digits row only.",
+        "elements": [
+          "comparison table",
+          "phone row",
+          "prediction marker"
+        ]
+      },
+      "onScreenText": [
+        "ללא ספרות",
+        "2 ספרות",
+        "7 ספרות אקראיות",
+        "מספר הטלפון האישי",
+        "דיבור בקול רם",
+        "עומס על זיכרון העבודה"
+      ],
+      "cues": [
+        {
+          "id": "levels",
+          "atMs": 193590,
+          "word": "רמות",
+          "action": "The difficulty rows"
+        },
+        {
+          "id": "control",
+          "atMs": 196670,
+          "word": "תנאי",
+          "action": "The control row is introduced"
+        },
+        {
+          "id": "phone",
+          "atMs": 198250,
+          "word": "הטלפון",
+          "action": "The phone-number row"
+        },
+        {
+          "id": "seven",
+          "atMs": 201740,
+          "word": "שבע",
+          "action": "Seven digits spoken aloud"
+        },
+        {
+          "id": "ltm",
+          "atMs": 207840,
+          "word": "לטווח",
+          "action": "Stored in long-term memory"
+        },
+        {
+          "id": "noload",
+          "atMs": 209120,
+          "word": "גוזל",
+          "action": "No working-memory load"
+        },
+        {
+          "id": "isolate",
+          "atMs": 211770,
+          "word": "בודדו",
+          "action": "The load column is isolated"
+        },
+        {
+          "id": "predict",
+          "atMs": 217710,
+          "word": "הביצועים",
+          "action": "Predicted drop on the random-digits row"
+        },
+        {
+          "id": "notphone",
+          "atMs": 221530,
+          "word": "כשמדקלמים",
+          "action": "No drop on the phone row"
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "startMs": 223380,
+      "endMs": 256320,
+      "title": "התוצאות",
+      "summary": "Visual performance was barely hurt with two digits or the phone number. It collapsed severely in one case only: when the participant failed to recall the seven digits, that is, when the verbal load actually overwhelmed the system.",
+      "narration": "אז הגענו לרגע האמת בתוצאות. מה קרה כשהמוח של המשתתפים נדחק לקצה? מה שבאמת מרתק בתוצאות הוא לא רק לראות שקשה יותר עם שבע ספרות, אלא ההבחנה הדקה שהחוקרים עשו. הביצועים במטלה החזותית כמעט ולא נפגעו כששיננו שתי ספרות או את מספר הטלפון. אבל תסתכלו על התחתית. הזיכרון החזותי קרס בצורה חמורה באמת רק במקרה אחד ספציפי, כשהמשתתף לא הצליח לזכור נכונה את שבע הספרות. כלומר, רק כשהעומס המילולי בפועל הכריע את המערכת.",
+      "visual": {
+        "type": "data",
+        "concept": "The reported accuracy on the visual task by condition: 91, 92 and 90 percent without load, with two digits and with the phone number; 85 percent with seven digits recalled correctly; 74 percent when their recall failed.",
+        "elements": [
+          "bar chart with reported values"
+        ]
+      },
+      "onScreenText": [
+        "91%",
+        "92%",
+        "90%",
+        "85%",
+        "74%",
+        "7 ספרות נזכרו נכון רק ב-45% מהניסיונות"
+      ],
+      "cues": [
+        {
+          "id": "baseline",
+          "atMs": 236560,
+          "word": "הביצועים",
+          "action": "The no-load baseline bar"
+        },
+        {
+          "id": "two",
+          "atMs": 239740,
+          "word": "שתי",
+          "action": "The two-digit bar"
+        },
+        {
+          "id": "phone",
+          "atMs": 241020,
+          "word": "הטלפון.",
+          "action": "The phone-number bar"
+        },
+        {
+          "id": "bottom",
+          "atMs": 243120,
+          "word": "התחתית.",
+          "action": "Attention moves to the last bar"
+        },
+        {
+          "id": "collapse",
+          "atMs": 245210,
+          "word": "קרס",
+          "action": "The last bar collapses"
+        },
+        {
+          "id": "wrong",
+          "atMs": 250470,
+          "word": "לזכור",
+          "action": "The failed-recall label"
+        },
+        {
+          "id": "overload",
+          "atMs": 254770,
+          "word": "הכריע",
+          "action": "The overload note"
+        }
+      ]
+    },
+    {
+      "id": "covariation",
+      "startMs": 256320,
+      "endMs": 282840,
+      "title": "קו-וריאציה",
+      "summary": "The key is covariation: errors in the two tasks tended to occur together. It was not a trade-off in which one task is dropped for the other. For the authors this is the smoking gun for a shared central resource that drags both down when it fails.",
+      "narration": "הפער הזה הוא קריטי. מורי וקוואן מראים לנו פה בעצם קו-וריאציה, השתנות משותפת. זה מוכיח שלא מדובר סתם באיזה trade-off פשוט, שבו משתתף אומר, טוב, אני אזרוק את המטלה המילולית ואתרכז בה חזותית. ממש לא. טעויות בשתי המטלות נטו להתרחש יחד. עבור החוקרים, זו האקדח המעשן. הוכחה חותכת שיש פה מגבלת משאב מרכזי משותף. כשהוא קורס, הוא פשוט מושך למטה גם את השמיעה וגם את הראייה.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Two rows of trials, verbal and visual. Errors line up in the same trials. A see-saw standing for a trade-off is struck out. Then a central core sinks and pulls both rows down.",
+        "elements": [
+          "trial rows",
+          "aligned errors",
+          "struck-out see-saw",
+          "central core"
+        ]
+      },
+      "onScreenText": [
+        "קו-וריאציה",
+        "לא trade-off",
+        "84% מול 72%",
+        "48% מול 33%",
+        "משאב מרכזי משותף"
+      ],
+      "cues": [
+        {
+          "id": "covary",
+          "atMs": 259690,
+          "word": "קו-וריאציה,",
+          "action": "The term appears"
+        },
+        {
+          "id": "tradeoff",
+          "atMs": 263630,
+          "word": "trade-off",
+          "action": "The see-saw appears"
+        },
+        {
+          "id": "no",
+          "atMs": 268690,
+          "word": "ממש",
+          "action": "The see-saw is struck out"
+        },
+        {
+          "id": "errors",
+          "atMs": 269590,
+          "word": "טעויות",
+          "action": "The paired figures from the paper"
+        },
+        {
+          "id": "together",
+          "atMs": 271810,
+          "word": "יחד.",
+          "action": "Errors line up"
+        },
+        {
+          "id": "gun",
+          "atMs": 274050,
+          "word": "האקדח",
+          "action": "The evidence tag"
+        },
+        {
+          "id": "shared",
+          "atMs": 277030,
+          "word": "משאב",
+          "action": "The central core appears"
+        },
+        {
+          "id": "pull",
+          "atMs": 279750,
+          "word": "מושך",
+          "action": "The core sinks and pulls both rows"
+        }
+      ]
+    },
+    {
+      "id": "critique-intro",
+      "startMs": 282840,
+      "endMs": 297180,
+      "title": "רגע, לא כל כך מהר",
+      "summary": "It all sounds convincing, but graduate students do not stop here. Do the operationalisation and the evidence really justify such an unequivocal conclusion?",
+      "narration": "אוקיי, הכל נשמע מאוד הגיוני ומשכנע, נכון? אבל אנחנו, כסטודנטים לתואר שני, לא עוצרים כאן. הגיע הזמן לניתוח ביקורתי. האם האופרציונליזציה והראיות באמת, אבל באמת, מצדיקות מסקנה כל כך חד משמעית?",
+      "visual": {
+        "type": "metaphor",
+        "concept": "The conclusion is shown as an approved card. A magnifying glass moves over it and the approval turns into a question mark.",
+        "elements": [
+          "conclusion card",
+          "magnifier",
+          "question mark"
+        ]
+      },
+      "onScreenText": [
+        "מסקנה: משאב מרכזי משותף",
+        "ניתוח ביקורתי"
+      ],
+      "cues": [
+        {
+          "id": "convincing",
+          "atMs": 284430,
+          "word": "הגיוני",
+          "action": "The approved conclusion"
+        },
+        {
+          "id": "stop",
+          "atMs": 288370,
+          "word": "לא",
+          "action": "A pause marker"
+        },
+        {
+          "id": "critical",
+          "atMs": 289870,
+          "word": "לניתוח",
+          "action": "The magnifier arrives"
+        },
+        {
+          "id": "evidence",
+          "atMs": 292470,
+          "word": "והראיות",
+          "action": "The magnifier sweeps the card"
+        },
+        {
+          "id": "question",
+          "atMs": 296290,
+          "word": "משמעית?",
+          "action": "Approval becomes a question mark"
+        }
+      ]
+    },
+    {
+      "id": "cowans-k",
+      "startMs": 297180,
+      "endMs": 335900,
+      "title": "הנשק של החוקרים",
+      "summary": "Using the authors' own tool: Cowan's K estimates how many items were held in visual memory. Applied to this experiment, the cost of the seven-digit load is 0.8: less than one visual square.",
+      "narration": "בואו נשתמש בנשק של החוקרים נגדם. נלסון קוואן פיתח בעברו נוסחה מתמטית סופר מוכרת שנקראת Cowan's K. זו נוסחה שמעריכה כמה פריטים בדיוק נשמרו בזיכרון החזותי. ממש ברמת המספר. אם ניקח את הנוסחה הזו ונפעיל אותה על התוצאות של הניסוי הזה עצמו, נוכל לחשב בדיוק מה היה המחיר שהזיכרון החזותי שילם בגלל העומס של שבע הספרות. והנה המספר שמתקבל, 0.8. כן, שמעתם נכון. העומס המטורף הזה של שבע ספרות שגרם למערכת לקרוס, הוביל לאובדן קיבולת של פחות מריבוע חזותי אחד. המערכת איבדה רק 0.8 ריבועים.",
+      "visual": {
+        "type": "data",
+        "concept": "Cowan's k with its formula. Five squares stand for the roughly five items held without load; under a correctly recalled seven-digit load, k falls from 5.0 to 4.2 and the fifth square loses four fifths of itself. The k for failed recall, 2.9, is noted.",
+        "elements": [
+          "K badge",
+          "row of squares",
+          "large number"
+        ]
+      },
+      "onScreenText": [
+        "Cowan's K",
+        "k = N × (2p − 1)",
+        "5.0 → 4.2",
+        "0.8",
+        "פחות מריבוע אחד"
+      ],
+      "cues": [
+        {
+          "id": "weapon",
+          "atMs": 298240,
+          "word": "בנשק",
+          "action": "The tool is introduced"
+        },
+        {
+          "id": "formula",
+          "atMs": 301710,
+          "word": "נוסחה",
+          "action": "The formula for k"
+        },
+        {
+          "id": "k",
+          "atMs": 303750,
+          "word": "Cowan's",
+          "action": "The K badge"
+        },
+        {
+          "id": "items",
+          "atMs": 306360,
+          "word": "פריטים",
+          "action": "The row of squares"
+        },
+        {
+          "id": "apply",
+          "atMs": 311600,
+          "word": "ונפעיל",
+          "action": "The seven-digit load is applied"
+        },
+        {
+          "id": "price",
+          "atMs": 315740,
+          "word": "המחיר",
+          "action": "The cost is measured"
+        },
+        {
+          "id": "result",
+          "atMs": 321970,
+          "word": "0.8.",
+          "action": "0.8 lands"
+        },
+        {
+          "id": "less",
+          "atMs": 330750,
+          "word": "פחות",
+          "action": "One square loses most of itself"
+        },
+        {
+          "id": "only",
+          "atMs": 333950,
+          "word": "0.8",
+          "action": "The loss is restated"
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "startMs": 335900,
+      "endMs": 365900,
+      "title": "הפער הלוגי",
+      "summary": "The logical gap: if verbal and visual memory shared one narrow store, seven digits should have pushed out far more squares. How did seven digits and nearly all the squares fit? The finding undermines a narrow shared store.",
+      "narration": "המציאות המתמטית הזו חושפת פער לוגי ענק בטיעון המרכזי שלהם, וזו בדיוק הביקורת שאתם צריכים להביא למטלה שלכם. תחשבו על זה. אם הזיכרון המילולי והחזותי חולקים את אותו מכל אחסון, כמו שהם טוענים, עומס פליש של שבע ספרות היה צריך לדחוק החוצה הרבה הרבה יותר ריבועים. הרי אם יש לי במשאב המרכזי מקום לכמה פריטים בודדים, איך בדיוק נכנסו לשם גם שבע ספרות וגם כמעט כל הריבועים החזותיים? הממצא הזה פשוט מפרק את ההנחה של מאגר אחסון משותף וצר.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Expected against measured. If digits and squares shared one store, seven digits should cost about 3.5 to 7 squares; the measured cost is 0.6 to 0.8.",
+        "elements": [
+          "expected panel",
+          "actual panel"
+        ]
+      },
+      "onScreenText": [
+        "הציפייה: 3.5 עד 7 ריבועים",
+        "בפועל: 0.6–0.8",
+        "מאגר משותף וצר"
+      ],
+      "cues": [
+        {
+          "id": "gap",
+          "atMs": 337980,
+          "word": "פער",
+          "action": "The two panels"
+        },
+        {
+          "id": "shared",
+          "atMs": 347090,
+          "word": "מכל",
+          "action": "The narrow shared store"
+        },
+        {
+          "id": "expected",
+          "atMs": 350230,
+          "word": "שבע",
+          "action": "What a shared store predicts in squares lost"
+        },
+        {
+          "id": "push",
+          "atMs": 351150,
+          "word": "לדחוק",
+          "action": "Digits push squares out in the expected panel"
+        },
+        {
+          "id": "room",
+          "atMs": 355670,
+          "word": "מקום",
+          "action": "The few slots are counted"
+        },
+        {
+          "id": "fit",
+          "atMs": 358090,
+          "word": "נכנסו",
+          "action": "The actual panel: everything fits"
+        },
+        {
+          "id": "breaks",
+          "atMs": 362870,
+          "word": "מפרק",
+          "action": "The narrow-store assumption breaks"
+        }
+      ]
+    },
+    {
+      "id": "alternative",
+      "startMs": 365900,
+      "endMs": 402980,
+      "title": "הסבר חלופי",
+      "summary": "An alternative the study cannot rule out: storage is not the problem and may be large, like Baddeley's episodic buffer. The small loss is an attentional bottleneck during fast encoding. Once items are encoded they do not compete for space.",
+      "narration": "וזה מוביל אותנו להסבר חלופי וסביר שהמחקר הזה לא באמת מצליח לשלול. מה עם האחסון עצמו, המיכל, הוא בכלל לא הבעיה. אולי הוא גדול מספיק, כמו מושג האפיסודיק באפר של בדלי. אולי ההפרעה הזעירה שראינו, אותם 0.8 ריבועים, היא בסך הכל צוואר בקבוק של קשב, attentional transfer, בזמן הקידוד המהיר. כלומר, כשהקשב שלך עסוק בלשנן ספרות בזמן שהריבועים מופיעים, אתה פשוט מספיק לקודד קצת פחות. אבל ברגע שהם כבר קודדו פנימה, הם לא באמת מתחרים על אותו שטח אחסון. החוקרים מודים בזה בחצי פה בסוף, אבל חשוב שתבינו, זו ביקורת מהותית שמשנה את כל התמונה.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "A funnel: a narrow neck of attention at the entrance, a wide store below. While digits occupy attention, squares pass the neck a little more slowly and one barely gets through. Inside the wide store digits and squares sit side by side.",
+        "elements": [
+          "funnel neck",
+          "wide store",
+          "digits and squares"
+        ]
+      },
+      "onScreenText": [
+        "קשב בזמן הקידוד",
+        "צוואר בקבוק",
+        "אחסון ללא מגבלת קיבולת",
+        "Episodic Buffer, Baddeley (2000)"
+      ],
+      "cues": [
+        {
+          "id": "alt",
+          "atMs": 367030,
+          "word": "להסבר",
+          "action": "The alternative is announced"
+        },
+        {
+          "id": "storage",
+          "atMs": 371370,
+          "word": "האחסון",
+          "action": "The wide store appears"
+        },
+        {
+          "id": "big",
+          "atMs": 375210,
+          "word": "גדול",
+          "action": "The store is shown to be large"
+        },
+        {
+          "id": "buffer",
+          "atMs": 376630,
+          "word": "האפיסודיק",
+          "action": "The episodic buffer label"
+        },
+        {
+          "id": "tiny",
+          "atMs": 379080,
+          "word": "הזעירה",
+          "action": "The small loss is recalled"
+        },
+        {
+          "id": "neck",
+          "atMs": 382540,
+          "word": "צוואר",
+          "action": "The neck is highlighted"
+        },
+        {
+          "id": "transfer",
+          "atMs": 384040,
+          "word": "attentional",
+          "action": "The transfer into memory is named"
+        },
+        {
+          "id": "encoding",
+          "atMs": 385400,
+          "word": "הקידוד",
+          "action": "The encoding label"
+        },
+        {
+          "id": "busy",
+          "atMs": 387680,
+          "word": "עסוק",
+          "action": "Digits occupy the neck"
+        },
+        {
+          "id": "less",
+          "atMs": 391720,
+          "word": "קצת",
+          "action": "One square barely passes"
+        },
+        {
+          "id": "inside",
+          "atMs": 393620,
+          "word": "קודדו",
+          "action": "Items settle inside"
+        },
+        {
+          "id": "nocompete",
+          "atMs": 395220,
+          "word": "מתחרים",
+          "action": "They sit side by side"
+        }
+      ]
+    },
+    {
+      "id": "summary",
+      "startMs": 402980,
+      "endMs": 437700,
+      "title": "שלוש פסקאות למטלה",
+      "summary": "The assignment in three paragraphs: Cowan's argument against the domain-specific theory and why two digits are too weak; how covariation supports a shared resource; and the 0.8-squares problem with the attentional-bottleneck explanation.",
+      "narration": "הגענו לחלק האחרון. בואו נזקק את כל מה שדיברנו עליו היום לסיכום פרקטי לקראת המטלה שלכם. כדי לכתוב מטלה מבריקה, אתם צריכים לבנות שלוש פסקאות שיענו על השאלות האלו. ראשית, מה היה הטיעון של קוואן נגד תאוריית התחומים הספציפיים, ולמה שתי ספרות זה עומס חלש מדי. שנית, תסבירו איך הקו-וריאציה, זה שהכל קרס רק כשהם טעו בשבע הספרות, תומכת ברעיון המשאב המשותף. ושלישית, ופה תבריקו, נתחו את בעיית ה-0.8 ריבועים. תסבירו למה אובדן כזה קטן מערער את כל רעיון האחסון המשותף, ותציעו את הסבר צוואר הבקבוק הקשבי.",
+      "visual": {
+        "type": "diagram",
+        "concept": "Three numbered cards that arrive in turn; the third is emphasised.",
+        "elements": [
+          "three cards"
+        ]
+      },
+      "onScreenText": [
+        "הטיעון של קוואן",
+        "הקו-וריאציה",
+        "בעיית ה-0.8"
+      ],
+      "cues": [
+        {
+          "id": "three",
+          "atMs": 411790,
+          "word": "שלוש",
+          "action": "The three placeholders"
+        },
+        {
+          "id": "first",
+          "atMs": 413980,
+          "word": "ראשית,",
+          "action": "Card one"
+        },
+        {
+          "id": "second",
+          "atMs": 420400,
+          "word": "שנית,",
+          "action": "Card two"
+        },
+        {
+          "id": "third",
+          "atMs": 427460,
+          "word": "ושלישית,",
+          "action": "Card three"
+        },
+        {
+          "id": "shine",
+          "atMs": 428360,
+          "word": "תבריקו,",
+          "action": "Card three is emphasised"
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "startMs": 437700,
+      "endMs": 451094,
+      "title": "למחשבה",
+      "summary": "Closing question: do the senses really fight over one container, or is the brain more sophisticated than that? Good luck with the assignment.",
+      "narration": "אז, מה אתם אומרים? האם החושים שלנו באמת נאבקים על אותו מכל אחד, או שהמוח שלנו הרבה יותר מתוחכם מזה. קחו את זה למחשבה. המון בהצלחה במטלה שלכם.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "The two tanks return with the central core between them and a question mark; then a short sign-off.",
+        "elements": [
+          "two tanks",
+          "core",
+          "question mark"
+        ]
+      },
+      "onScreenText": [
+        "בהצלחה במטלה"
+      ],
+      "cues": [
+        {
+          "id": "fight",
+          "atMs": 440800,
+          "word": "נאבקים",
+          "action": "The two tanks pull on the core"
+        },
+        {
+          "id": "smart",
+          "atMs": 443820,
+          "word": "מתוחכם",
+          "action": "The question mark"
+        },
+        {
+          "id": "luck",
+          "atMs": 446320,
+          "word": "בהצלחה",
+          "action": "The sign-off"
+        }
+      ]
+    }
+  ]
+}

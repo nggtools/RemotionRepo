@@ -1,0 +1,4677 @@
+{
+  "version": 1,
+  "source": {
+    "file": "r-python-3.wav",
+    "sha256": "55d2713447ddd7d8bb634e8dd65ccfa8a79a80b402b8e21b05b5bd9326da9f81",
+    "durationSeconds": 273.789,
+    "durationMs": 273789
+  },
+  "engine": {
+    "name": "faster-whisper",
+    "key": "v1|ivrit-ai/whisper-large-v3-turbo-ct2|he|int8|beam5|noprompt",
+    "model": "ivrit-ai/whisper-large-v3-turbo-ct2",
+    "requestedLanguage": "he",
+    "computeType": "int8",
+    "beamSize": 5,
+    "wordTimestamps": true,
+    "vadFilter": true,
+    "prompt": null,
+    "detectedLanguage": "he",
+    "detectedLanguageProbability": 1
+  },
+  "language": "he",
+  "languageSpans": [],
+  "durationMs": 273789,
+  "segments": [
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "עכשיו",
+          "startMs": 0,
+          "endMs": 440,
+          "confidence": 0.9955
+        },
+        {
+          "text": "נעשה",
+          "startMs": 440,
+          "endMs": 940,
+          "confidence": 0.9334
+        },
+        {
+          "text": "פעולה",
+          "startMs": 940,
+          "endMs": 1300,
+          "confidence": 0.9999
+        },
+        {
+          "text": "דומה",
+          "startMs": 1300,
+          "endMs": 1640,
+          "confidence": 1
+        },
+        {
+          "text": "עם",
+          "startMs": 1640,
+          "endMs": 1800,
+          "confidence": 0.9976
+        },
+        {
+          "text": "שפת",
+          "startMs": 1800,
+          "endMs": 2100,
+          "confidence": 1
+        },
+        {
+          "text": "התכנות",
+          "startMs": 2100,
+          "endMs": 2500,
+          "confidence": 0.9991
+        },
+        {
+          "text": "השנייה",
+          "startMs": 2500,
+          "endMs": 2960,
+          "confidence": 0.9998
+        },
+        {
+          "text": "שנלמד",
+          "startMs": 2960,
+          "endMs": 3440,
+          "confidence": 0.9997
+        },
+        {
+          "text": "בקורס,",
+          "startMs": 3440,
+          "endMs": 3960,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 0,
+      "startMs": 0,
+      "endMs": 3960,
+      "text": "עכשיו נעשה פעולה דומה עם שפת התכנות השנייה שנלמד בקורס,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "פייתון.",
+          "startMs": 4200,
+          "endMs": 4720,
+          "confidence": 0.8963
+        }
+      ],
+      "id": 1,
+      "startMs": 4200,
+      "endMs": 4720,
+      "text": "פייתון."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "פייתון",
+          "startMs": 5240,
+          "endMs": 5720,
+          "confidence": 0.9974
+        },
+        {
+          "text": "היא",
+          "startMs": 5720,
+          "endMs": 5940,
+          "confidence": 0.9991
+        },
+        {
+          "text": "שפת",
+          "startMs": 5940,
+          "endMs": 6220,
+          "confidence": 0.9991
+        },
+        {
+          "text": "תכנות",
+          "startMs": 6220,
+          "endMs": 6560,
+          "confidence": 0.9998
+        },
+        {
+          "text": "נפוצה",
+          "startMs": 6560,
+          "endMs": 7120,
+          "confidence": 0.9997
+        },
+        {
+          "text": "מאוד,",
+          "startMs": 7120,
+          "endMs": 7400,
+          "confidence": 0.9988
+        }
+      ],
+      "id": 2,
+      "startMs": 5240,
+      "endMs": 7400,
+      "text": "פייתון היא שפת תכנות נפוצה מאוד,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "שמשמשת",
+          "startMs": 7440,
+          "endMs": 8280,
+          "confidence": 0.9999
+        },
+        {
+          "text": "בין",
+          "startMs": 8280,
+          "endMs": 8500,
+          "confidence": 0.9981
+        },
+        {
+          "text": "היתר",
+          "startMs": 8500,
+          "endMs": 8920,
+          "confidence": 1
+        },
+        {
+          "text": "לניתוח",
+          "startMs": 8920,
+          "endMs": 9440,
+          "confidence": 0.9999
+        },
+        {
+          "text": "נתונים,",
+          "startMs": 9440,
+          "endMs": 9960,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 3,
+      "startMs": 7440,
+      "endMs": 9960,
+      "text": "שמשמשת בין היתר לניתוח נתונים,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "אוטומציה,",
+          "startMs": 10080,
+          "endMs": 10880,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 4,
+      "startMs": 10080,
+      "endMs": 10880,
+      "text": "אוטומציה,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "מחקר",
+          "startMs": 11000,
+          "endMs": 11760,
+          "confidence": 0.9999
+        },
+        {
+          "text": "ובינה",
+          "startMs": 11760,
+          "endMs": 12240,
+          "confidence": 0.9892
+        },
+        {
+          "text": "מלאכותית.",
+          "startMs": 12240,
+          "endMs": 12780,
+          "confidence": 0.9998
+        }
+      ],
+      "id": 5,
+      "startMs": 11000,
+      "endMs": 12780,
+      "text": "מחקר ובינה מלאכותית."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "ניכנס",
+          "startMs": 13160,
+          "endMs": 13800,
+          "confidence": 0.9979
+        },
+        {
+          "text": "לאתר",
+          "startMs": 13800,
+          "endMs": 14300,
+          "confidence": 0.9999
+        },
+        {
+          "text": "python.org,",
+          "startMs": 14300,
+          "endMs": 15580,
+          "confidence": 0.8763
+        }
+      ],
+      "id": 6,
+      "startMs": 13160,
+      "endMs": 15580,
+      "text": "ניכנס לאתר python.org,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "נעבור",
+          "startMs": 15880,
+          "endMs": 16420,
+          "confidence": 0.9997
+        },
+        {
+          "text": "לתפריט",
+          "startMs": 16420,
+          "endMs": 16940,
+          "confidence": 0.9994
+        },
+        {
+          "text": "downloads",
+          "startMs": 16940,
+          "endMs": 17300,
+          "confidence": 0.5372
+        },
+        {
+          "text": "ונבחר",
+          "startMs": 17300,
+          "endMs": 18480,
+          "confidence": 0.9677
+        },
+        {
+          "text": "windows.",
+          "startMs": 18480,
+          "endMs": 18880,
+          "confidence": 0.7861
+        }
+      ],
+      "id": 7,
+      "startMs": 15880,
+      "endMs": 18880,
+      "text": "נעבור לתפריט downloads ונבחר windows."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "נוריד",
+          "startMs": 19640,
+          "endMs": 20060,
+          "confidence": 0.9996
+        },
+        {
+          "text": "את",
+          "startMs": 20060,
+          "endMs": 20160,
+          "confidence": 0.9999
+        },
+        {
+          "text": "גרסת",
+          "startMs": 20160,
+          "endMs": 20580,
+          "confidence": 0.9992
+        },
+        {
+          "text": "פייתון",
+          "startMs": 20580,
+          "endMs": 20980,
+          "confidence": 0.9781
+        },
+        {
+          "text": "3",
+          "startMs": 20980,
+          "endMs": 21180,
+          "confidence": 0.961
+        },
+        {
+          "text": "העדכנית",
+          "startMs": 21180,
+          "endMs": 22040,
+          "confidence": 0.9633
+        },
+        {
+          "text": "שמתאימה",
+          "startMs": 22040,
+          "endMs": 22680,
+          "confidence": 0.8738
+        },
+        {
+          "text": "למחשב",
+          "startMs": 22680,
+          "endMs": 23080,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שלנו.",
+          "startMs": 23080,
+          "endMs": 23400,
+          "confidence": 1
+        }
+      ],
+      "id": 8,
+      "startMs": 19640,
+      "endMs": 23400,
+      "text": "נוריד את גרסת פייתון 3 העדכנית שמתאימה למחשב שלנו."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8694,
+      "words": [
+        {
+          "text": "אם",
+          "startMs": 23660,
+          "endMs": 24040,
+          "confidence": 0.9983
+        },
+        {
+          "text": "אנחנו",
+          "startMs": 24040,
+          "endMs": 24260,
+          "confidence": 0.9999
+        },
+        {
+          "text": "משתמשים",
+          "startMs": 24260,
+          "endMs": 24740,
+          "confidence": 0.9999
+        },
+        {
+          "text": "בקובץ",
+          "startMs": 24740,
+          "endMs": 25180,
+          "confidence": 0.9997
+        },
+        {
+          "text": "ההתקנה",
+          "startMs": 25180,
+          "endMs": 25600,
+          "confidence": 0.9234,
+          "heard": "ההדכנה"
+        },
+        {
+          "text": "הקלאסי,",
+          "startMs": 25600,
+          "endMs": 26180,
+          "confidence": 0.9988
+        }
+      ],
+      "id": 9,
+      "startMs": 23660,
+      "endMs": 26180,
+      "text": "אם אנחנו משתמשים בקובץ ההתקנה הקלאסי,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8807,
+      "words": [
+        {
+          "text": "יש",
+          "startMs": 26180,
+          "endMs": 26700,
+          "confidence": 0.9968
+        },
+        {
+          "text": "דבר",
+          "startMs": 26700,
+          "endMs": 27000,
+          "confidence": 1
+        },
+        {
+          "text": "אחד",
+          "startMs": 27000,
+          "endMs": 27180,
+          "confidence": 0.9999
+        },
+        {
+          "text": "חשוב",
+          "startMs": 27180,
+          "endMs": 27700,
+          "confidence": 1
+        },
+        {
+          "text": "במיוחד",
+          "startMs": 27700,
+          "endMs": 28260,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שצריך",
+          "startMs": 28260,
+          "endMs": 28720,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לעשות",
+          "startMs": 28720,
+          "endMs": 29160,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לפני",
+          "startMs": 29160,
+          "endMs": 29800,
+          "confidence": 0.9873
+        },
+        {
+          "text": "שלוחצים",
+          "startMs": 29800,
+          "endMs": 30400,
+          "confidence": 0.9998
+        },
+        {
+          "text": "על",
+          "startMs": 30400,
+          "endMs": 30600,
+          "confidence": 0.9998
+        },
+        {
+          "text": "install",
+          "startMs": 30600,
+          "endMs": 31020,
+          "confidence": 0.319
+        },
+        {
+          "text": "now.",
+          "startMs": 31020,
+          "endMs": 31440,
+          "confidence": 0.976
+        }
+      ],
+      "id": 10,
+      "startMs": 26180,
+      "endMs": 31440,
+      "text": "יש דבר אחד חשוב במיוחד שצריך לעשות לפני שלוחצים על install now."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8807,
+      "words": [
+        {
+          "text": "בתחתית",
+          "startMs": 31680,
+          "endMs": 32420,
+          "confidence": 0.999
+        },
+        {
+          "text": "חלון",
+          "startMs": 32420,
+          "endMs": 32740,
+          "confidence": 0.9999
+        },
+        {
+          "text": "ההתקנה",
+          "startMs": 32740,
+          "endMs": 33240,
+          "confidence": 0.9992
+        },
+        {
+          "text": "נמצאת",
+          "startMs": 33240,
+          "endMs": 33820,
+          "confidence": 0.9811
+        },
+        {
+          "text": "תיבה",
+          "startMs": 33820,
+          "endMs": 34260,
+          "confidence": 0.9993
+        },
+        {
+          "text": "עם",
+          "startMs": 34260,
+          "endMs": 34380,
+          "confidence": 0.9998
+        },
+        {
+          "text": "הכיתוב",
+          "startMs": 34380,
+          "endMs": 34920,
+          "confidence": 0.9741
+        },
+        {
+          "text": "add",
+          "startMs": 34920,
+          "endMs": 35420,
+          "confidence": 0.7216
+        },
+        {
+          "text": "python.exe",
+          "startMs": 35420,
+          "endMs": 37400,
+          "confidence": 0.834
+        },
+        {
+          "text": "to",
+          "startMs": 37400,
+          "endMs": 37760,
+          "confidence": 0.9814
+        },
+        {
+          "text": "path.",
+          "startMs": 37760,
+          "endMs": 37960,
+          "confidence": 0.9911
+        }
+      ],
+      "id": 11,
+      "startMs": 31680,
+      "endMs": 37960,
+      "text": "בתחתית חלון ההתקנה נמצאת תיבה עם הכיתוב add python.exe to path."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8807,
+      "words": [
+        {
+          "text": "נסמן",
+          "startMs": 38540,
+          "endMs": 39000,
+          "confidence": 0.9984
+        },
+        {
+          "text": "אותה.",
+          "startMs": 39000,
+          "endMs": 39280,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 12,
+      "startMs": 38540,
+      "endMs": 39280,
+      "text": "נסמן אותה."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8807,
+      "words": [
+        {
+          "text": "עכשיו",
+          "startMs": 39660,
+          "endMs": 40080,
+          "confidence": 0.9992
+        },
+        {
+          "text": "אנחנו",
+          "startMs": 40080,
+          "endMs": 40520,
+          "confidence": 0.523
+        },
+        {
+          "text": "כבר",
+          "startMs": 40520,
+          "endMs": 40760,
+          "confidence": 1
+        },
+        {
+          "text": "יודעים",
+          "startMs": 40760,
+          "endMs": 41040,
+          "confidence": 1
+        },
+        {
+          "text": "בדיוק",
+          "startMs": 41040,
+          "endMs": 41560,
+          "confidence": 0.9999
+        },
+        {
+          "text": "מה",
+          "startMs": 41560,
+          "endMs": 41760,
+          "confidence": 0.9999
+        },
+        {
+          "text": "המשמעות",
+          "startMs": 41760,
+          "endMs": 42220,
+          "confidence": 0.9999
+        },
+        {
+          "text": "של",
+          "startMs": 42220,
+          "endMs": 42360,
+          "confidence": 1
+        },
+        {
+          "text": "התיבה",
+          "startMs": 42360,
+          "endMs": 42760,
+          "confidence": 0.9997
+        },
+        {
+          "text": "הזאת.",
+          "startMs": 42760,
+          "endMs": 43060,
+          "confidence": 0.9995
+        }
+      ],
+      "id": 13,
+      "startMs": 39660,
+      "endMs": 43060,
+      "text": "עכשיו אנחנו כבר יודעים בדיוק מה המשמעות של התיבה הזאת."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8807,
+      "words": [
+        {
+          "text": "היא",
+          "startMs": 43260,
+          "endMs": 43580,
+          "confidence": 0.9993
+        },
+        {
+          "text": "מבקשת",
+          "startMs": 43580,
+          "endMs": 44060,
+          "confidence": 1
+        },
+        {
+          "text": "מתוכנת",
+          "startMs": 44060,
+          "endMs": 44520,
+          "confidence": 0.9997
+        },
+        {
+          "text": "ההתקנה",
+          "startMs": 44520,
+          "endMs": 45020,
+          "confidence": 0.9997
+        },
+        {
+          "text": "להוסיף",
+          "startMs": 45020,
+          "endMs": 45740,
+          "confidence": 0.9992
+        },
+        {
+          "text": "עבורנו",
+          "startMs": 45740,
+          "endMs": 46200,
+          "confidence": 0.9992
+        },
+        {
+          "text": "את",
+          "startMs": 46200,
+          "endMs": 46380,
+          "confidence": 0.9997
+        },
+        {
+          "text": "התיקייה",
+          "startMs": 46380,
+          "endMs": 46820,
+          "confidence": 0.9937
+        },
+        {
+          "text": "של",
+          "startMs": 46820,
+          "endMs": 46980,
+          "confidence": 1
+        },
+        {
+          "text": "פייתון",
+          "startMs": 46980,
+          "endMs": 47480,
+          "confidence": 0.9766
+        },
+        {
+          "text": "לרשימת",
+          "startMs": 47480,
+          "endMs": 48120,
+          "confidence": 0.9997
+        },
+        {
+          "text": "ה-path,",
+          "startMs": 48120,
+          "endMs": 48460,
+          "confidence": 0.7564
+        }
+      ],
+      "id": 14,
+      "startMs": 43260,
+      "endMs": 48460,
+      "text": "היא מבקשת מתוכנת ההתקנה להוסיף עבורנו את התיקייה של פייתון לרשימת ה-path,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8807,
+      "words": [
+        {
+          "text": "במקום",
+          "startMs": 48720,
+          "endMs": 49300,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שנצטרך",
+          "startMs": 49300,
+          "endMs": 49820,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לעשות",
+          "startMs": 49820,
+          "endMs": 50180,
+          "confidence": 0.9999
+        },
+        {
+          "text": "זאת",
+          "startMs": 50180,
+          "endMs": 50360,
+          "confidence": 0.9998
+        },
+        {
+          "text": "ידנית,",
+          "startMs": 50360,
+          "endMs": 50820,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 15,
+      "startMs": 48720,
+      "endMs": 50820,
+      "text": "במקום שנצטרך לעשות זאת ידנית,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8807,
+      "words": [
+        {
+          "text": "כמו",
+          "startMs": 50820,
+          "endMs": 51160,
+          "confidence": 0.9998
+        },
+        {
+          "text": "שעשינו",
+          "startMs": 51160,
+          "endMs": 51600,
+          "confidence": 1
+        },
+        {
+          "text": "עם",
+          "startMs": 51600,
+          "endMs": 51780,
+          "confidence": 0.9997
+        },
+        {
+          "text": "R.",
+          "startMs": 51780,
+          "endMs": 51980,
+          "confidence": 0.8213,
+          "heard": "r."
+        }
+      ],
+      "id": 16,
+      "startMs": 50820,
+      "endMs": 51980,
+      "text": "כמו שעשינו עם R."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8807,
+      "words": [
+        {
+          "text": "אם",
+          "startMs": 52200,
+          "endMs": 52640,
+          "confidence": 0.9943
+        },
+        {
+          "text": "האתר",
+          "startMs": 52640,
+          "endMs": 52980,
+          "confidence": 0.9998
+        },
+        {
+          "text": "מציע",
+          "startMs": 52980,
+          "endMs": 53320,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לנו",
+          "startMs": 53320,
+          "endMs": 53540,
+          "confidence": 1
+        },
+        {
+          "text": "את",
+          "startMs": 53540,
+          "endMs": 53720,
+          "confidence": 0.9998
+        },
+        {
+          "text": "python",
+          "startMs": 53720,
+          "endMs": 54080,
+          "confidence": 0.5363
+        },
+        {
+          "text": "install",
+          "startMs": 54080,
+          "endMs": 54460,
+          "confidence": 0.9409
+        },
+        {
+          "text": "manager,",
+          "startMs": 54460,
+          "endMs": 54840,
+          "confidence": 0.9569
+        }
+      ],
+      "id": 17,
+      "startMs": 52200,
+      "endMs": 54840,
+      "text": "אם האתר מציע לנו את python install manager,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "במקום",
+          "startMs": 54840,
+          "endMs": 55520,
+          "confidence": 0.9939
+        },
+        {
+          "text": "קובץ",
+          "startMs": 55520,
+          "endMs": 55860,
+          "confidence": 0.9997
+        },
+        {
+          "text": "ההתקנה",
+          "startMs": 55860,
+          "endMs": 56260,
+          "confidence": 0.9987
+        },
+        {
+          "text": "הקלאסי,",
+          "startMs": 56260,
+          "endMs": 56780,
+          "confidence": 0.9995
+        }
+      ],
+      "id": 18,
+      "startMs": 54840,
+      "endMs": 56780,
+      "text": "במקום קובץ ההתקנה הקלאסי,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "נוכל",
+          "startMs": 56800,
+          "endMs": 57360,
+          "confidence": 0.9987
+        },
+        {
+          "text": "להשתמש",
+          "startMs": 57360,
+          "endMs": 57760,
+          "confidence": 0.9995
+        },
+        {
+          "text": "גם",
+          "startMs": 57760,
+          "endMs": 57980,
+          "confidence": 0.9998
+        },
+        {
+          "text": "בו,",
+          "startMs": 57980,
+          "endMs": 58220,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 19,
+      "startMs": 56800,
+      "endMs": 58220,
+      "text": "נוכל להשתמש גם בו,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "ולאשר",
+          "startMs": 58260,
+          "endMs": 58980,
+          "confidence": 0.9989
+        },
+        {
+          "text": "את",
+          "startMs": 58980,
+          "endMs": 59100,
+          "confidence": 0.9997
+        },
+        {
+          "text": "הוספת",
+          "startMs": 59100,
+          "endMs": 59480,
+          "confidence": 0.9996
+        },
+        {
+          "text": "הנתיב",
+          "startMs": 59480,
+          "endMs": 59860,
+          "confidence": 0.9997
+        },
+        {
+          "text": "ל-Path",
+          "startMs": 59860,
+          "endMs": 60340,
+          "confidence": 0.7647
+        },
+        {
+          "text": "אם",
+          "startMs": 60340,
+          "endMs": 60600,
+          "confidence": 0.7661
+        },
+        {
+          "text": "האפשרות",
+          "startMs": 60600,
+          "endMs": 61040,
+          "confidence": 0.9998
+        },
+        {
+          "text": "מופיעה.",
+          "startMs": 61040,
+          "endMs": 61540,
+          "confidence": 0.9877
+        }
+      ],
+      "id": 20,
+      "startMs": 58260,
+      "endMs": 61540,
+      "text": "ולאשר את הוספת הנתיב ל-Path אם האפשרות מופיעה."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "המטרה",
+          "startMs": 61940,
+          "endMs": 62400,
+          "confidence": 0.9981
+        },
+        {
+          "text": "בשני",
+          "startMs": 62400,
+          "endMs": 62740,
+          "confidence": 0.9926
+        },
+        {
+          "text": "המקרים",
+          "startMs": 62740,
+          "endMs": 63220,
+          "confidence": 0.9999
+        },
+        {
+          "text": "היא",
+          "startMs": 63220,
+          "endMs": 63520,
+          "confidence": 0.9149
+        },
+        {
+          "text": "ש-Bash",
+          "startMs": 63520,
+          "endMs": 64060,
+          "confidence": 0.5978
+        },
+        {
+          "text": "תדע",
+          "startMs": 64060,
+          "endMs": 64520,
+          "confidence": 0.999
+        },
+        {
+          "text": "למצוא",
+          "startMs": 64520,
+          "endMs": 64880,
+          "confidence": 0.9999
+        },
+        {
+          "text": "את",
+          "startMs": 64880,
+          "endMs": 65000,
+          "confidence": 1
+        },
+        {
+          "text": "פייתון.",
+          "startMs": 65000,
+          "endMs": 65400,
+          "confidence": 0.9523
+        }
+      ],
+      "id": 21,
+      "startMs": 61940,
+      "endMs": 65400,
+      "text": "המטרה בשני המקרים היא ש-Bash תדע למצוא את פייתון."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "בסיום",
+          "startMs": 65830,
+          "endMs": 66470,
+          "confidence": 0.9998
+        },
+        {
+          "text": "ההתקנה",
+          "startMs": 66470,
+          "endMs": 66950,
+          "confidence": 0.9997
+        },
+        {
+          "text": "אפשר",
+          "startMs": 66950,
+          "endMs": 67410,
+          "confidence": 0.7097
+        },
+        {
+          "text": "לפתוח",
+          "startMs": 67410,
+          "endMs": 67790,
+          "confidence": 0.9996
+        },
+        {
+          "text": "שוב",
+          "startMs": 67790,
+          "endMs": 68090,
+          "confidence": 0.9998
+        },
+        {
+          "text": "את",
+          "startMs": 68090,
+          "endMs": 68210,
+          "confidence": 0.9998
+        },
+        {
+          "text": "חלון",
+          "startMs": 68210,
+          "endMs": 68490,
+          "confidence": 0.9843
+        },
+        {
+          "text": "משתני",
+          "startMs": 68490,
+          "endMs": 68850,
+          "confidence": 0.9779,
+          "heard": "משתנה"
+        },
+        {
+          "text": "הסביבה",
+          "startMs": 68850,
+          "endMs": 69370,
+          "confidence": 0.9994
+        },
+        {
+          "text": "ולראות",
+          "startMs": 69370,
+          "endMs": 70030,
+          "confidence": 0.8471
+        },
+        {
+          "text": "את",
+          "startMs": 70030,
+          "endMs": 70150,
+          "confidence": 1
+        },
+        {
+          "text": "הנתיבים",
+          "startMs": 70150,
+          "endMs": 70590,
+          "confidence": 1
+        },
+        {
+          "text": "שנוספו.",
+          "startMs": 70590,
+          "endMs": 71110,
+          "confidence": 1
+        }
+      ],
+      "id": 22,
+      "startMs": 65830,
+      "endMs": 71110,
+      "text": "בסיום ההתקנה אפשר לפתוח שוב את חלון משתני הסביבה ולראות את הנתיבים שנוספו."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "נסגור",
+          "startMs": 71420,
+          "endMs": 72100,
+          "confidence": 0.9994
+        },
+        {
+          "text": "את",
+          "startMs": 72100,
+          "endMs": 72200,
+          "confidence": 0.9999
+        },
+        {
+          "text": "Git Bash",
+          "startMs": 72200,
+          "endMs": 72760,
+          "confidence": 0.7907,
+          "heard": "גיט-Bash"
+        },
+        {
+          "text": "ונפתח",
+          "startMs": 72760,
+          "endMs": 73260,
+          "confidence": 0.987
+        },
+        {
+          "text": "אותו",
+          "startMs": 73260,
+          "endMs": 73480,
+          "confidence": 0.9999
+        },
+        {
+          "text": "מחדש.",
+          "startMs": 73480,
+          "endMs": 74060,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 23,
+      "startMs": 71420,
+      "endMs": 74060,
+      "text": "נסגור את Git Bash ונפתח אותו מחדש."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "נקליד",
+          "startMs": 74240,
+          "endMs": 74940,
+          "confidence": 0.9717
+        },
+        {
+          "text": "which",
+          "startMs": 74940,
+          "endMs": 75480,
+          "confidence": 0.4109,
+          "heard": "Wich"
+        },
+        {
+          "text": "python.",
+          "startMs": 75480,
+          "endMs": 75880,
+          "confidence": 0.3707,
+          "heard": "Python."
+        },
+        {
+          "text": "נוכל",
+          "startMs": 76320,
+          "endMs": 76880,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לראות",
+          "startMs": 76880,
+          "endMs": 77200,
+          "confidence": 0.9998
+        },
+        {
+          "text": "את",
+          "startMs": 77200,
+          "endMs": 77320,
+          "confidence": 0.9998
+        },
+        {
+          "text": "הנתיב",
+          "startMs": 77320,
+          "endMs": 77700,
+          "confidence": 0.9999
+        },
+        {
+          "text": "של",
+          "startMs": 77700,
+          "endMs": 77820,
+          "confidence": 0.9997
+        },
+        {
+          "text": "המפרש.",
+          "startMs": 77820,
+          "endMs": 78380,
+          "confidence": 0.9995
+        }
+      ],
+      "id": 24,
+      "startMs": 74240,
+      "endMs": 78380,
+      "text": "נקליד which python. נוכל לראות את הנתיב של המפרש."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "לאחר",
+          "startMs": 78800,
+          "endMs": 79320,
+          "confidence": 0.9995
+        },
+        {
+          "text": "מכן",
+          "startMs": 79320,
+          "endMs": 79680,
+          "confidence": 0.9996
+        },
+        {
+          "text": "נקליד",
+          "startMs": 79680,
+          "endMs": 80280,
+          "confidence": 0.9685
+        },
+        {
+          "text": "Python,",
+          "startMs": 80280,
+          "endMs": 80660,
+          "confidence": 0.8863
+        }
+      ],
+      "id": 25,
+      "startMs": 78800,
+      "endMs": 80660,
+      "text": "לאחר מכן נקליד Python,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "רווח,",
+          "startMs": 80920,
+          "endMs": 81580,
+          "confidence": 0.9837
+        }
+      ],
+      "id": 26,
+      "startMs": 80920,
+      "endMs": 81580,
+      "text": "רווח,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "שני",
+          "startMs": 81940,
+          "endMs": 82220,
+          "confidence": 0.996
+        },
+        {
+          "text": "מקפים,",
+          "startMs": 82220,
+          "endMs": 82780,
+          "confidence": 0.9987
+        }
+      ],
+      "id": 27,
+      "startMs": 81940,
+      "endMs": 82780,
+      "text": "שני מקפים,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8419,
+      "words": [
+        {
+          "text": "ואז",
+          "startMs": 83000,
+          "endMs": 83480,
+          "confidence": 0.9997
+        },
+        {
+          "text": "version.",
+          "startMs": 83480,
+          "endMs": 83900,
+          "confidence": 0.2762
+        }
+      ],
+      "id": 28,
+      "startMs": 83000,
+      "endMs": 83900,
+      "text": "ואז version."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8842,
+      "words": [
+        {
+          "text": "הפקודה",
+          "startMs": 84520,
+          "endMs": 84960,
+          "confidence": 0.99
+        },
+        {
+          "text": "תציג",
+          "startMs": 84960,
+          "endMs": 85420,
+          "confidence": 0.9999
+        },
+        {
+          "text": "את",
+          "startMs": 85420,
+          "endMs": 85500,
+          "confidence": 0.9999
+        },
+        {
+          "text": "גרסת",
+          "startMs": 85500,
+          "endMs": 85940,
+          "confidence": 0.9991
+        },
+        {
+          "text": "פייתון",
+          "startMs": 85940,
+          "endMs": 86360,
+          "confidence": 0.9756
+        },
+        {
+          "text": "שמותקנת",
+          "startMs": 86360,
+          "endMs": 86980,
+          "confidence": 0.9966
+        },
+        {
+          "text": "במחשב.",
+          "startMs": 86980,
+          "endMs": 87500,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 29,
+      "startMs": 84520,
+      "endMs": 87500,
+      "text": "הפקודה תציג את גרסת פייתון שמותקנת במחשב."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8842,
+      "words": [
+        {
+          "text": "אם",
+          "startMs": 87700,
+          "endMs": 88160,
+          "confidence": 0.9816
+        },
+        {
+          "text": "הפקודה",
+          "startMs": 88160,
+          "endMs": 88500,
+          "confidence": 0.9999
+        },
+        {
+          "text": "פותחת",
+          "startMs": 88500,
+          "endMs": 88980,
+          "confidence": 1
+        },
+        {
+          "text": "את",
+          "startMs": 88980,
+          "endMs": 89100,
+          "confidence": 0.9998
+        },
+        {
+          "text": "Microsoft",
+          "startMs": 89100,
+          "endMs": 89460,
+          "confidence": 0.646
+        },
+        {
+          "text": "Store",
+          "startMs": 89460,
+          "endMs": 89940,
+          "confidence": 0.993
+        },
+        {
+          "text": "במקום",
+          "startMs": 89940,
+          "endMs": 90380,
+          "confidence": 0.9965
+        },
+        {
+          "text": "את",
+          "startMs": 90380,
+          "endMs": 90480,
+          "confidence": 0.9999
+        },
+        {
+          "text": "פייתון,",
+          "startMs": 90480,
+          "endMs": 90940,
+          "confidence": 0.968
+        }
+      ],
+      "id": 30,
+      "startMs": 87700,
+      "endMs": 90940,
+      "text": "אם הפקודה פותחת את Microsoft Store במקום את פייתון,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8842,
+      "words": [
+        {
+          "text": "נוכל",
+          "startMs": 91060,
+          "endMs": 91520,
+          "confidence": 0.9998
+        },
+        {
+          "text": "להיכנס",
+          "startMs": 91520,
+          "endMs": 91940,
+          "confidence": 0.9998
+        },
+        {
+          "text": "להגדרות",
+          "startMs": 91940,
+          "endMs": 92460,
+          "confidence": 0.9996
+        },
+        {
+          "text": "של",
+          "startMs": 92460,
+          "endMs": 92620,
+          "confidence": 1
+        },
+        {
+          "text": "Windows,",
+          "startMs": 92620,
+          "endMs": 92880,
+          "confidence": 0.9663
+        }
+      ],
+      "id": 31,
+      "startMs": 91060,
+      "endMs": 92880,
+      "text": "נוכל להיכנס להגדרות של Windows,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8842,
+      "words": [
+        {
+          "text": "לחפש",
+          "startMs": 93260,
+          "endMs": 93960,
+          "confidence": 0.9994
+        },
+        {
+          "text": "Manage",
+          "startMs": 93960,
+          "endMs": 94560,
+          "confidence": 0.7816
+        },
+        {
+          "text": "App",
+          "startMs": 94560,
+          "endMs": 94720,
+          "confidence": 0.8865
+        },
+        {
+          "text": "Execution",
+          "startMs": 94720,
+          "endMs": 95420,
+          "confidence": 0.9246
+        },
+        {
+          "text": "Aliases",
+          "startMs": 95420,
+          "endMs": 96040,
+          "confidence": 0.2926
+        },
+        {
+          "text": "ולבטל",
+          "startMs": 96040,
+          "endMs": 96880,
+          "confidence": 0.9363
+        },
+        {
+          "text": "את",
+          "startMs": 96880,
+          "endMs": 96980,
+          "confidence": 0.9999
+        },
+        {
+          "text": "קיצורי",
+          "startMs": 96980,
+          "endMs": 97380,
+          "confidence": 0.9994
+        },
+        {
+          "text": "הדרך",
+          "startMs": 97380,
+          "endMs": 97760,
+          "confidence": 0.9999
+        },
+        {
+          "text": "של",
+          "startMs": 97760,
+          "endMs": 98040,
+          "confidence": 0.9999
+        },
+        {
+          "text": "App",
+          "startMs": 98040,
+          "endMs": 98240,
+          "confidence": 0.9683
+        },
+        {
+          "text": "Installer",
+          "startMs": 98240,
+          "endMs": 98720,
+          "confidence": 0.6292
+        },
+        {
+          "text": "שמפנים",
+          "startMs": 98720,
+          "endMs": 99380,
+          "confidence": 0.9544
+        },
+        {
+          "text": "לחנות",
+          "startMs": 99380,
+          "endMs": 99840,
+          "confidence": 0.9955
+        },
+        {
+          "text": "במקום",
+          "startMs": 99840,
+          "endMs": 100440,
+          "confidence": 0.8828
+        },
+        {
+          "text": "להתקנת",
+          "startMs": 100440,
+          "endMs": 100880,
+          "confidence": 0.9996
+        },
+        {
+          "text": "פייתון",
+          "startMs": 100880,
+          "endMs": 101260,
+          "confidence": 0.9992
+        },
+        {
+          "text": "שלנו.",
+          "startMs": 101260,
+          "endMs": 101600,
+          "confidence": 0.9998
+        }
+      ],
+      "id": 32,
+      "startMs": 93260,
+      "endMs": 101600,
+      "text": "לחפש Manage App Execution Aliases ולבטל את קיצורי הדרך של App Installer שמפנים לחנות במקום להתקנת פייתון שלנו."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8842,
+      "words": [
+        {
+          "text": "עכשיו",
+          "startMs": 101980,
+          "endMs": 102620,
+          "confidence": 0.9976
+        },
+        {
+          "text": "נקליד",
+          "startMs": 102620,
+          "endMs": 103100,
+          "confidence": 0.9602
+        },
+        {
+          "text": "Python",
+          "startMs": 103100,
+          "endMs": 103460,
+          "confidence": 0.7933
+        },
+        {
+          "text": "ונלחץ",
+          "startMs": 103460,
+          "endMs": 104340,
+          "confidence": 0.9975
+        },
+        {
+          "text": "Enter.",
+          "startMs": 104340,
+          "endMs": 104580,
+          "confidence": 0.9923
+        }
+      ],
+      "id": 33,
+      "startMs": 101980,
+      "endMs": 104580,
+      "text": "עכשיו נקליד Python ונלחץ Enter."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8842,
+      "words": [
+        {
+          "text": "שימו",
+          "startMs": 105100,
+          "endMs": 105560,
+          "confidence": 0.9984
+        },
+        {
+          "text": "לב",
+          "startMs": 105560,
+          "endMs": 105740,
+          "confidence": 0.9998
+        },
+        {
+          "text": "לסימן",
+          "startMs": 105740,
+          "endMs": 106260,
+          "confidence": 0.9998
+        },
+        {
+          "text": "שמופיע",
+          "startMs": 106260,
+          "endMs": 106740,
+          "confidence": 0.9996
+        },
+        {
+          "text": "בתחילת",
+          "startMs": 106740,
+          "endMs": 107180,
+          "confidence": 0.9998
+        },
+        {
+          "text": "השורה.",
+          "startMs": 107180,
+          "endMs": 107520,
+          "confidence": 0.9998
+        }
+      ],
+      "id": 34,
+      "startMs": 105100,
+      "endMs": 107520,
+      "text": "שימו לב לסימן שמופיע בתחילת השורה."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8842,
+      "words": [
+        {
+          "text": "הפעם",
+          "startMs": 107780,
+          "endMs": 108440,
+          "confidence": 0.9997
+        },
+        {
+          "text": "מופיעים",
+          "startMs": 108440,
+          "endMs": 108980,
+          "confidence": 0.9963
+        },
+        {
+          "text": "שלושה",
+          "startMs": 108980,
+          "endMs": 109440,
+          "confidence": 0.9973
+        },
+        {
+          "text": "סימני",
+          "startMs": 109440,
+          "endMs": 109860,
+          "confidence": 0.9997
+        },
+        {
+          "text": "גדול",
+          "startMs": 109860,
+          "endMs": 110200,
+          "confidence": 0.9992
+        },
+        {
+          "text": "מ.",
+          "startMs": 110200,
+          "endMs": 110380,
+          "confidence": 0.956,
+          "heard": "M."
+        },
+        {
+          "text": "זה",
+          "startMs": 110620,
+          "endMs": 111040,
+          "confidence": 0.9978
+        },
+        {
+          "text": "אומר",
+          "startMs": 111040,
+          "endMs": 111320,
+          "confidence": 0.9992
+        },
+        {
+          "text": "שהמפרש",
+          "startMs": 111320,
+          "endMs": 112120,
+          "confidence": 0.9693
+        }
+      ],
+      "id": 35,
+      "startMs": 107780,
+      "endMs": 112120,
+      "text": "הפעם מופיעים שלושה סימני גדול מ. זה אומר שהמפרש"
+    },
+    {
+      "language": "he",
+      "confidence": 0.83,
+      "words": [
+        {
+          "text": "של",
+          "startMs": 112120,
+          "endMs": 112260,
+          "confidence": 0.9654
+        },
+        {
+          "text": "פייתון",
+          "startMs": 112260,
+          "endMs": 112720,
+          "confidence": 0.9782
+        },
+        {
+          "text": "מקבל",
+          "startMs": 112720,
+          "endMs": 113200,
+          "confidence": 0.9938
+        },
+        {
+          "text": "עכשיו",
+          "startMs": 113200,
+          "endMs": 113480,
+          "confidence": 0.9998
+        },
+        {
+          "text": "את",
+          "startMs": 113480,
+          "endMs": 113640,
+          "confidence": 0.9998
+        },
+        {
+          "text": "ההוראות",
+          "startMs": 113640,
+          "endMs": 114080,
+          "confidence": 0.9997
+        },
+        {
+          "text": "שלנו.",
+          "startMs": 114080,
+          "endMs": 114440,
+          "confidence": 0.9998
+        }
+      ],
+      "id": 36,
+      "startMs": 112120,
+      "endMs": 114440,
+      "text": "של פייתון מקבל עכשיו את ההוראות שלנו."
+    },
+    {
+      "language": "he",
+      "confidence": 0.83,
+      "words": [
+        {
+          "text": "במנהל",
+          "startMs": 114960,
+          "endMs": 115380,
+          "confidence": 0.9976
+        },
+        {
+          "text": "המשימות",
+          "startMs": 115380,
+          "endMs": 115920,
+          "confidence": 0.9997
+        },
+        {
+          "text": "נוכל",
+          "startMs": 115920,
+          "endMs": 116340,
+          "confidence": 0.8949
+        },
+        {
+          "text": "למצוא",
+          "startMs": 116340,
+          "endMs": 116620,
+          "confidence": 1
+        },
+        {
+          "text": "את",
+          "startMs": 116620,
+          "endMs": 116740,
+          "confidence": 1
+        },
+        {
+          "text": "התהליך",
+          "startMs": 116740,
+          "endMs": 117280,
+          "confidence": 0.9997
+        },
+        {
+          "text": "python.exe.",
+          "startMs": 117280,
+          "endMs": 118160,
+          "confidence": 0.8329
+        }
+      ],
+      "id": 37,
+      "startMs": 114960,
+      "endMs": 118160,
+      "text": "במנהל המשימות נוכל למצוא את התהליך python.exe."
+    },
+    {
+      "language": "he",
+      "confidence": 0.83,
+      "words": [
+        {
+          "text": "נכתוב",
+          "startMs": 119320,
+          "endMs": 120140,
+          "confidence": 0.9978
+        },
+        {
+          "text": "2",
+          "startMs": 120140,
+          "endMs": 120660,
+          "confidence": 0.8065
+        },
+        {
+          "text": "ועוד",
+          "startMs": 120660,
+          "endMs": 121220,
+          "confidence": 0.9982
+        },
+        {
+          "text": "2.",
+          "startMs": 121220,
+          "endMs": 121400,
+          "confidence": 0.9999
+        },
+        {
+          "text": "קיבלנו",
+          "startMs": 122020,
+          "endMs": 122500,
+          "confidence": 0.9994
+        },
+        {
+          "text": "4.",
+          "startMs": 122500,
+          "endMs": 122740,
+          "confidence": 0.9992
+        },
+        {
+          "text": "נכתוב",
+          "startMs": 123240,
+          "endMs": 123760,
+          "confidence": 0.9998
+        },
+        {
+          "text": "print,",
+          "startMs": 123760,
+          "endMs": 124080,
+          "confidence": 0.8103
+        }
+      ],
+      "id": 38,
+      "startMs": 119320,
+      "endMs": 124080,
+      "text": "נכתוב 2 ועוד 2. קיבלנו 4. נכתוב print,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.83,
+      "words": [
+        {
+          "text": "ובתוך",
+          "startMs": 124240,
+          "endMs": 124840,
+          "confidence": 0.9992
+        },
+        {
+          "text": "סוגריים",
+          "startMs": 124840,
+          "endMs": 125300,
+          "confidence": 0.9991
+        },
+        {
+          "text": "ומרכאות",
+          "startMs": 125300,
+          "endMs": 125940,
+          "confidence": 0.9883
+        },
+        {
+          "text": "את",
+          "startMs": 125940,
+          "endMs": 126200,
+          "confidence": 0.7224
+        },
+        {
+          "text": "הטקסט",
+          "startMs": 126200,
+          "endMs": 126720,
+          "confidence": 0.9998
+        },
+        {
+          "text": "Hello",
+          "startMs": 126720,
+          "endMs": 127060,
+          "confidence": 0.297
+        },
+        {
+          "text": "Python.",
+          "startMs": 127060,
+          "endMs": 127440,
+          "confidence": 0.252
+        },
+        {
+          "text": "קיבלנו",
+          "startMs": 127900,
+          "endMs": 128580,
+          "confidence": 0.9998
+        },
+        {
+          "text": "את",
+          "startMs": 128580,
+          "endMs": 128720,
+          "confidence": 0.9999
+        },
+        {
+          "text": "הטקסט.",
+          "startMs": 128720,
+          "endMs": 129180,
+          "confidence": 1
+        }
+      ],
+      "id": 39,
+      "startMs": 124240,
+      "endMs": 129180,
+      "text": "ובתוך סוגריים ומרכאות את הטקסט Hello Python. קיבלנו את הטקסט."
+    },
+    {
+      "language": "he",
+      "confidence": 0.83,
+      "words": [
+        {
+          "text": "אם",
+          "startMs": 129440,
+          "endMs": 129760,
+          "confidence": 0.9984
+        },
+        {
+          "text": "המפרש",
+          "startMs": 129760,
+          "endMs": 130280,
+          "confidence": 0.9993
+        },
+        {
+          "text": "לא",
+          "startMs": 130280,
+          "endMs": 130460,
+          "confidence": 0.9998
+        },
+        {
+          "text": "מציג",
+          "startMs": 130460,
+          "endMs": 130840,
+          "confidence": 0.9997
+        },
+        {
+          "text": "את",
+          "startMs": 130840,
+          "endMs": 130920,
+          "confidence": 0.9998
+        },
+        {
+          "text": "שורת",
+          "startMs": 130920,
+          "endMs": 131240,
+          "confidence": 0.9999
+        },
+        {
+          "text": "ההנחיה",
+          "startMs": 131240,
+          "endMs": 131660,
+          "confidence": 0.9972
+        },
+        {
+          "text": "ב-Git Bash,",
+          "startMs": 131660,
+          "endMs": 132400,
+          "confidence": 0.8313,
+          "heard": "בגיט-באש,"
+        }
+      ],
+      "id": 40,
+      "startMs": 129440,
+      "endMs": 132400,
+      "text": "אם המפרש לא מציג את שורת ההנחיה ב-Git Bash,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.83,
+      "words": [
+        {
+          "text": "אפשר",
+          "startMs": 132520,
+          "endMs": 132900,
+          "confidence": 0.9998
+        },
+        {
+          "text": "לנסות",
+          "startMs": 132900,
+          "endMs": 133280,
+          "confidence": 1
+        },
+        {
+          "text": "להפעיל",
+          "startMs": 133280,
+          "endMs": 133700,
+          "confidence": 0.9999
+        },
+        {
+          "text": "אותו",
+          "startMs": 133700,
+          "endMs": 133880,
+          "confidence": 0.9999
+        },
+        {
+          "text": "באמצעות",
+          "startMs": 133880,
+          "endMs": 134500,
+          "confidence": 0.9998
+        },
+        {
+          "text": "פייתון",
+          "startMs": 134500,
+          "endMs": 135100,
+          "confidence": 0.771
+        },
+        {
+          "text": "עם",
+          "startMs": 135100,
+          "endMs": 135340,
+          "confidence": 0.9622
+        },
+        {
+          "text": "מקף",
+          "startMs": 135340,
+          "endMs": 135780,
+          "confidence": 0.6152,
+          "heard": "הקף"
+        },
+        {
+          "text": "והאות",
+          "startMs": 135780,
+          "endMs": 136380,
+          "confidence": 0.98
+        },
+        {
+          "text": "i,",
+          "startMs": 136380,
+          "endMs": 136680,
+          "confidence": 0.7273
+        }
+      ],
+      "id": 41,
+      "startMs": 132520,
+      "endMs": 136680,
+      "text": "אפשר לנסות להפעיל אותו באמצעות פייתון עם מקף והאות i,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.83,
+      "words": [
+        {
+          "text": "או",
+          "startMs": 136940,
+          "endMs": 137460,
+          "confidence": 0.999
+        },
+        {
+          "text": "באמצעות",
+          "startMs": 137460,
+          "endMs": 138220,
+          "confidence": 0.9985
+        },
+        {
+          "text": "winpty python.",
+          "startMs": 138220,
+          "endMs": 139620,
+          "confidence": 0.4996,
+          "heard": "winpt-pיתון."
+        }
+      ],
+      "id": 42,
+      "startMs": 136940,
+      "endMs": 139620,
+      "text": "או באמצעות winpty python."
+    },
+    {
+      "language": "he",
+      "confidence": 0.83,
+      "words": [
+        {
+          "text": "עכשיו,",
+          "startMs": 140000,
+          "endMs": 140460,
+          "confidence": 0.9954
+        }
+      ],
+      "id": 43,
+      "startMs": 140000,
+      "endMs": 140460,
+      "text": "עכשיו,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "בואו",
+          "startMs": 140460,
+          "endMs": 140900,
+          "confidence": 0.915
+        },
+        {
+          "text": "ננסה",
+          "startMs": 140900,
+          "endMs": 141260,
+          "confidence": 0.9992
+        },
+        {
+          "text": "להקליד",
+          "startMs": 141260,
+          "endMs": 141640,
+          "confidence": 0.9994
+        },
+        {
+          "text": "פקודה",
+          "startMs": 141640,
+          "endMs": 142020,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שאנחנו",
+          "startMs": 142020,
+          "endMs": 142480,
+          "confidence": 0.9984
+        },
+        {
+          "text": "כבר",
+          "startMs": 142480,
+          "endMs": 142680,
+          "confidence": 0.9998
+        },
+        {
+          "text": "מכירים,",
+          "startMs": 142680,
+          "endMs": 143180,
+          "confidence": 1
+        }
+      ],
+      "id": 44,
+      "startMs": 140460,
+      "endMs": 143180,
+      "text": "בואו ננסה להקליד פקודה שאנחנו כבר מכירים,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "pwd.",
+          "startMs": 143640,
+          "endMs": 144620,
+          "confidence": 0.2958
+        },
+        {
+          "text": "קיבלנו",
+          "startMs": 145580,
+          "endMs": 146060,
+          "confidence": 0.9994
+        },
+        {
+          "text": "שגיאה",
+          "startMs": 146060,
+          "endMs": 146500,
+          "confidence": 0.9972
+        },
+        {
+          "text": "שנקראת",
+          "startMs": 146500,
+          "endMs": 147120,
+          "confidence": 0.9468
+        },
+        {
+          "text": "name",
+          "startMs": 147120,
+          "endMs": 147460,
+          "confidence": 0.7342
+        },
+        {
+          "text": "error.",
+          "startMs": 147460,
+          "endMs": 147740,
+          "confidence": 0.9219
+        }
+      ],
+      "id": 45,
+      "startMs": 143640,
+      "endMs": 147740,
+      "text": "pwd. קיבלנו שגיאה שנקראת name error."
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "למה?",
+          "startMs": 148180,
+          "endMs": 148620,
+          "confidence": 0.9995
+        }
+      ],
+      "id": 46,
+      "startMs": 148180,
+      "endMs": 148620,
+      "text": "למה?"
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "כי",
+          "startMs": 148780,
+          "endMs": 149240,
+          "confidence": 0.9971
+        },
+        {
+          "text": "pwd",
+          "startMs": 149240,
+          "endMs": 150180,
+          "confidence": 0.9301
+        },
+        {
+          "text": "היא",
+          "startMs": 150180,
+          "endMs": 150580,
+          "confidence": 0.9982
+        },
+        {
+          "text": "פקודה",
+          "startMs": 150580,
+          "endMs": 150880,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שאנחנו",
+          "startMs": 150880,
+          "endMs": 151280,
+          "confidence": 0.9999
+        },
+        {
+          "text": "מכירים",
+          "startMs": 151280,
+          "endMs": 151680,
+          "confidence": 0.9999
+        },
+        {
+          "text": "מ-Bash,",
+          "startMs": 151680,
+          "endMs": 152200,
+          "confidence": 0.9527,
+          "heard": "מבאש,"
+        }
+      ],
+      "id": 47,
+      "startMs": 148780,
+      "endMs": 152200,
+      "text": "כי pwd היא פקודה שאנחנו מכירים מ-Bash,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "אבל",
+          "startMs": 152360,
+          "endMs": 152740,
+          "confidence": 0.9997
+        },
+        {
+          "text": "כרגע",
+          "startMs": 152740,
+          "endMs": 153240,
+          "confidence": 1
+        },
+        {
+          "text": "מי",
+          "startMs": 153240,
+          "endMs": 153540,
+          "confidence": 0.9375
+        },
+        {
+          "text": "שמקבלת",
+          "startMs": 153540,
+          "endMs": 154100,
+          "confidence": 0.9996
+        },
+        {
+          "text": "את",
+          "startMs": 154100,
+          "endMs": 154200,
+          "confidence": 0.9999
+        },
+        {
+          "text": "ההוראות",
+          "startMs": 154200,
+          "endMs": 154660,
+          "confidence": 0.9994
+        },
+        {
+          "text": "שלנו",
+          "startMs": 154660,
+          "endMs": 155060,
+          "confidence": 0.9999
+        },
+        {
+          "text": "היא",
+          "startMs": 155060,
+          "endMs": 155320,
+          "confidence": 0.9817
+        },
+        {
+          "text": "פייתון.",
+          "startMs": 155320,
+          "endMs": 155740,
+          "confidence": 0.9903
+        }
+      ],
+      "id": 48,
+      "startMs": 152360,
+      "endMs": 155740,
+      "text": "אבל כרגע מי שמקבלת את ההוראות שלנו היא פייתון."
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "מבחינת",
+          "startMs": 155960,
+          "endMs": 156620,
+          "confidence": 0.9999
+        },
+        {
+          "text": "פייתון,",
+          "startMs": 156620,
+          "endMs": 157080,
+          "confidence": 0.9995
+        },
+        {
+          "text": "כתבנו",
+          "startMs": 157200,
+          "endMs": 157640,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שם",
+          "startMs": 157640,
+          "endMs": 157900,
+          "confidence": 0.9995
+        },
+        {
+          "text": "שהיא",
+          "startMs": 157900,
+          "endMs": 158240,
+          "confidence": 0.9993
+        },
+        {
+          "text": "לא",
+          "startMs": 158240,
+          "endMs": 158360,
+          "confidence": 0.9997
+        },
+        {
+          "text": "מכירה.",
+          "startMs": 158360,
+          "endMs": 158800,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 49,
+      "startMs": 155960,
+      "endMs": 158800,
+      "text": "מבחינת פייתון, כתבנו שם שהיא לא מכירה."
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "לכל",
+          "startMs": 158920,
+          "endMs": 159520,
+          "confidence": 0.999
+        },
+        {
+          "text": "מפרש",
+          "startMs": 159520,
+          "endMs": 160060,
+          "confidence": 0.9998
+        },
+        {
+          "text": "יש",
+          "startMs": 160060,
+          "endMs": 160300,
+          "confidence": 0.996
+        },
+        {
+          "text": "את",
+          "startMs": 160300,
+          "endMs": 160420,
+          "confidence": 0.9999
+        },
+        {
+          "text": "השפה",
+          "startMs": 160420,
+          "endMs": 160880,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שלו",
+          "startMs": 160880,
+          "endMs": 161180,
+          "confidence": 0.9999
+        },
+        {
+          "text": "ואת",
+          "startMs": 161180,
+          "endMs": 161500,
+          "confidence": 0.997
+        },
+        {
+          "text": "החוקים",
+          "startMs": 161500,
+          "endMs": 161920,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שלו.",
+          "startMs": 161920,
+          "endMs": 162200,
+          "confidence": 1
+        }
+      ],
+      "id": 50,
+      "startMs": 158920,
+      "endMs": 162200,
+      "text": "לכל מפרש יש את השפה שלו ואת החוקים שלו."
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "כדי",
+          "startMs": 162380,
+          "endMs": 162860,
+          "confidence": 0.9993
+        },
+        {
+          "text": "לצאת",
+          "startMs": 162860,
+          "endMs": 163180,
+          "confidence": 1
+        },
+        {
+          "text": "מפייתון,",
+          "startMs": 163180,
+          "endMs": 163760,
+          "confidence": 0.9996
+        },
+        {
+          "text": "נקליד",
+          "startMs": 163880,
+          "endMs": 164320,
+          "confidence": 0.9997
+        },
+        {
+          "text": "exit",
+          "startMs": 164320,
+          "endMs": 164680,
+          "confidence": 0.8563
+        },
+        {
+          "text": "עם",
+          "startMs": 164680,
+          "endMs": 165200,
+          "confidence": 0.886
+        },
+        {
+          "text": "זוג",
+          "startMs": 165200,
+          "endMs": 165420,
+          "confidence": 0.9993
+        },
+        {
+          "text": "סוגריים",
+          "startMs": 165420,
+          "endMs": 165860,
+          "confidence": 0.9994
+        },
+        {
+          "text": "ריקים.",
+          "startMs": 165860,
+          "endMs": 166280,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 51,
+      "startMs": 162380,
+      "endMs": 166280,
+      "text": "כדי לצאת מפייתון, נקליד exit עם זוג סוגריים ריקים."
+    },
+    {
+      "language": "he",
+      "confidence": 0.877,
+      "words": [
+        {
+          "text": "סימן",
+          "startMs": 166500,
+          "endMs": 167100,
+          "confidence": 0.9998
+        },
+        {
+          "text": "הדולר",
+          "startMs": 167100,
+          "endMs": 167440,
+          "confidence": 0.9998
+        },
+        {
+          "text": "חוזר,",
+          "startMs": 167440,
+          "endMs": 167980,
+          "confidence": 0.9999
+        },
+        {
+          "text": "ואנחנו",
+          "startMs": 168040,
+          "endMs": 168540,
+          "confidence": 0.9987
+        },
+        {
+          "text": "שוב",
+          "startMs": 168540,
+          "endMs": 168860,
+          "confidence": 0.9999
+        },
+        {
+          "text": "עובדים",
+          "startMs": 168860,
+          "endMs": 169220,
+          "confidence": 0.9999
+        },
+        {
+          "text": "מול",
+          "startMs": 169220,
+          "endMs": 169460,
+          "confidence": 0.9999
+        },
+        {
+          "text": "Bash.",
+          "startMs": 169460,
+          "endMs": 169840,
+          "confidence": 0.9114,
+          "heard": "באש."
+        }
+      ],
+      "id": 52,
+      "startMs": 166500,
+      "endMs": 169840,
+      "text": "סימן הדולר חוזר, ואנחנו שוב עובדים מול Bash."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "אז",
+          "startMs": 170460,
+          "endMs": 170540,
+          "confidence": 0.9438
+        },
+        {
+          "text": "מעכשיו,",
+          "startMs": 170540,
+          "endMs": 170960,
+          "confidence": 0.9987
+        }
+      ],
+      "id": 53,
+      "startMs": 170460,
+      "endMs": 170960,
+      "text": "אז מעכשיו,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "כשאנחנו",
+          "startMs": 170960,
+          "endMs": 171560,
+          "confidence": 0.9997
+        },
+        {
+          "text": "מסתכלים",
+          "startMs": 171560,
+          "endMs": 172060,
+          "confidence": 0.9994
+        },
+        {
+          "text": "על",
+          "startMs": 172060,
+          "endMs": 172160,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שורת",
+          "startMs": 172160,
+          "endMs": 172500,
+          "confidence": 0.9999
+        },
+        {
+          "text": "ההנחיה",
+          "startMs": 172500,
+          "endMs": 172920,
+          "confidence": 0.9974
+        },
+        {
+          "text": "בטרמינל,",
+          "startMs": 172920,
+          "endMs": 173600,
+          "confidence": 0.9996
+        }
+      ],
+      "id": 54,
+      "startMs": 170960,
+      "endMs": 173600,
+      "text": "כשאנחנו מסתכלים על שורת ההנחיה בטרמינל,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "אנחנו",
+          "startMs": 173620,
+          "endMs": 174060,
+          "confidence": 0.9992
+        },
+        {
+          "text": "יכולים",
+          "startMs": 174060,
+          "endMs": 174420,
+          "confidence": 1
+        },
+        {
+          "text": "לדעת",
+          "startMs": 174420,
+          "endMs": 174820,
+          "confidence": 1
+        },
+        {
+          "text": "מי",
+          "startMs": 174820,
+          "endMs": 175100,
+          "confidence": 0.9998
+        },
+        {
+          "text": "מקבל",
+          "startMs": 175100,
+          "endMs": 175500,
+          "confidence": 1
+        },
+        {
+          "text": "את",
+          "startMs": 175500,
+          "endMs": 175600,
+          "confidence": 0.9996
+        },
+        {
+          "text": "ההוראות",
+          "startMs": 175600,
+          "endMs": 176020,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שלנו.",
+          "startMs": 176020,
+          "endMs": 176380,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 55,
+      "startMs": 173620,
+      "endMs": 176380,
+      "text": "אנחנו יכולים לדעת מי מקבל את ההוראות שלנו."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "סימן",
+          "startMs": 176720,
+          "endMs": 177160,
+          "confidence": 0.9992
+        },
+        {
+          "text": "דולר",
+          "startMs": 177160,
+          "endMs": 177620,
+          "confidence": 0.9237
+        },
+        {
+          "text": "מייצג",
+          "startMs": 177620,
+          "endMs": 178160,
+          "confidence": 0.9996
+        },
+        {
+          "text": "את",
+          "startMs": 178160,
+          "endMs": 178260,
+          "confidence": 0.9994
+        },
+        {
+          "text": "Bash,",
+          "startMs": 178260,
+          "endMs": 178620,
+          "confidence": 0.2718,
+          "heard": "BAS,"
+        }
+      ],
+      "id": 56,
+      "startMs": 176720,
+      "endMs": 178620,
+      "text": "סימן דולר מייצג את Bash,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "סימן",
+          "startMs": 178780,
+          "endMs": 179500,
+          "confidence": 0.9998
+        },
+        {
+          "text": "גדול",
+          "startMs": 179500,
+          "endMs": 179860,
+          "confidence": 0.9998
+        },
+        {
+          "text": "מ אחד",
+          "startMs": 179860,
+          "endMs": 180280,
+          "confidence": 0.8926,
+          "heard": "M1"
+        },
+        {
+          "text": "מייצג",
+          "startMs": 180280,
+          "endMs": 181040,
+          "confidence": 0.9995
+        },
+        {
+          "text": "את",
+          "startMs": 181040,
+          "endMs": 181160,
+          "confidence": 0.999
+        },
+        {
+          "text": "R,",
+          "startMs": 181160,
+          "endMs": 181440,
+          "confidence": 0.9873
+        }
+      ],
+      "id": 57,
+      "startMs": 178780,
+      "endMs": 181440,
+      "text": "סימן גדול מ אחד מייצג את R,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "ושלושה",
+          "startMs": 181900,
+          "endMs": 182440,
+          "confidence": 0.998
+        },
+        {
+          "text": "סימני",
+          "startMs": 182440,
+          "endMs": 182820,
+          "confidence": 0.9999
+        },
+        {
+          "text": "גדול",
+          "startMs": 182820,
+          "endMs": 183160,
+          "confidence": 0.9999
+        },
+        {
+          "text": "מ",
+          "startMs": 183160,
+          "endMs": 183400,
+          "confidence": 0.9937,
+          "heard": "M"
+        },
+        {
+          "text": "מייצגים",
+          "startMs": 183400,
+          "endMs": 184020,
+          "confidence": 0.9996
+        },
+        {
+          "text": "את",
+          "startMs": 184020,
+          "endMs": 184140,
+          "confidence": 1
+        },
+        {
+          "text": "פייתון.",
+          "startMs": 184140,
+          "endMs": 184540,
+          "confidence": 0.9821
+        }
+      ],
+      "id": 58,
+      "startMs": 181900,
+      "endMs": 184540,
+      "text": "ושלושה סימני גדול מ מייצגים את פייתון."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "עד",
+          "startMs": 185020,
+          "endMs": 185260,
+          "confidence": 0.9982
+        },
+        {
+          "text": "עכשיו",
+          "startMs": 185260,
+          "endMs": 185640,
+          "confidence": 0.9991
+        },
+        {
+          "text": "עבדנו",
+          "startMs": 185640,
+          "endMs": 186120,
+          "confidence": 0.9642
+        },
+        {
+          "text": "בצורה",
+          "startMs": 186120,
+          "endMs": 186540,
+          "confidence": 0.9999
+        },
+        {
+          "text": "אינטראקטיבית.",
+          "startMs": 186540,
+          "endMs": 187340,
+          "confidence": 0.9978
+        }
+      ],
+      "id": 59,
+      "startMs": 185020,
+      "endMs": 187340,
+      "text": "עד עכשיו עבדנו בצורה אינטראקטיבית."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "כתבנו",
+          "startMs": 187560,
+          "endMs": 188120,
+          "confidence": 0.9998
+        },
+        {
+          "text": "פקודה",
+          "startMs": 188120,
+          "endMs": 188480,
+          "confidence": 0.9999
+        },
+        {
+          "text": "אחת,",
+          "startMs": 188480,
+          "endMs": 188860,
+          "confidence": 0.9999
+        },
+        {
+          "text": "קיבלנו",
+          "startMs": 189080,
+          "endMs": 189480,
+          "confidence": 0.9994
+        },
+        {
+          "text": "תוצאה,",
+          "startMs": 189480,
+          "endMs": 190000,
+          "confidence": 0.9999
+        },
+        {
+          "text": "והמשכנו",
+          "startMs": 190140,
+          "endMs": 190740,
+          "confidence": 0.9998
+        },
+        {
+          "text": "לפקודה",
+          "startMs": 190740,
+          "endMs": 191140,
+          "confidence": 0.9999
+        },
+        {
+          "text": "הבאה.",
+          "startMs": 191140,
+          "endMs": 191520,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 60,
+      "startMs": 187560,
+      "endMs": 191520,
+      "text": "כתבנו פקודה אחת, קיבלנו תוצאה, והמשכנו לפקודה הבאה."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "זו",
+          "startMs": 191660,
+          "endMs": 192160,
+          "confidence": 0.9979
+        },
+        {
+          "text": "דרך",
+          "startMs": 192160,
+          "endMs": 192400,
+          "confidence": 0.9999
+        },
+        {
+          "text": "מצוינת",
+          "startMs": 192400,
+          "endMs": 193020,
+          "confidence": 0.9987
+        },
+        {
+          "text": "להתנסות,",
+          "startMs": 193020,
+          "endMs": 193620,
+          "confidence": 0.9996
+        }
+      ],
+      "id": 61,
+      "startMs": 191660,
+      "endMs": 193620,
+      "text": "זו דרך מצוינת להתנסות,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8844,
+      "words": [
+        {
+          "text": "אבל",
+          "startMs": 193620,
+          "endMs": 194160,
+          "confidence": 0.9999
+        },
+        {
+          "text": "היא",
+          "startMs": 194160,
+          "endMs": 194280,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לא",
+          "startMs": 194280,
+          "endMs": 194380,
+          "confidence": 1
+        },
+        {
+          "text": "מספיקה",
+          "startMs": 194380,
+          "endMs": 194900,
+          "confidence": 1
+        },
+        {
+          "text": "כשאנחנו",
+          "startMs": 194900,
+          "endMs": 195380,
+          "confidence": 0.9995
+        },
+        {
+          "text": "רוצים",
+          "startMs": 195380,
+          "endMs": 195680,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לבצע",
+          "startMs": 195680,
+          "endMs": 196100,
+          "confidence": 0.9998
+        },
+        {
+          "text": "מחקר",
+          "startMs": 196100,
+          "endMs": 196520,
+          "confidence": 0.9999
+        },
+        {
+          "text": "מסודר.",
+          "startMs": 196520,
+          "endMs": 197000,
+          "confidence": 1
+        }
+      ],
+      "id": 62,
+      "startMs": 193620,
+      "endMs": 197000,
+      "text": "אבל היא לא מספיקה כשאנחנו רוצים לבצע מחקר מסודר."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "אנחנו",
+          "startMs": 197210,
+          "endMs": 197600,
+          "confidence": 0.9743
+        },
+        {
+          "text": "רוצים",
+          "startMs": 197600,
+          "endMs": 197880,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לשמור",
+          "startMs": 197880,
+          "endMs": 198280,
+          "confidence": 0.9996
+        },
+        {
+          "text": "את",
+          "startMs": 198280,
+          "endMs": 198400,
+          "confidence": 0.9999
+        },
+        {
+          "text": "רצף",
+          "startMs": 198400,
+          "endMs": 198720,
+          "confidence": 0.9999
+        },
+        {
+          "text": "הפעולות",
+          "startMs": 198720,
+          "endMs": 199220,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שלנו",
+          "startMs": 199220,
+          "endMs": 199520,
+          "confidence": 0.9999
+        },
+        {
+          "text": "בקובץ,",
+          "startMs": 199520,
+          "endMs": 200100,
+          "confidence": 0.9998
+        }
+      ],
+      "id": 63,
+      "startMs": 197210,
+      "endMs": 200100,
+      "text": "אנחנו רוצים לשמור את רצף הפעולות שלנו בקובץ,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "כדי",
+          "startMs": 200100,
+          "endMs": 200460,
+          "confidence": 0.9998
+        },
+        {
+          "text": "שנוכל",
+          "startMs": 200460,
+          "endMs": 200840,
+          "confidence": 1
+        },
+        {
+          "text": "לחזור",
+          "startMs": 200840,
+          "endMs": 201240,
+          "confidence": 1
+        },
+        {
+          "text": "אליו,",
+          "startMs": 201240,
+          "endMs": 201580,
+          "confidence": 1
+        }
+      ],
+      "id": 64,
+      "startMs": 200100,
+      "endMs": 201580,
+      "text": "כדי שנוכל לחזור אליו,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "לשנות",
+          "startMs": 201680,
+          "endMs": 202160,
+          "confidence": 0.9998
+        },
+        {
+          "text": "אותו,",
+          "startMs": 202160,
+          "endMs": 202400,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 65,
+      "startMs": 201680,
+      "endMs": 202400,
+      "text": "לשנות אותו,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "לשתף",
+          "startMs": 202680,
+          "endMs": 203160,
+          "confidence": 0.9985
+        },
+        {
+          "text": "אותו",
+          "startMs": 203160,
+          "endMs": 203440,
+          "confidence": 1
+        },
+        {
+          "text": "ולהריץ",
+          "startMs": 203440,
+          "endMs": 204060,
+          "confidence": 0.9273
+        },
+        {
+          "text": "אותו",
+          "startMs": 204060,
+          "endMs": 204240,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שוב.",
+          "startMs": 204240,
+          "endMs": 204540,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 66,
+      "startMs": 202680,
+      "endMs": 204540,
+      "text": "לשתף אותו ולהריץ אותו שוב."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "קובץ",
+          "startMs": 204660,
+          "endMs": 205340,
+          "confidence": 0.9996
+        },
+        {
+          "text": "טקסט",
+          "startMs": 205340,
+          "endMs": 205780,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שמכיל",
+          "startMs": 205780,
+          "endMs": 206220,
+          "confidence": 0.9982
+        },
+        {
+          "text": "רצף",
+          "startMs": 206220,
+          "endMs": 206600,
+          "confidence": 0.9999
+        },
+        {
+          "text": "של",
+          "startMs": 206600,
+          "endMs": 206720,
+          "confidence": 1
+        },
+        {
+          "text": "הוראות",
+          "startMs": 206720,
+          "endMs": 207120,
+          "confidence": 0.9998
+        },
+        {
+          "text": "בשפת",
+          "startMs": 207120,
+          "endMs": 207500,
+          "confidence": 0.9989
+        },
+        {
+          "text": "תכנות",
+          "startMs": 207500,
+          "endMs": 207920,
+          "confidence": 0.9964
+        },
+        {
+          "text": "נקרא",
+          "startMs": 207920,
+          "endMs": 208520,
+          "confidence": 0.8694
+        },
+        {
+          "text": "Script",
+          "startMs": 208520,
+          "endMs": 209040,
+          "confidence": 0.6699
+        },
+        {
+          "text": "או",
+          "startMs": 209040,
+          "endMs": 209620,
+          "confidence": 0.3722
+        },
+        {
+          "text": "סקריפט.",
+          "startMs": 209620,
+          "endMs": 209940,
+          "confidence": 0.9531,
+          "heard": "Script."
+        }
+      ],
+      "id": 67,
+      "startMs": 204660,
+      "endMs": 209940,
+      "text": "קובץ טקסט שמכיל רצף של הוראות בשפת תכנות נקרא Script או סקריפט."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "עכשיו",
+          "startMs": 210620,
+          "endMs": 211060,
+          "confidence": 0.9988
+        },
+        {
+          "text": "נכתוב",
+          "startMs": 211060,
+          "endMs": 211540,
+          "confidence": 0.9792
+        },
+        {
+          "text": "את",
+          "startMs": 211540,
+          "endMs": 211640,
+          "confidence": 1
+        },
+        {
+          "text": "הסקריפט",
+          "startMs": 211640,
+          "endMs": 212100,
+          "confidence": 0.9577
+        },
+        {
+          "text": "הראשון",
+          "startMs": 212100,
+          "endMs": 212460,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שלנו.",
+          "startMs": 212460,
+          "endMs": 212820,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 68,
+      "startMs": 210620,
+      "endMs": 212820,
+      "text": "עכשיו נכתוב את הסקריפט הראשון שלנו."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "נחזור",
+          "startMs": 212960,
+          "endMs": 213640,
+          "confidence": 0.9996
+        },
+        {
+          "text": "ל-Git Bash",
+          "startMs": 213640,
+          "endMs": 214400,
+          "confidence": 0.8671,
+          "heard": "לגיט-באש"
+        },
+        {
+          "text": "וניכנס",
+          "startMs": 214400,
+          "endMs": 215000,
+          "confidence": 0.9681
+        },
+        {
+          "text": "לתיקיית",
+          "startMs": 215000,
+          "endMs": 215480,
+          "confidence": 0.9988
+        },
+        {
+          "text": "המחקר",
+          "startMs": 215480,
+          "endMs": 215920,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שיצרנו",
+          "startMs": 215920,
+          "endMs": 216440,
+          "confidence": 0.9996
+        },
+        {
+          "text": "קודם.",
+          "startMs": 216440,
+          "endMs": 216820,
+          "confidence": 1
+        }
+      ],
+      "id": 69,
+      "startMs": 212960,
+      "endMs": 216820,
+      "text": "נחזור ל-Git Bash וניכנס לתיקיית המחקר שיצרנו קודם."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "אם",
+          "startMs": 216980,
+          "endMs": 217360,
+          "confidence": 0.9996
+        },
+        {
+          "text": "אנחנו",
+          "startMs": 217360,
+          "endMs": 217600,
+          "confidence": 0.9999
+        },
+        {
+          "text": "בתיקיית",
+          "startMs": 217600,
+          "endMs": 218120,
+          "confidence": 0.9993
+        },
+        {
+          "text": "הבית,",
+          "startMs": 218120,
+          "endMs": 218500,
+          "confidence": 0.994
+        }
+      ],
+      "id": 70,
+      "startMs": 216980,
+      "endMs": 218500,
+      "text": "אם אנחנו בתיקיית הבית,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8922,
+      "words": [
+        {
+          "text": "נוכל",
+          "startMs": 218560,
+          "endMs": 219060,
+          "confidence": 0.9998
+        },
+        {
+          "text": "לעשות",
+          "startMs": 219060,
+          "endMs": 219380,
+          "confidence": 0.9999
+        },
+        {
+          "text": "זאת",
+          "startMs": 219380,
+          "endMs": 219560,
+          "confidence": 0.9999
+        },
+        {
+          "text": "באמצעות",
+          "startMs": 219560,
+          "endMs": 220000,
+          "confidence": 1
+        },
+        {
+          "text": "הפקודה",
+          "startMs": 220000,
+          "endMs": 220440,
+          "confidence": 0.9997
+        },
+        {
+          "text": "cd",
+          "startMs": 220440,
+          "endMs": 221040,
+          "confidence": 0.7827,
+          "heard": "CD"
+        },
+        {
+          "text": "ושם",
+          "startMs": 221040,
+          "endMs": 222020,
+          "confidence": 0.8863
+        },
+        {
+          "text": "תיקיית",
+          "startMs": 222020,
+          "endMs": 222460,
+          "confidence": 0.999
+        },
+        {
+          "text": "המחקר.",
+          "startMs": 222460,
+          "endMs": 222960,
+          "confidence": 0.9998
+        }
+      ],
+      "id": 71,
+      "startMs": 218560,
+      "endMs": 222960,
+      "text": "נוכל לעשות זאת באמצעות הפקודה cd ושם תיקיית המחקר."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "נריץ",
+          "startMs": 223400,
+          "endMs": 223800,
+          "confidence": 0.9906
+        },
+        {
+          "text": "pwd",
+          "startMs": 223800,
+          "endMs": 224880,
+          "confidence": 0.727,
+          "heard": "PWD"
+        },
+        {
+          "text": "כדי",
+          "startMs": 224880,
+          "endMs": 225320,
+          "confidence": 0.9908
+        },
+        {
+          "text": "לוודא",
+          "startMs": 225320,
+          "endMs": 225680,
+          "confidence": 0.9995
+        },
+        {
+          "text": "שאנחנו",
+          "startMs": 225680,
+          "endMs": 226080,
+          "confidence": 0.9992
+        },
+        {
+          "text": "נמצאים",
+          "startMs": 226080,
+          "endMs": 226480,
+          "confidence": 1
+        },
+        {
+          "text": "במקום",
+          "startMs": 226480,
+          "endMs": 226840,
+          "confidence": 0.9999
+        },
+        {
+          "text": "הנכון.",
+          "startMs": 226840,
+          "endMs": 227240,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 72,
+      "startMs": 223400,
+      "endMs": 227240,
+      "text": "נריץ pwd כדי לוודא שאנחנו נמצאים במקום הנכון."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "עכשיו",
+          "startMs": 227500,
+          "endMs": 228000,
+          "confidence": 0.9977
+        },
+        {
+          "text": "נקליד",
+          "startMs": 228000,
+          "endMs": 228560,
+          "confidence": 0.9501
+        },
+        {
+          "text": "touch,",
+          "startMs": 228560,
+          "endMs": 229000,
+          "confidence": 0.6691,
+          "heard": "Touch,"
+        }
+      ],
+      "id": 73,
+      "startMs": 227500,
+      "endMs": 229000,
+      "text": "עכשיו נקליד touch,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "רווח,",
+          "startMs": 229340,
+          "endMs": 230020,
+          "confidence": 0.9954
+        }
+      ],
+      "id": 74,
+      "startMs": 229340,
+      "endMs": 230020,
+      "text": "רווח,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "ואז",
+          "startMs": 230240,
+          "endMs": 230780,
+          "confidence": 0.9987
+        },
+        {
+          "text": "experiment.py.",
+          "startMs": 230780,
+          "endMs": 232640,
+          "confidence": 0.5079,
+          "heard": "Experiment.py."
+        }
+      ],
+      "id": 75,
+      "startMs": 230240,
+      "endMs": 232640,
+      "text": "ואז experiment.py."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "הפקודה",
+          "startMs": 233120,
+          "endMs": 233800,
+          "confidence": 0.9084
+        },
+        {
+          "text": "touch",
+          "startMs": 233800,
+          "endMs": 234180,
+          "confidence": 0.8729,
+          "heard": "Touch"
+        },
+        {
+          "text": "תיצור",
+          "startMs": 234180,
+          "endMs": 234860,
+          "confidence": 0.9953
+        },
+        {
+          "text": "עבורנו",
+          "startMs": 234860,
+          "endMs": 235260,
+          "confidence": 0.9996
+        },
+        {
+          "text": "קובץ",
+          "startMs": 235260,
+          "endMs": 235680,
+          "confidence": 0.9975
+        },
+        {
+          "text": "ריק,",
+          "startMs": 235680,
+          "endMs": 235940,
+          "confidence": 0.9983
+        }
+      ],
+      "id": 76,
+      "startMs": 233120,
+      "endMs": 235940,
+      "text": "הפקודה touch תיצור עבורנו קובץ ריק,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "והסיומת",
+          "startMs": 236200,
+          "endMs": 236820,
+          "confidence": 0.9976
+        },
+        {
+          "text": "py",
+          "startMs": 236820,
+          "endMs": 237160,
+          "confidence": 0.1689
+        },
+        {
+          "text": "מציינת",
+          "startMs": 237160,
+          "endMs": 237860,
+          "confidence": 0.9983
+        },
+        {
+          "text": "שמדובר",
+          "startMs": 237860,
+          "endMs": 238360,
+          "confidence": 0.9999
+        },
+        {
+          "text": "בקובץ",
+          "startMs": 238360,
+          "endMs": 238840,
+          "confidence": 0.9996
+        },
+        {
+          "text": "קוד",
+          "startMs": 238840,
+          "endMs": 239100,
+          "confidence": 0.9999
+        },
+        {
+          "text": "של",
+          "startMs": 239100,
+          "endMs": 239280,
+          "confidence": 0.9999
+        },
+        {
+          "text": "פייתון.",
+          "startMs": 239280,
+          "endMs": 239720,
+          "confidence": 0.9806
+        }
+      ],
+      "id": 77,
+      "startMs": 236200,
+      "endMs": 239720,
+      "text": "והסיומת py מציינת שמדובר בקובץ קוד של פייתון."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "כדי",
+          "startMs": 240060,
+          "endMs": 240360,
+          "confidence": 0.9998
+        },
+        {
+          "text": "לפתוח",
+          "startMs": 240360,
+          "endMs": 240740,
+          "confidence": 0.9999
+        },
+        {
+          "text": "אותו",
+          "startMs": 240740,
+          "endMs": 240960,
+          "confidence": 0.9998
+        },
+        {
+          "text": "לעריכה,",
+          "startMs": 240960,
+          "endMs": 241540,
+          "confidence": 0.9984
+        }
+      ],
+      "id": 78,
+      "startMs": 240060,
+      "endMs": 241540,
+      "text": "כדי לפתוח אותו לעריכה,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "נקליד",
+          "startMs": 241640,
+          "endMs": 242180,
+          "confidence": 0.9999
+        },
+        {
+          "text": "notepad,",
+          "startMs": 242180,
+          "endMs": 242980,
+          "confidence": 0.9772,
+          "heard": "Notepad,"
+        }
+      ],
+      "id": 79,
+      "startMs": 241640,
+      "endMs": 242980,
+      "text": "נקליד notepad,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "רווח,",
+          "startMs": 243040,
+          "endMs": 243740,
+          "confidence": 0.9998
+        }
+      ],
+      "id": 80,
+      "startMs": 243040,
+      "endMs": 243740,
+      "text": "רווח,"
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "ואת",
+          "startMs": 243860,
+          "endMs": 244120,
+          "confidence": 0.9986
+        },
+        {
+          "text": "שם",
+          "startMs": 244120,
+          "endMs": 244320,
+          "confidence": 0.9999
+        },
+        {
+          "text": "הקובץ.",
+          "startMs": 244320,
+          "endMs": 244780,
+          "confidence": 0.9993
+        }
+      ],
+      "id": 81,
+      "startMs": 243860,
+      "endMs": 244780,
+      "text": "ואת שם הקובץ."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "פנקס",
+          "startMs": 245140,
+          "endMs": 245620,
+          "confidence": 0.9991
+        },
+        {
+          "text": "הרשימות",
+          "startMs": 245620,
+          "endMs": 246060,
+          "confidence": 0.9999
+        },
+        {
+          "text": "נפתח.",
+          "startMs": 246060,
+          "endMs": 246400,
+          "confidence": 0.9997
+        }
+      ],
+      "id": 82,
+      "startMs": 245140,
+      "endMs": 246400,
+      "text": "פנקס הרשימות נפתח."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "נכתוב",
+          "startMs": 246760,
+          "endMs": 247360,
+          "confidence": 0.9997
+        },
+        {
+          "text": "שלוש",
+          "startMs": 247360,
+          "endMs": 247740,
+          "confidence": 0.9778
+        },
+        {
+          "text": "שורות",
+          "startMs": 247740,
+          "endMs": 248100,
+          "confidence": 0.9999
+        },
+        {
+          "text": "של",
+          "startMs": 248100,
+          "endMs": 248240,
+          "confidence": 0.9996
+        },
+        {
+          "text": "קוד.",
+          "startMs": 248240,
+          "endMs": 248500,
+          "confidence": 1
+        }
+      ],
+      "id": 83,
+      "startMs": 246760,
+      "endMs": 248500,
+      "text": "נכתוב שלוש שורות של קוד."
+    },
+    {
+      "language": "he",
+      "confidence": 0.8186,
+      "words": [
+        {
+          "text": "בשורה",
+          "startMs": 248740,
+          "endMs": 249300,
+          "confidence": 0.9994
+        },
+        {
+          "text": "הראשונה",
+          "startMs": 249300,
+          "endMs": 249780,
+          "confidence": 0.9998
+        },
+        {
+          "text": "נכתוב",
+          "startMs": 249780,
+          "endMs": 250300,
+          "confidence": 0.8711
+        },
+        {
+          "text": "שהמשתנה",
+          "startMs": 250300,
+          "endMs": 250940,
+          "confidence": 0.9994
+        },
+        {
+          "text": "a",
+          "startMs": 250940,
+          "endMs": 251240,
+          "confidence": 0.8876,
+          "heard": "A"
+        },
+        {
+          "text": "שווה",
+          "startMs": 251240,
+          "endMs": 251680,
+          "confidence": 0.9942
+        },
+        {
+          "text": "5.",
+          "startMs": 251680,
+          "endMs": 251920,
+          "confidence": 0.9543
+        },
+        {
+          "text": "בשורה",
+          "startMs": 252080,
+          "endMs": 252880,
+          "confidence": 0.9924
+        }
+      ],
+      "id": 84,
+      "startMs": 248740,
+      "endMs": 252880,
+      "text": "בשורה הראשונה נכתוב שהמשתנה a שווה 5. בשורה"
+    },
+    {
+      "language": "he",
+      "confidence": 0.9007,
+      "words": [
+        {
+          "text": "השנייה",
+          "startMs": 252880,
+          "endMs": 253400,
+          "confidence": 0.7679
+        },
+        {
+          "text": "נכתוב",
+          "startMs": 253400,
+          "endMs": 253880,
+          "confidence": 0.9921
+        },
+        {
+          "text": "שהמשתנה",
+          "startMs": 253880,
+          "endMs": 254500,
+          "confidence": 0.9995
+        },
+        {
+          "text": "b",
+          "startMs": 254500,
+          "endMs": 254780,
+          "confidence": 0.806
+        },
+        {
+          "text": "שווה",
+          "startMs": 254780,
+          "endMs": 255280,
+          "confidence": 0.8264
+        },
+        {
+          "text": "10",
+          "startMs": 255280,
+          "endMs": 255600,
+          "confidence": 0.9895
+        },
+        {
+          "text": "ובשורה",
+          "startMs": 255600,
+          "endMs": 256500,
+          "confidence": 0.8183
+        },
+        {
+          "text": "השלישית",
+          "startMs": 256500,
+          "endMs": 257040,
+          "confidence": 0.9994
+        },
+        {
+          "text": "נשתמש",
+          "startMs": 257040,
+          "endMs": 257580,
+          "confidence": 0.9957
+        },
+        {
+          "text": "בפקודה",
+          "startMs": 257580,
+          "endMs": 258060,
+          "confidence": 0.9997
+        }
+      ],
+      "id": 85,
+      "startMs": 252880,
+      "endMs": 258060,
+      "text": "השנייה נכתוב שהמשתנה b שווה 10 ובשורה השלישית נשתמש בפקודה"
+    },
+    {
+      "language": "he",
+      "confidence": 0.9007,
+      "words": [
+        {
+          "text": "print",
+          "startMs": 258060,
+          "endMs": 258380,
+          "confidence": 0.9321
+        },
+        {
+          "text": "כדי",
+          "startMs": 258380,
+          "endMs": 259000,
+          "confidence": 0.994
+        },
+        {
+          "text": "להציג",
+          "startMs": 259000,
+          "endMs": 259400,
+          "confidence": 0.9999
+        },
+        {
+          "text": "את",
+          "startMs": 259400,
+          "endMs": 259520,
+          "confidence": 0.9999
+        },
+        {
+          "text": "הטקסט",
+          "startMs": 259520,
+          "endMs": 259980,
+          "confidence": 0.9998
+        },
+        {
+          "text": "the",
+          "startMs": 259980,
+          "endMs": 260260,
+          "confidence": 0.8654
+        },
+        {
+          "text": "result",
+          "startMs": 260260,
+          "endMs": 260580,
+          "confidence": 0.9846
+        },
+        {
+          "text": "is",
+          "startMs": 260580,
+          "endMs": 261120,
+          "confidence": 0.9994
+        },
+        {
+          "text": "ואחריו",
+          "startMs": 261120,
+          "endMs": 261980,
+          "confidence": 0.9497
+        },
+        {
+          "text": "את",
+          "startMs": 261980,
+          "endMs": 262180,
+          "confidence": 0.9859
+        },
+        {
+          "text": "התוצאה",
+          "startMs": 262180,
+          "endMs": 262660,
+          "confidence": 0.9997
+        },
+        {
+          "text": "של",
+          "startMs": 262660,
+          "endMs": 262800,
+          "confidence": 0.9999
+        },
+        {
+          "text": "חיבור",
+          "startMs": 262800,
+          "endMs": 263180,
+          "confidence": 0.9999
+        },
+        {
+          "text": "שני",
+          "startMs": 263180,
+          "endMs": 263380,
+          "confidence": 0.9997
+        },
+        {
+          "text": "המשתנים.",
+          "startMs": 263380,
+          "endMs": 263880,
+          "confidence": 0.9991
+        }
+      ],
+      "id": 86,
+      "startMs": 258060,
+      "endMs": 263880,
+      "text": "print כדי להציג את הטקסט the result is ואחריו את התוצאה של חיבור שני המשתנים."
+    },
+    {
+      "language": "he",
+      "confidence": 0.9007,
+      "words": [
+        {
+          "text": "סימן",
+          "startMs": 264140,
+          "endMs": 264720,
+          "confidence": 0.9984
+        },
+        {
+          "text": "השווה",
+          "startMs": 264720,
+          "endMs": 265120,
+          "confidence": 0.9979
+        },
+        {
+          "text": "כאן",
+          "startMs": 265120,
+          "endMs": 265380,
+          "confidence": 0.9998
+        },
+        {
+          "text": "משמש",
+          "startMs": 265380,
+          "endMs": 265800,
+          "confidence": 0.9987
+        },
+        {
+          "text": "להשמה",
+          "startMs": 265800,
+          "endMs": 266320,
+          "confidence": 0.9943
+        },
+        {
+          "text": "ומאפשר",
+          "startMs": 266320,
+          "endMs": 267160,
+          "confidence": 0.845
+        },
+        {
+          "text": "לנו",
+          "startMs": 267160,
+          "endMs": 267380,
+          "confidence": 0.9999
+        },
+        {
+          "text": "לשמור",
+          "startMs": 267380,
+          "endMs": 267840,
+          "confidence": 0.9998
+        },
+        {
+          "text": "ערך",
+          "startMs": 267840,
+          "endMs": 268200,
+          "confidence": 0.9993
+        },
+        {
+          "text": "תחת",
+          "startMs": 268200,
+          "endMs": 268560,
+          "confidence": 0.9997
+        },
+        {
+          "text": "שם",
+          "startMs": 268560,
+          "endMs": 268820,
+          "confidence": 0.9998
+        },
+        {
+          "text": "מסוים.",
+          "startMs": 268820,
+          "endMs": 269180,
+          "confidence": 0.9999
+        }
+      ],
+      "id": 87,
+      "startMs": 264140,
+      "endMs": 269180,
+      "text": "סימן השווה כאן משמש להשמה ומאפשר לנו לשמור ערך תחת שם מסוים."
+    },
+    {
+      "language": "he",
+      "confidence": 0.9007,
+      "words": [
+        {
+          "text": "נשמור",
+          "startMs": 269560,
+          "endMs": 270040,
+          "confidence": 0.9986
+        },
+        {
+          "text": "את",
+          "startMs": 270040,
+          "endMs": 270120,
+          "confidence": 0.9999
+        },
+        {
+          "text": "הקובץ",
+          "startMs": 270120,
+          "endMs": 270540,
+          "confidence": 0.9991
+        },
+        {
+          "text": "באמצעות",
+          "startMs": 270540,
+          "endMs": 271080,
+          "confidence": 0.9999
+        },
+        {
+          "text": "control",
+          "startMs": 271080,
+          "endMs": 271440,
+          "confidence": 0.5799
+        },
+        {
+          "text": "ו-s",
+          "startMs": 271440,
+          "endMs": 272280,
+          "confidence": 0.8668
+        },
+        {
+          "text": "בתחתית",
+          "startMs": 272280,
+          "endMs": 273180,
+          "confidence": 0.8744
+        },
+        {
+          "text": "החלון",
+          "startMs": 273180,
+          "endMs": 273540,
+          "confidence": 0.9996
+        },
+        {
+          "text": "של",
+          "startMs": 273540,
+          "endMs": 273680,
+          "confidence": 0.9862
+        }
+      ],
+      "id": 88,
+      "startMs": 269560,
+      "endMs": 273680,
+      "text": "נשמור את הקובץ באמצעות control ו-s בתחתית החלון של"
+    }
+  ],
+  "speech": [
+    {
+      "startMs": 0,
+      "endMs": 5032
+    },
+    {
+      "startMs": 5176,
+      "endMs": 65704
+    },
+    {
+      "startMs": 65912,
+      "endMs": 71368
+    },
+    {
+      "startMs": 71512,
+      "endMs": 101896
+    },
+    {
+      "startMs": 102104,
+      "endMs": 273789
+    }
+  ],
+  "silences": [
+    {
+      "startMs": 4794,
+      "endMs": 5358
+    },
+    {
+      "startMs": 12908,
+      "endMs": 13451
+    },
+    {
+      "startMs": 19295,
+      "endMs": 19770
+    },
+    {
+      "startMs": 23512,
+      "endMs": 23946
+    },
+    {
+      "startMs": 31572,
+      "endMs": 32005
+    },
+    {
+      "startMs": 38113,
+      "endMs": 38654
+    },
+    {
+      "startMs": 39266,
+      "endMs": 39779
+    },
+    {
+      "startMs": 52100,
+      "endMs": 52528
+    },
+    {
+      "startMs": 61498,
+      "endMs": 62029
+    },
+    {
+      "startMs": 65517,
+      "endMs": 66096
+    },
+    {
+      "startMs": 71121,
+      "endMs": 71715
+    },
+    {
+      "startMs": 76202,
+      "endMs": 76643
+    },
+    {
+      "startMs": 78494,
+      "endMs": 78991
+    },
+    {
+      "startMs": 84200,
+      "endMs": 84608
+    },
+    {
+      "startMs": 87488,
+      "endMs": 88046
+    },
+    {
+      "startMs": 101662,
+      "endMs": 102298
+    },
+    {
+      "startMs": 104776,
+      "endMs": 105257
+    },
+    {
+      "startMs": 107624,
+      "endMs": 108057
+    },
+    {
+      "startMs": 110499,
+      "endMs": 110911
+    },
+    {
+      "startMs": 114462,
+      "endMs": 114981
+    },
+    {
+      "startMs": 119208,
+      "endMs": 119701
+    },
+    {
+      "startMs": 121675,
+      "endMs": 122134
+    },
+    {
+      "startMs": 122878,
+      "endMs": 123350
+    },
+    {
+      "startMs": 127802,
+      "endMs": 128257
+    },
+    {
+      "startMs": 129197,
+      "endMs": 129651
+    },
+    {
+      "startMs": 136828,
+      "endMs": 137280
+    },
+    {
+      "startMs": 139680,
+      "endMs": 140083
+    },
+    {
+      "startMs": 143254,
+      "endMs": 143757
+    },
+    {
+      "startMs": 145212,
+      "endMs": 145716
+    },
+    {
+      "startMs": 148664,
+      "endMs": 149070
+    },
+    {
+      "startMs": 155837,
+      "endMs": 156245
+    },
+    {
+      "startMs": 158840,
+      "endMs": 159264
+    },
+    {
+      "startMs": 162242,
+      "endMs": 162695
+    },
+    {
+      "startMs": 166367,
+      "endMs": 166780
+    },
+    {
+      "startMs": 169954,
+      "endMs": 170429
+    },
+    {
+      "startMs": 184644,
+      "endMs": 185135
+    },
+    {
+      "startMs": 191559,
+      "endMs": 192010
+    },
+    {
+      "startMs": 204547,
+      "endMs": 205069
+    },
+    {
+      "startMs": 210232,
+      "endMs": 210697
+    },
+    {
+      "startMs": 212875,
+      "endMs": 213298
+    },
+    {
+      "startMs": 227292,
+      "endMs": 227722
+    },
+    {
+      "startMs": 233012,
+      "endMs": 233415
+    },
+    {
+      "startMs": 248580,
+      "endMs": 249001
+    },
+    {
+      "startMs": 264008,
+      "endMs": 264430
+    },
+    {
+      "startMs": 269273,
+      "endMs": 269697
+    }
+  ],
+  "direction": "rtl",
+  "mixedDirection": true,
+  "text": "עכשיו נעשה פעולה דומה עם שפת התכנות השנייה שנלמד בקורס, פייתון. פייתון היא שפת תכנות נפוצה מאוד, שמשמשת בין היתר לניתוח נתונים, אוטומציה, מחקר ובינה מלאכותית. ניכנס לאתר python.org, נעבור לתפריט downloads ונבחר windows. נוריד את גרסת פייתון 3 העדכנית שמתאימה למחשב שלנו. אם אנחנו משתמשים בקובץ ההתקנה הקלאסי, יש דבר אחד חשוב במיוחד שצריך לעשות לפני שלוחצים על install now. בתחתית חלון ההתקנה נמצאת תיבה עם הכיתוב add python.exe to path. נסמן אותה. עכשיו אנחנו כבר יודעים בדיוק מה המשמעות של התיבה הזאת. היא מבקשת מתוכנת ההתקנה להוסיף עבורנו את התיקייה של פייתון לרשימת ה-path, במקום שנצטרך לעשות זאת ידנית, כמו שעשינו עם R. אם האתר מציע לנו את python install manager, במקום קובץ ההתקנה הקלאסי, נוכל להשתמש גם בו, ולאשר את הוספת הנתיב ל-Path אם האפשרות מופיעה. המטרה בשני המקרים היא ש-Bash תדע למצוא את פייתון. בסיום ההתקנה אפשר לפתוח שוב את חלון משתני הסביבה ולראות את הנתיבים שנוספו. נסגור את Git Bash ונפתח אותו מחדש. נקליד which python. נוכל לראות את הנתיב של המפרש. לאחר מכן נקליד Python, רווח, שני מקפים, ואז version. הפקודה תציג את גרסת פייתון שמותקנת במחשב. אם הפקודה פותחת את Microsoft Store במקום את פייתון, נוכל להיכנס להגדרות של Windows, לחפש Manage App Execution Aliases ולבטל את קיצורי הדרך של App Installer שמפנים לחנות במקום להתקנת פייתון שלנו. עכשיו נקליד Python ונלחץ Enter. שימו לב לסימן שמופיע בתחילת השורה. הפעם מופיעים שלושה סימני גדול מ. זה אומר שהמפרש של פייתון מקבל עכשיו את ההוראות שלנו. במנהל המשימות נוכל למצוא את התהליך python.exe. נכתוב 2 ועוד 2. קיבלנו 4. נכתוב print, ובתוך סוגריים ומרכאות את הטקסט Hello Python. קיבלנו את הטקסט. אם המפרש לא מציג את שורת ההנחיה ב-Git Bash, אפשר לנסות להפעיל אותו באמצעות פייתון עם מקף והאות i, או באמצעות winpty python. עכשיו, בואו ננסה להקליד פקודה שאנחנו כבר מכירים, pwd. קיבלנו שגיאה שנקראת name error. למה? כי pwd היא פקודה שאנחנו מכירים מ-Bash, אבל כרגע מי שמקבלת את ההוראות שלנו היא פייתון. מבחינת פייתון, כתבנו שם שהיא לא מכירה. לכל מפרש יש את השפה שלו ואת החוקים שלו. כדי לצאת מפייתון, נקליד exit עם זוג סוגריים ריקים. סימן הדולר חוזר, ואנחנו שוב עובדים מול Bash. אז מעכשיו, כשאנחנו מסתכלים על שורת ההנחיה בטרמינל, אנחנו יכולים לדעת מי מקבל את ההוראות שלנו. סימן דולר מייצג את Bash, סימן גדול מ אחד מייצג את R, ושלושה סימני גדול מ מייצגים את פייתון. עד עכשיו עבדנו בצורה אינטראקטיבית. כתבנו פקודה אחת, קיבלנו תוצאה, והמשכנו לפקודה הבאה. זו דרך מצוינת להתנסות, אבל היא לא מספיקה כשאנחנו רוצים לבצע מחקר מסודר. אנחנו רוצים לשמור את רצף הפעולות שלנו בקובץ, כדי שנוכל לחזור אליו, לשנות אותו, לשתף אותו ולהריץ אותו שוב. קובץ טקסט שמכיל רצף של הוראות בשפת תכנות נקרא Script או סקריפט. עכשיו נכתוב את הסקריפט הראשון שלנו. נחזור ל-Git Bash וניכנס לתיקיית המחקר שיצרנו קודם. אם אנחנו בתיקיית הבית, נוכל לעשות זאת באמצעות הפקודה cd ושם תיקיית המחקר. נריץ pwd כדי לוודא שאנחנו נמצאים במקום הנכון. עכשיו נקליד touch, רווח, ואז experiment.py. הפקודה touch תיצור עבורנו קובץ ריק, והסיומת py מציינת שמדובר בקובץ קוד של פייתון. כדי לפתוח אותו לעריכה, נקליד notepad, רווח, ואת שם הקובץ. פנקס הרשימות נפתח. נכתוב שלוש שורות של קוד. בשורה הראשונה נכתוב שהמשתנה a שווה 5. בשורה השנייה נכתוב שהמשתנה b שווה 10 ובשורה השלישית נשתמש בפקודה print כדי להציג את הטקסט the result is ואחריו את התוצאה של חיבור שני המשתנים. סימן השווה כאן משמש להשמה ומאפשר לנו לשמור ערך תחת שם מסוים. נשמור את הקובץ באמצעות control ו-s בתחתית החלון של",
+  "stats": {
+    "segments": 89,
+    "words": 568,
+    "averageWordConfidence": 0.958,
+    "lowConfidenceWords": 12
+  },
+  "paragraphs": [
+    {
+      "id": 0,
+      "startMs": 0,
+      "endMs": 18880,
+      "text": "עכשיו נעשה פעולה דומה עם שפת התכנות השנייה שנלמד בקורס, פייתון. פייתון היא שפת תכנות נפוצה מאוד, שמשמשת בין היתר לניתוח נתונים, אוטומציה, מחקר ובינה מלאכותית. ניכנס לאתר python.org, נעבור לתפריט downloads ונבחר windows.",
+      "segmentIds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 1,
+      "startMs": 19640,
+      "endMs": 118160,
+      "text": "נוריד את גרסת פייתון 3 העדכנית שמתאימה למחשב שלנו. אם אנחנו משתמשים בקובץ ההתקנה הקלאסי, יש דבר אחד חשוב במיוחד שצריך לעשות לפני שלוחצים על install now. בתחתית חלון ההתקנה נמצאת תיבה עם הכיתוב add python.exe to path. נסמן אותה. עכשיו אנחנו כבר יודעים בדיוק מה המשמעות של התיבה הזאת. היא מבקשת מתוכנת ההתקנה להוסיף עבורנו את התיקייה של פייתון לרשימת ה-path, במקום שנצטרך לעשות זאת ידנית, כמו שעשינו עם R. אם האתר מציע לנו את python install manager, במקום קובץ ההתקנה הקלאסי, נוכל להשתמש גם בו, ולאשר את הוספת הנתיב ל-Path אם האפשרות מופיעה. המטרה בשני המקרים היא ש-Bash תדע למצוא את פייתון. בסיום ההתקנה אפשר לפתוח שוב את חלון משתני הסביבה ולראות את הנתיבים שנוספו. נסגור את Git Bash ונפתח אותו מחדש. נקליד which python. נוכל לראות את הנתיב של המפרש. לאחר מכן נקליד Python, רווח, שני מקפים, ואז version. הפקודה תציג את גרסת פייתון שמותקנת במחשב. אם הפקודה פותחת את Microsoft Store במקום את פייתון, נוכל להיכנס להגדרות של Windows, לחפש Manage App Execution Aliases ולבטל את קיצורי הדרך של App Installer שמפנים לחנות במקום להתקנת פייתון שלנו. עכשיו נקליד Python ונלחץ Enter. שימו לב לסימן שמופיע בתחילת השורה. הפעם מופיעים שלושה סימני גדול מ. זה אומר שהמפרש של פייתון מקבל עכשיו את ההוראות שלנו. במנהל המשימות נוכל למצוא את התהליך python.exe.",
+      "segmentIds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    },
+    {
+      "id": 2,
+      "startMs": 119320,
+      "endMs": 273680,
+      "text": "נכתוב 2 ועוד 2. קיבלנו 4. נכתוב print, ובתוך סוגריים ומרכאות את הטקסט Hello Python. קיבלנו את הטקסט. אם המפרש לא מציג את שורת ההנחיה ב-Git Bash, אפשר לנסות להפעיל אותו באמצעות פייתון עם מקף והאות i, או באמצעות winpty python. עכשיו, בואו ננסה להקליד פקודה שאנחנו כבר מכירים, pwd. קיבלנו שגיאה שנקראת name error. למה? כי pwd היא פקודה שאנחנו מכירים מ-Bash, אבל כרגע מי שמקבלת את ההוראות שלנו היא פייתון. מבחינת פייתון, כתבנו שם שהיא לא מכירה. לכל מפרש יש את השפה שלו ואת החוקים שלו. כדי לצאת מפייתון, נקליד exit עם זוג סוגריים ריקים. סימן הדולר חוזר, ואנחנו שוב עובדים מול Bash. אז מעכשיו, כשאנחנו מסתכלים על שורת ההנחיה בטרמינל, אנחנו יכולים לדעת מי מקבל את ההוראות שלנו. סימן דולר מייצג את Bash, סימן גדול מ אחד מייצג את R, ושלושה סימני גדול מ מייצגים את פייתון. עד עכשיו עבדנו בצורה אינטראקטיבית. כתבנו פקודה אחת, קיבלנו תוצאה, והמשכנו לפקודה הבאה. זו דרך מצוינת להתנסות, אבל היא לא מספיקה כשאנחנו רוצים לבצע מחקר מסודר. אנחנו רוצים לשמור את רצף הפעולות שלנו בקובץ, כדי שנוכל לחזור אליו, לשנות אותו, לשתף אותו ולהריץ אותו שוב. קובץ טקסט שמכיל רצף של הוראות בשפת תכנות נקרא Script או סקריפט. עכשיו נכתוב את הסקריפט הראשון שלנו. נחזור ל-Git Bash וניכנס לתיקיית המחקר שיצרנו קודם. אם אנחנו בתיקיית הבית, נוכל לעשות זאת באמצעות הפקודה cd ושם תיקיית המחקר. נריץ pwd כדי לוודא שאנחנו נמצאים במקום הנכון. עכשיו נקליד touch, רווח, ואז experiment.py. הפקודה touch תיצור עבורנו קובץ ריק, והסיומת py מציינת שמדובר בקובץ קוד של פייתון. כדי לפתוח אותו לעריכה, נקליד notepad, רווח, ואת שם הקובץ. פנקס הרשימות נפתח. נכתוב שלוש שורות של קוד. בשורה הראשונה נכתוב שהמשתנה a שווה 5. בשורה השנייה נכתוב שהמשתנה b שווה 10 ובשורה השלישית נשתמש בפקודה print כדי להציג את הטקסט the result is ואחריו את התוצאה של חיבור שני המשתנים. סימן השווה כאן משמש להשמה ומאפשר לנו לשמור ערך תחת שם מסוים. נשמור את הקובץ באמצעות control ו-s בתחתית החלון של",
+      "segmentIds": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88
+      ]
+    }
+  ]
+}

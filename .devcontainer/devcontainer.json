@@ -1,0 +1,49 @@
+{
+  "name": "Remotion Video Workspace",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "node",
+
+  // Installs npm dependencies and the Chrome Headless Shell that Remotion renders with.
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+
+  // Starts Remotion Studio each time the Codespace is opened.
+  // If Studio is already running, the command prints its address and exits.
+  "postAttachCommand": {
+    "studio": "npm run dev"
+  },
+
+  // Remotion Studio. Forwarded ports are private by default: only the signed-in
+  // owner of the Codespace can open the address.
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Remotion Studio",
+      "protocol": "http",
+      "onAutoForward": "notify"
+    }
+  },
+  // Renders start short-lived internal servers on random ports; keep them out of the Ports list.
+  "otherPortsAttributes": {
+    "onAutoForward": "ignore"
+  },
+
+  "customizations": {
+    "codespaces": {
+      "openFiles": ["README.md"]
+    },
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode"],
+      "settings": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true,
+        "typescript.tsdk": "node_modules/typescript/lib",
+        "files.exclude": {
+          "node_modules": true,
+          "build": true
+        }
+      }
+    }
+  }
+}

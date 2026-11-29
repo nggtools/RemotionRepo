@@ -1,0 +1,326 @@
+[
+  {
+    "atMs": 2420,
+    "heard": "נקליט",
+    "text": "נקליד",
+    "note": "\"we type\""
+  },
+  {
+    "atMs": 4220,
+    "heard": "קאלק",
+    "text": "calc",
+    "note": "the calc command"
+  },
+  {
+    "atMs": 21080,
+    "heard": "באש",
+    "text": "Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 29660,
+    "heard": "פאט",
+    "text": "Path",
+    "note": "the PATH variable"
+  },
+  {
+    "atMs": 38460,
+    "heard": "שבאש",
+    "text": "ש-Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 49670,
+    "heard": "וויץ',",
+    "text": "which,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 51650,
+    "heard": "קלק.",
+    "text": "calc.",
+    "note": "the calc command"
+  },
+  {
+    "atMs": 52990,
+    "heard": "וויץ'",
+    "text": "which",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 55030,
+    "heard": "באש",
+    "text": "Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 59790,
+    "heard": "סיסטם",
+    "text": "System",
+    "note": "the System32 folder"
+  },
+  {
+    "atMs": 61270,
+    "heard": "וינדאוס.",
+    "text": "Windows.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 63090,
+    "heard": "Echo,",
+    "text": "echo,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 66530,
+    "heard": "Path",
+    "text": "PATH",
+    "note": "\"Path in capital letters\""
+  },
+  {
+    "atMs": 75030,
+    "heard": "BAS",
+    "text": "Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 79130,
+    "heard": "לבאש",
+    "text": "ל-Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 85930,
+    "heard": "Calc,",
+    "text": "calc,",
+    "note": "the command as typed"
+  },
+  {
+    "atMs": 137720,
+    "heard": "בווינדאוס",
+    "text": "ב-Windows",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 154860,
+    "heard": "בווינדואוס",
+    "text": "ב-Windows",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 157580,
+    "heard": "לוחסן",
+    "text": "לוכסן",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 158640,
+    "heard": "בגיט-באש",
+    "text": "ב-Git Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 163000,
+    "heard": "לוחסן",
+    "text": "לוכסן",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 170840,
+    "heard": "בבאש",
+    "text": "ב-Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 193730,
+    "heard": "PWD.",
+    "text": "pwd.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 203490,
+    "heard": "LS.",
+    "text": "ls.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 211630,
+    "heard": "MacDiR,",
+    "text": "mkdir,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 214110,
+    "heard": "MyScience",
+    "text": "my_science",
+    "note": "folder name my_science_project, spoken as three words"
+  },
+  {
+    "atMs": 215010,
+    "heard": "Project,",
+    "text": "project,",
+    "note": "folder name my_science_project"
+  },
+  {
+    "atMs": 217670,
+    "heard": "MacDiR",
+    "text": "mkdir",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 219290,
+    "heard": "MakeDirectory.",
+    "text": "Make Directory.",
+    "note": "two words"
+  },
+  {
+    "atMs": 225950,
+    "heard": "ב-bash,",
+    "text": "ב-Bash,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 237350,
+    "heard": "CD,",
+    "text": "cd,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 243290,
+    "heard": "PWD.",
+    "text": "pwd.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 254130,
+    "heard": "Explor,",
+    "text": "explorer,",
+    "note": "the explorer command"
+  },
+  {
+    "atMs": 269950,
+    "heard": "CD,",
+    "text": "cd,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 273970,
+    "heard": "PWD",
+    "text": "pwd",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 279810,
+    "heard": "CD",
+    "text": "cd",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 283710,
+    "heard": "GitBash",
+    "text": "Git Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 289090,
+    "heard": "וPython",
+    "text": "ו-Python",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 347350,
+    "heard": "complation,",
+    "text": "Compilation,",
+    "note": "English term"
+  },
+  {
+    "atMs": 406530,
+    "heard": "ההערצה",
+    "text": "ההרצה",
+    "note": "\"execution mechanisms\""
+  },
+  {
+    "atMs": 429230,
+    "heard": "BAS",
+    "text": "Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 434270,
+    "heard": "כל",
+    "text": "מפרש. כל",
+    "note": "the word \"מפרש\" was swallowed: \"a kind of interpreter. All the commands...\""
+  },
+  {
+    "atMs": 437530,
+    "heard": "ECHO,",
+    "text": "echo,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 438110,
+    "heard": "CD",
+    "text": "cd",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 438530,
+    "heard": "ו-PWD,",
+    "text": "ו-pwd,",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 441290,
+    "heard": "BAS.",
+    "text": "Bash.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 467650,
+    "heard": "CERAN,",
+    "text": "CRAN,",
+    "note": "the R archive"
+  },
+  {
+    "atMs": 473030,
+    "heard": "BASE.",
+    "text": "base.",
+    "note": "link name on CRAN"
+  },
+  {
+    "atMs": 480630,
+    "heard": "גיט-באש",
+    "text": "Git Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 502690,
+    "heard": "BAS",
+    "text": "Bash",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 524190,
+    "heard": "שהתקענו.",
+    "text": "שהתקנו.",
+    "note": "\"that we installed\""
+  },
+  {
+    "atMs": 527590,
+    "heard": "BIN.",
+    "text": "bin.",
+    "note": "folder name"
+  },
+  {
+    "atMs": 561170,
+    "heard": "BAS.",
+    "text": "Bash.",
+    "note": "consistent spelling of a technical term"
+  },
+  {
+    "atMs": 564950,
+    "heard": "GitBash",
+    "text": "Git Bash",
+    "note": "consistent spelling of a technical term"
+  }
+]

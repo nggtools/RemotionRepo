@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "source": {
+    "audio": "fleurs-hebrew-sample.mp3",
+    "sha256": "df3b6601b948896b35949d8e100d79cb050141acff52dd51a9a5b7565df20b6f",
+    "durationMs": 34980
+  },
+  "language": "he",
+  "direction": "rtl",
+  "title": "Narration pipeline demonstration",
+  "audience": "People evaluating this workspace: they want to see that a Hebrew recording becomes a synchronised video.",
+  "goal": "Show that visuals can follow spoken Hebrew word by word. The recording is four unrelated read sentences, so each scene stands on its own.",
+  "tone": "Clear, calm and precise.",
+  "visualLanguage": {
+    "concept": "Each sentence becomes one diagram that builds as its key words are spoken. Captions support the picture; the picture carries the idea.",
+    "palette": {
+      "background": "#070B1A",
+      "backgroundAlt": "#0F1838",
+      "text": "#F5F7FF",
+      "muted": "#A3ADCC",
+      "accent": "#6C8CFF",
+      "accentAlt": "#27D3C3",
+      "highlight": "#FFB547"
+    },
+    "typography": "Rubik for headings and numbers, Heebo for labels and captions. Right-to-left layouts.",
+    "motifs": [
+      "thin drawn lines",
+      "rounded shapes",
+      "one highlighted element per scene"
+    ],
+    "motion": "Elements arrive on the word that names them, with a soft ease-out. Nothing moves without a reason in the narration."
+  },
+  "scenes": [
+    {
+      "id": "findings",
+      "startMs": 0,
+      "endMs": 7800,
+      "title": "פרסום ממצאים",
+      "summary": "Results of a graph analysis will be published on a public website. The point is the journey of a finding from analysis to open access.",
+      "narration": "תוצאות ניתוח הגרף יפורסמו באתר אינטרנט ציבורי.",
+      "visual": {
+        "type": "data",
+        "concept": "A line chart draws itself as the analysis is named, a browser window closes around it as it is published, and a badge marks it as open to everyone.",
+        "elements": [
+          "line chart",
+          "browser window",
+          "public badge"
+        ]
+      },
+      "onScreenText": [
+        "פתוח לציבור"
+      ],
+      "cues": [
+        {
+          "id": "graph",
+          "atMs": 3330,
+          "word": "הגרף",
+          "action": "The chart line is drawn"
+        },
+        {
+          "id": "publish",
+          "atMs": 3810,
+          "word": "יפורסמו",
+          "action": "A browser window appears around the chart"
+        },
+        {
+          "id": "public",
+          "atMs": 5930,
+          "word": "ציבורי.",
+          "action": "The public badge lands"
+        }
+      ]
+    },
+    {
+      "id": "islands",
+      "startMs": 7800,
+      "endMs": 17000,
+      "title": "יפן במספרים",
+      "summary": "Japan owns almost 7,000 islands; the largest is Honshu, which makes Japan the seventh-largest island in the world. Scale is the message.",
+      "narration": "בבעלותה של יפן כמעט 7,000 איים, שהגדול מביניהם הוא הונשו, מה שהופך את יפן לאי השבע בגודלו בעולם.",
+      "visual": {
+        "type": "data",
+        "concept": "A counter runs up to 7,000 while a field of dots fills in as an archipelago. One large shape is singled out as Honshu, then a rank strip from 1 to 7 lights its last place.",
+        "elements": [
+          "counter",
+          "dot field",
+          "highlighted island",
+          "rank strip"
+        ]
+      },
+      "onScreenText": [
+        "איים",
+        "הונשו",
+        "השביעי בגודלו בעולם"
+      ],
+      "cues": [
+        {
+          "id": "count",
+          "atMs": 10450,
+          "word": "7,000",
+          "action": "The counter starts and islands appear"
+        },
+        {
+          "id": "honshu",
+          "atMs": 12750,
+          "word": "הונשו,",
+          "action": "The largest island is highlighted and named"
+        },
+        {
+          "id": "rank",
+          "atMs": 14710,
+          "word": "השבע",
+          "action": "The rank strip reaches seventh place"
+        }
+      ]
+    },
+    {
+      "id": "arrival",
+      "startMs": 17000,
+      "endMs": 25600,
+      "title": "להתאקלם במקום חדש",
+      "summary": "On arriving in a foreign country, people were patient and understanding, knowing that travellers need time to acclimatise. A process with four stages.",
+      "narration": "כשהגעתי למדינה זרה בהתחלה, כנראה שאנשים היו סבלניים ומבינים בידיעה שמטיילים במדינות חדשות צריכים להתאקלם.",
+      "visual": {
+        "type": "diagram",
+        "concept": "A four-step path that builds as each stage is spoken: arrival, patience, understanding, acclimatisation.",
+        "elements": [
+          "step flow",
+          "icons"
+        ]
+      },
+      "onScreenText": [
+        "הגעה",
+        "סבלנות",
+        "הבנה",
+        "הסתגלות"
+      ],
+      "cues": [
+        {
+          "id": "arrive",
+          "atMs": 18000,
+          "word": "כשהגעתי",
+          "action": "First step: arrival"
+        },
+        {
+          "id": "patient",
+          "atMs": 20700,
+          "word": "סבלניים",
+          "action": "Second step: patience"
+        },
+        {
+          "id": "understand",
+          "atMs": 21180,
+          "word": "ומבינים",
+          "action": "Third step: understanding"
+        },
+        {
+          "id": "adapt",
+          "atMs": 23960,
+          "word": "להתאקלם.",
+          "action": "Fourth step: acclimatisation"
+        }
+      ]
+    },
+    {
+      "id": "needs",
+      "startMs": 25600,
+      "endMs": 34980,
+      "title": "צרכים ורצונות",
+      "summary": "Theories suggest people have needs and desires that they internalise as they mature. An inner world that grows.",
+      "narration": "תאוריות אלה מצביעות על כך שלאנשים יש צרכים ואו רצונות מסוימים שהם מפנימים ככל שהם מתבגרים.",
+      "visual": {
+        "type": "metaphor",
+        "concept": "A person is shown as a core with rings. Needs and wants arrive as two tokens outside, move inside as they are internalised, and the rings widen as the person matures.",
+        "elements": [
+          "core and rings",
+          "two tokens"
+        ]
+      },
+      "onScreenText": [
+        "צרכים",
+        "רצונות"
+      ],
+      "cues": [
+        {
+          "id": "needs",
+          "atMs": 29680,
+          "word": "צרכים",
+          "action": "The needs token appears"
+        },
+        {
+          "id": "wants",
+          "atMs": 30540,
+          "word": "רצונות",
+          "action": "The wants token appears"
+        },
+        {
+          "id": "internalise",
+          "atMs": 31820,
+          "word": "מפנימים",
+          "action": "Both tokens move into the core"
+        },
+        {
+          "id": "mature",
+          "atMs": 32900,
+          "word": "מתבגרים.",
+          "action": "The rings widen"
+        }
+      ]
+    }
+  ]
+}

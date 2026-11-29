@@ -1,0 +1,9 @@
+{
+  "assets": {
+    "imageLongSide": 1920,
+    "videoShortSide": 720,
+    "keepOriginal": []
+  },
+  "concurrency": {},
+  "exceptions": {}
+}
